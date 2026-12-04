@@ -6,10 +6,10 @@ description: Let your own Claude read your purchase orders, receiving, products,
 
 # Connect Claude
 
-**Settings → Claude** connects your own Claude to your ThreadCloud store. Once connected, you can ask Claude about your orders, receiving and products in an ordinary chat. Claude can look. It never changes anything.
+**Settings → Claude** connects your own Claude to your ThreadCloud store. Once connected, you can ask Claude about your orders, receiving and products in an ordinary chat. Claude can look. By default it never changes anything, and only two optional switches, which you tick yourself, let it do more (see [Two optional switches](#two-optional-switches)).
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -29,7 +29,17 @@ A connection reads the whole store, costs included. Only the store's account own
 - Merchandising: weekly sell-through, size curves (bought against sold) and markdown history.
 - **whats_available**, a tool Claude can call first. It lists what the connection can and cannot tell it, how fresh each source is, and which product details are thinly filled in.
 
-None of these show cost, margin or supplier terms. A detail ThreadCloud does not hold is left out, never guessed. The merchandising tools are hidden when Merchandising is switched off for your store.
+None of the marketing tools (brands, products and photos for writing about them) show cost, margin or supplier terms. A detail ThreadCloud does not hold is left out, never guessed. The merchandising tools are hidden when Merchandising is switched off for your store.
+
+## Two optional switches
+
+When Claude asks to connect, the approval step can show up to two extra boxes. **Both are unticked.** Approving without ticking them gives the read-only access above, even if Claude asked for more. Tick a box only if you want that. Existing connections never gain either one: to add it, disconnect and connect again.
+
+- **Also allow it to enrich products.** Claude can find products that are missing a category, subcategory, fit, season (SS, FW or Year-Round) or colour group, see the exact values ThreadCloud allows for each product, and set them, up to 25 products at a time. It uses only ThreadCloud's own lists: a value outside the list, or a subcategory that belongs to another category, is refused for that product while the others still apply. The change saves in ThreadCloud at once. A product already on Shopify is updated there too, with only those fields (no title, description or SEO). A product never pushed waits for its first push from Enrich, and one with edits you have not sent yet saves in ThreadCloud and waits for your own push. Every change is recorded, and Claude can **undo** it: it puts back the old values, leaving any field someone changed since as it is. It never writes titles or descriptions, never creates a Shopify product, and leaves out rejected, replaced and archived products.
+- **Also allow it to read: Full buying record, including cost and margin.** Claude can see which brands order through which agency or distributor and who the reps are (never an agency's commission), each brand's buying plan for a season (suggested booking, what you typed, allocation, reserves, budget left), the plan as it stood when an order was booked and when its PO was sent, the season's open to buy by category and brand, and the TC Wholesale orders reps have sent your store. It only reads.
+
+Each switch can be ticked on the page under **Approve a connection**, once you have typed the code and pressed **Continue**.
+
 ## Connect it
 
 <ol class="steps">
@@ -38,7 +48,7 @@ None of these show cost, margin or supplier terms. A detail ThreadCloud does not
   <li>Name it ThreadCloud, paste the address and choose <strong>Add</strong>.</li>
   <li>Choose <strong>Connect</strong>. Claude opens a ThreadCloud page with a code.</li>
   <li>Back on <strong>Settings → Claude</strong>, under <strong>Approve a connection</strong>, type the code in the <strong>Connection code</strong> box and click <strong>Continue</strong>.</li>
-  <li>The page names what is asking and says it wants to read the store's purchase orders, receiving and products, including costs and retail, and that it cannot change anything. Click <strong>Approve</strong>, or <strong>Decline</strong> if you did not start this.</li>
+  <li>The page names what is asking and says what it wants to read: the store's purchase orders, receiving, products, brands and Merchandising figures, including costs and retail. It also says it cannot change anything unless you tick a box below. Tick the boxes you want, then click <strong>Approve</strong>, or <strong>Decline</strong> if you did not start this.</li>
 </ol>
 
 After <strong>Approve</strong> the page says **Approved. Go back to Claude: it finishes connecting on its own.** Once connected it works in every chat, in Cowork and in Claude Code on the web.

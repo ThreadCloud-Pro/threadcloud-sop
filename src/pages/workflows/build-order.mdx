@@ -9,7 +9,7 @@ description: Start a buying order, drop the order and the appointment photos on 
 Parse & Build is the first tab of every buying order. You drop the supplier's order and everything from the appointment onto one table, press **Parse**, and ThreadCloud reads it into products with sizes, quantities, costs and prices. You check what it built, then send the purchase order and move on to Enrich.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 This screen used to be called Build Order. If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -57,7 +57,7 @@ Fix it with <a href="/workflows/correct-season/">Correct an order's season</a>.
 
 ## The order header
 
-Every tab of an order (**Parse & Build**, **Enrich**, **Receive**, **Budget**; once the PO is sent, the first tab reads **Purchase order**) shares one slim header:
+Every tab of an order (**Parse & Build**, **Enrich**, **Receive** and **Plan**, or **Budget** on the Classic design; once the PO is sent, the first tab reads **Purchase order**) shares one slim header:
 
 - The **brand** and **delivery window** as the title.
 - The **Delivery** dates, which you can click and edit in place. Click **+ Add dates** if there are none.
@@ -66,7 +66,7 @@ Every tab of an order (**Parse & Build**, **Enrich**, **Receive**, **Budget**; o
 
 ### Order Settings
 
-<strong>Order settings</strong> opens a dialog where you can change the brand, the delivery window, the **Order Currency** (the supplier's invoice currency), the **Supplier Order Reference** (their order or confirmation number, which you can search from the home screen), the **Supplier Contact**, and the **Build view** (**Tiles** or **Grid**). Click <strong>Apply</strong> to save.
+<strong>Order settings</strong> opens a dialog where you can change the brand, the delivery window, the **Order Currency** (the supplier's invoice currency), the **Supplier Order Reference** (their order or confirmation number, which you can search from the home screen; if you leave it blank, Parse & Build fills it from the order number printed on the supplier's document, and never overwrites one you already typed), the **Supplier Contact**, and the **Build view** (**Tiles** or **Grid**). Click <strong>Apply</strong> to save.
 
 ## Stage 2: Drop the files
 
@@ -104,7 +104,13 @@ To abandon a parse, press <strong>Stop</strong> on the live line. That discards 
 
 Once Parse runs, the notes you typed show as plain text labelled **Sent with this order**. When it finishes, the table shrinks to one band, for example "24 styles woven." with the time, sheets, units, cost and IMU under it, and your products show underneath. Use **+ Add files** on the band to add more later, and **Context** to see the files and notes again.
 
+Spreadsheets are read in English, French, Italian, Japanese, German and Spanish, including a header that mixes languages, and cover and terms rows are skipped rather than turned into styles. A maker's workbook with a cover sheet first is read from every sheet.
+
 If a sheet shows **Could not read**, try it once more, then ask the supplier for an Excel or a cleaner PDF. See <a href="/runbook/">If something breaks</a>.
+
+### The plan strip
+
+When the order belongs to a brand in a buying season, a strip at the top of the page shows the brand's plan counting down as you add rows: **Budget left**, **Left to pick**, **Styles left**, the reserves, and each planned category with its subcategories. It only reads, and going over the plan never blocks you. See [Budget & OTB](/planning/budget-otb/#the-strip-on-parse--build) for what each part means.
 
 ## Stage 4: Check the order
 

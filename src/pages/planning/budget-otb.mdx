@@ -1,111 +1,123 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Budget & OTB
-description: Set a season's open-to-buy, split it by category, subcategory and brand, and track what is placed against it. Plus the Budget tab on each order.
+description: Set a season's open-to-buy, split it by category and brand, see what each brand has left, and track what is placed against it. Plus the Plan tab on each order and the strip on Parse & Build.
 ---
 
 # Budget &amp; OTB
 
-Open to buy is the season budget you haven't spent yet. In ThreadCloud you set it on the season page in **[Buying Plan](/planning/buying-seasons/)**, split it on the **Plan** tab, and check each order against it on the order's **Budget** tab.
+Open to buy is the season budget you haven't spent yet. In ThreadCloud you set it on the season page in **[Buying Plan](/planning/buying-seasons/)**, plan each brand on its own page, and check each order against it on the order's **Plan** tab.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-17</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a column or button here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 <div class="callout callout-info">
 <div class="callout-title">When to use</div>
-Before every supplier appointment. The Plan tab tells you how much room is left in each category, which drives what you order at the appointment.
+Before every supplier appointment. The season page and the brand's page tell you how much budget is left and how many pieces to book in each category, which drives what you order at the appointment.
 </div>
 
-## Set the season's OTB
+<div class="callout callout-warn">
+<div class="callout-title">Suggested budget is gone</div>
+The old **Suggested budget** section (with **Pre-book**, **Chase**, **Outlook** and **Use suggestion**) was replaced by the brand's buying plan, described under [Buying Plan](/planning/buying-seasons/#the-brands-buying-plan). It reads each brand's own sales and stock instead of one store-wide rule, and it never changes your budget by itself.
+</div>
+
+## Set the season's budget
 
 <ol class="steps">
-  <li>Open <strong>Buying Plan</strong> and click the season.</li>
-  <li>Click the <strong>Total OTB</strong> tile (it reads <strong>Click to set</strong> on a new season).</li>
-  <li>Type the season's budget at cost, in store currency. Press <kbd>Enter</kbd> to save or <kbd>Esc</kbd> to cancel.</li>
+  <li>Open <strong>Buying Plan</strong> and click the season. It opens on the <strong>Plan</strong> tab.</li>
+  <li>In the row of four figures, the <strong>Budget left</strong> figure reads <strong>Not set</strong> with a <strong>Set budget</strong> button on a new season. Click it (<strong>Change</strong> once a budget is there).</li>
+  <li>In the <strong>Season budget</strong> sheet, type the season's budget at cost under <strong>Open to buy at cost</strong>, in store currency, and click <strong>Save</strong> (or press <kbd>Enter</kbd>).</li>
 </ol>
 
-The **Planned at cost** tile beside it now shows the share of OTB used, and what is still open.
+Anyone on the Classic design sees the older **Total OTB** tile instead: click it, type the amount and press <kbd>Enter</kbd>.
 
-## Split it on the Plan tab
+## Split it by category
 
-The **Plan** tab is one table grouped by category, then subcategory, then brand.
+On the **Plan** tab, switch the view under the figures to **Categories**. **Edit category budgets** opens **Category budgets**: one box per category for what it may spend this season, at cost. Leave a box empty for no budget, then click **Save budgets**.
 
-<ol class="steps">
-  <li><strong>Category budget</strong>: on a category's heading row, set a top-down dollar budget for the category. Subcategory plans distribute within it.</li>
-  <li><strong>Subcategory plan</strong>: click the <strong>Plan</strong> cell on a subcategory row to set its amount.</li>
-  <li><strong>Brand plan</strong>: click <strong>+ brand</strong> under a subcategory to track a brand there before any order exists, then set its plan amount.</li>
-  <li>On <strong>By Brand</strong>, <strong>+ category</strong> plans a category under a brand before any order exists.</li>
-</ol>
+The **By brand** tab is the other way to read it: brand first, then category, then subcategory. A subcategory row has an editable plan amount, and **+ brand** or **+ category** under it tracks a brand or category before any order exists. If the parts add up to more than the whole, a warning mark appears: **Subcategory plans exceed the category budget**, or **Brand plans exceed the subcategory plan**. A row marked **legacy plan** was planned under an older category name: click **Move plan** and choose the current category before editing it.
 
-If the parts add up to more than the whole, a warning mark appears: **Subcategory plans exceed the category budget**, or **Brand plans exceed the subcategory plan**.
-
-### The columns
+### The By brand columns
 
 | Column | Meaning |
 |---|---|
 | **Plan** | The amount you planned for this row |
 | **Seasonal** | Placed cost for seasonal (Booking) buys |
 | **Repeats** | Placed cost for STOCK and NOS, the replenishment of known winners |
-| **Committed** | Cost on orders whose PO has been sent |
-| **Uncommitted** | Cost on orders still in build, PO not sent yet |
+| **PO sent** | Cost on orders whose PO has been sent |
+| **In build** | Cost on orders still in build, PO not sent yet |
 | **Units** | Units placed. Hover a value to see how many units the plan affords. |
-| **Avg Unit** | Average cost per unit across the costed units in the row |
-| **Variance** | How much of the plan is placed: **N% used · room** (under 90%), **close** (90 to 100%), **over** (100% or more) |
+| **Avg unit** | Average cost per unit across the costed units in the row |
+| **Against plan** | How much of the plan is placed: **N% used · room** (under 90%), **close** (90 to 100%), **over** (100% or more) |
 
-Brand rows also show last season's cost of goods sold and margin for that brand and subcategory when there is one, as a reference for this season's plan.
+(The Classic design calls **PO sent** and **In build** **Committed** and **Uncommitted**, and **Against plan** **Variance**.)
 
-A row marked **legacy plan** was planned under an older category name. Click **Move plan** and choose the current category before editing it.
+## Each brand's budget, and what you hold back
 
-## Suggested budget
+A brand has an **allocation**: its share of the season budget. You set it from any of the brand's orders, on the order's [Plan tab](#the-plan-tab-on-an-order), under **Allocation**.
 
-In the new design the **Plan** tab has two sections: **Your plan** (what you have set, sent and still have to buy) and **Suggested budget** ("From your sales history. Nothing changes until you use it."). The suggestion reads your dated sales and proposes a buy for each category. It never changes your plan by itself.
+Three kinds of money sit beside the brand's booking. Together they are what you plan to spend with the brand:
 
-At the top of the section are four figures:
-
-| Figure | Meaning |
+| Reserve | What it is |
 |---|---|
-| **Suggested at cost** | The total suggested, with the seasons of sales it is built from ("From FW-25 and SS-26 sales"; "(on pace)" marks a season still running) |
-| **Pre-book** | What to buy before the season, bought to sell the full-price target at full price |
-| **Chase** | Held back to buy in season into what sells, on brands that reorder |
-| **Reserve and NOS** (or **Reserve, NOS and special orders**) | The in-season money. Special orders are named here but stay in the budget for customer orders. |
+| **NOS reserve** | Money held to keep NOS (never out of stock) pieces on hand. It is worked out from the brand's NOS sales and the **NOS cover** weeks in the plan settings. Until it can be, it reads **NOS reserve not set**. |
+| **STOCK reserve** | Money held for in-season repeats of STOCK pieces. A figure you type in the brand's plan wins. Where none is typed it reads the repeats reserve from the order's Budget tab and says so (**From the Budget tab's repeats reserve**). One figure, never added twice. |
+| **Customer orders** | Money for customer orders and made to measure. It sits beside the budget and is **never deducted** from it. It is left out of sell-through and every risk figure. |
 
-**Plan settings** (three switches that apply at once, with no Save) shape every category:
+**Total with the brand** adds the Booking plan, the NOS reserve, the STOCK reserve and the Customer orders (each reserve, or what is already used if that is more). It is the figure to quote when a brand talks about minimums and terms.
 
-- **Outlook**: the buyer's view of the season against history. **Flat**, or **+10%**, **+20%**, **-10%**, **-20%**.
-- **Full price**: the share of the buy you aim to sell at full price: 65%, 70%, 75%, 80% or 85%. A higher target means buying cleaner. New plans start at 75%.
-- **Chase**: the share of demand held back for in-season reorders: **None**, 10%, 20% or 30%. New plans start at 20%. It applies only to brands that reorder in season.
+### Budget left
 
-The rule is: pre-book is full-price demand divided by the full-price target, and chase holds part of the demand from brands that reorder in season back as reserve, to buy into what sells. On a phone the settings are one row, **Plan settings**, that opens a sheet.
+**Budget left** is the brand's allocation, less what Booking has already spent (the brand's other orders plus the one you are building), less, for NOS and for STOCK, the larger of its reserve and what is already used on it. Customer orders never reduce it. Spending on NOS or STOCK draws down its own reserve and is not counted twice.
 
-The table, **Suggested budget by category**, has the columns **Category**, **Your plan**, **Suggested** and **Last season**. A category's pills say where it stands: **In plan** (your plan already matches), **Not in this season**, or a note that some units have no cost, which blocks **Use** until they are costed. **Own settings** marks a category that carries its own settings instead of the plan's. **Use** on a row saves that suggestion as the category's budget, with its reserve and its split by brand. A category you already planned keeps your number: only **Use** on its row replaces it. **See the history** opens **Sold by season, and the plan**, a chart of what each season sold beside the plan. Tap a row to open that category's sheet: its own chart, the split by bucket, the brands and sizes, and its own settings, with a button to follow the plan's settings again.
+- It can go negative. It then reads **Over budget** and never blocks you.
+- While a line has no cost yet (ordinary in the middle of a build), or a style has no stock type, it reads **Not known** and says why (**N pcs no cost**), rather than show a figure on a partial spend.
+- With no allocation set it reads **Not set**.
 
-The tab has one filled button at a time. While categories are still unplanned it is **Use suggestion for N unplanned categories** (with the total across them), which fills each with its suggested budget, reserve and brand split. Once everything is planned it is **Edit budget** (**Set budget** the first time). With nothing planned the suggestion is shown above **Your plan**, and below it once something is. A row whose reserve changed is not marked In plan, so it offers **Use** again. Older seasons read the plan's shared settings as their own.
+The same figure, worked out the same way, shows on the season page, the brand's page, the order's Plan tab and the strip on Parse &amp; Build.
 
 ## In-season reserve
 
-Part of a category's budget can be held back for in-season reorders of STOCK and NOS and chase buys. On **Your plan**, **In-season reserve** shows the total **Reserve at cost**, what has been **Reordered**, and a table with each category's **Reserve**, **Reordered** and **Held** (what is still held back). **Set a reserve** (pick the category, type the amount; empty clears it) sets one by hand on any category that has a budget. **Move reserve** moves money between two categories, and both categories' budgets and reserves change by that amount. A row shows **Used** when it is spent, or "N over" when reorders went past it. At the season's cut-off date, a reserve that was not spent **lapses** and shows **Lapsed**, with the unspent amount "Back to cash on" that date. Reorders whose PO was sent before the cut-off count against the reserve. After a move, **Use** writes both categories' brand split afresh instead of the old one.
+Part of a category's budget can be held back for in-season reorders of STOCK and NOS and chase buys. At the foot of the season's **Plan** tab, **In-season reserve** shows the total **Reserve at cost**, what has been **Reordered**, and a table with each category's **Reserve**, **Reordered** and **Held** (what is still held back). **Set a reserve** (pick the category, type the amount; empty clears it) sets one by hand on any category that has a budget. **Move reserve** moves money between two categories, and both categories' budgets and reserves change by that amount. A row shows **Used** when it is spent, or "N over" when reorders went past it. At the season's cut-off date, a reserve that was not spent **lapses** and shows **Lapsed**, with the unspent amount "Back to cash on" that date. Reorders whose PO was sent before the cut-off count against the reserve.
 
 ## How the numbers update
 
-Placed cost updates as you build orders. An order counts from the moment its styles have quantities and costs, whether or not its PO has been sent. **Committed** and **Uncommitted** tell the two apart. **Committed** follows the same receiving rules the Receive page uses, so an order's total reads the same on the budget, the buying seasons and the order itself.
+Placed cost updates as you build orders. An order counts from the moment its styles have quantities and costs, whether or not its PO has been sent. **PO sent** and **In build** tell the two apart. **PO sent** follows the same receiving rules the Receive page uses, so an order's total reads the same on the budget, the buying seasons and the order itself.
 
 Costs in another currency are converted to store currency. Where ThreadCloud used an estimated rate, the tile says **includes a resolved FX estimate**. The exchange rate locks for good when the order is first received.
 
 <div class="callout callout-warn">
 <div class="callout-title">Uncosted units</div>
-If some units have no cost yet, the totals cover only the costed units and say so ("Totals cover N of M units"). Variance chips show a dash rather than a percentage that would understate what you've used. Cost every style before you trust the variance.
+If some units have no cost yet, the totals cover only the costed units and say so ("Totals cover N of M units"). The **Against plan** chips show a dash rather than a percentage that would understate what you've used, and **Budget left** reads **Not known**. Cost every style before you trust them.
 </div>
 
 <div class="callout callout-warn">
 <div class="callout-title">Styles with no stock type</div>
-If any style has no stock type, the Plan and By Brand tabs say <strong>Plan rollups are withheld because N styles need a Stock Type.</strong> Set the stock type on Enrich, then come back.
+If any style has no stock type, the By brand tab says <strong>Brand rollups are withheld because N styles need a Stock Type.</strong> (the Classic Plan and By Brand tabs say <strong>Plan rollups are withheld because N styles need a Stock Type.</strong>) Set the stock type on Enrich, then come back. **Budget left** reads **Not known** with the number of styles that have no stock type.
 </div>
 
-## The Budget tab on an order
+## The Plan tab on an order
 
-Every order has a **Budget** tab (after Parse &amp; Build, Enrich and Receive). It shows this one order against the season:
+In the new design every order has a **Plan** tab, after **Parse &amp; Build**, **PO**, **Enrich** and **Receive**. It replaced the **Budget** dollar icon in the order's header, and on a phone it is one of the four options (**Build**, **PO**, **Plan**, **More**, with Enrich and Receive under More). It is for people who see costs. It shows what this one order does to the brand's season plan, in four parts, top to bottom:
+
+| Part | What it shows |
+|---|---|
+| **[Brand], [season]** | The brand's four figures: **Plan**, **Budget left**, **Booked** and **Will sell** (see [Buying Plan](/planning/buying-seasons/#the-brands-buying-plan)) |
+| **This order** | Quiet rows: **On this PO** (pieces and styles), **Cost** (with the share of the PO cap if you set one, and an **Over cap** chip), **Retail** with margin, and **Season open to buy**. **Set cap** or **Change cap** gives this one order its own ceiling. |
+| **Needs you** | What stops the figures being whole: units with no cost, styles with no stock type, special orders, an estimated exchange rate. Each has a button to fix it. It reads **Nothing needs you on this order** when clear. |
+| **[Brand], full season** | **Allocation** and **Deliveries**. **Allocation** opens a sheet to set the brand's allocation (**Brand allocation**) and the STOCK reserve, and shows the reserves as one record: **NOS reserve**, **STOCK reserve**, **Customer orders** (never deducted) and **Open after reserves** (or **Over budget after reserves**). **Deliveries** lists the brand's deliveries in the season with each one's cost. |
+| **By category** | The brand's category list, as on the brand page, with an extra column, **On this order**: the pieces and cost this order books in the category against the plan. A category the order books that the plan does not hold is listed under **Also on this order, outside the brand plan**. Click a category for its [category page](/planning/buying-seasons/#a-category-page). |
+| **Sizes on this order** | For each category, this order's share of units by size beside what the category sold |
+
+While a Booking, NOS or STOCK line has no cost yet, **Open after reserves** reads **Not known** and says how many pieces have no cost.
+
+Saving a cap, an allocation or a reserve uses the same saves as the Budget tab, so the figures agree everywhere.
+
+### The Budget tab (Classic design)
+
+Anyone on **Classic** in [My preferences](/settings/store-health/#my-preferences), and anyone who opens an order's old Budget link, sees the **Budget** tab instead. It shows this one order against the season:
 
 | Part | What it shows |
 |---|---|
@@ -119,20 +131,30 @@ Every order has a **Budget** tab (after Parse &amp; Build, Enrich and Receive). 
 
 Brand allocation and the repeats reserve can only be edited once the order belongs to a buying season.
 
-In the new design the same page puts the figures first, then one **Against plan** card for the PO cap and the season plan, each with a usage bar. A figure that is withheld names why. The PO cap, the brand allocation and the repeats reserve are edited in a sheet rather than inline, and the brand allocation reads as a list of rows (allocation, reserve, open or over, **Seasonal**, **Repeats**). **Budget** shows in the order's one header on every order page.
+## The strip on Parse &amp; Build
+
+While you build an order for a brand in a buying season, a strip at the top of **Parse &amp; Build** shows the brand's plan counting down as you add rows. It only reads: going over the plan is a line of text, never a block. If the plan cannot be read it says why in one line.
+
+- **Budget left** (or **Over budget**), then **Left to pick** (or **Over plan**) in pieces of the pieces planned, then **Styles left**, about how many styles those pieces are, with the pieces-a-style it rests on. With no allocation the strip says **No budget set** and starts at pieces. Styles are left out when ThreadCloud holds no pieces-a-style figure for the brand or the store.
+- Under the figures, the reserves as quiet rows: **NOS reserve**, **STOCK reserve**, **Customer orders** (not deducted) and **Total with the brand**, so **Budget left** can be checked by eye.
+- **By category**: a bar for each planned category the order has touched, with **styles picked of about N styles**, **pieces picked of the plan**, and the cost against the plan. Over the plan, it says **N pieces over the plan.** The categories you have not touched are folded under **Other planned categories**.
+- Under each category, its **subcategories** as chips with the pieces left (**Single-Breasted · 2 styles · 10 pcs left**). A subcategory whose share has been steady (three or more seasons within 5 points of each other) shows a firm number, with **steady N seasons**. Any other shows **≈**, and under 10 pieces a range (**6 to 9 pcs**). A subcategory with a share under 5 pieces that is not steady is folded into **Other**, and pieces with no subcategory are **Not set**. When a brand has too little history in a category, the split borrows the store's own mix and says so.
+- Categories the plan does not book are in one quiet list at the foot, each with a chip: **Book nothing**, **New** (no history) or **Not held**.
+
+The first time an order is saved on a given day, and again each time its PO is sent, ThreadCloud also keeps a snapshot of the brand's plan as it stood, so you can look back at what the plan said at the appointment. You do not see or do anything for this.
 
 ## Using OTB at an appointment
 
 <ol class="steps">
-  <li>Open the season in Buying Plan, on the <strong>Plan</strong> tab.</li>
-  <li>Find the categories and the brand you are meeting.</li>
-  <li>Where the variance reads <strong>room</strong>, there is budget left. Where it reads <strong>close</strong> or <strong>over</strong>, buy only if you are moving money from another category.</li>
-  <li>After the appointment, build the order. The Plan tab updates as soon as the order has quantities and costs.</li>
+  <li>Open the season in Buying Plan, then click the brand you are meeting.</li>
+  <li>Read its four figures and its category list: where the plan says to book pieces, and where it says <strong>Book nothing</strong>.</li>
+  <li>Check <strong>Budget left</strong>. If it is low, buy more in one category only by taking from another.</li>
+  <li>At the appointment, build the order on <strong>Parse &amp; Build</strong> with the strip open at the top. It counts down as you add rows. Afterwards the order's <strong>Plan</strong> tab updates as soon as the order has quantities and costs.</li>
 </ol>
 
 ## Adjusting the plan mid-season
 
-Change any plan amount the same way you set it. That changes the plan, not what you placed.
+Change any plan amount the same way you set it. That changes the plan, not what you placed. A saved brand allocation or reserve refreshes the season's plan figures at once.
 
 <div class="callout callout-warn">
 <div class="callout-title">Heads up</div>
@@ -143,16 +165,16 @@ Rebalancing during the season is fine, but if you do it constantly the plan stop
 
 <div class="callout callout-warn">
 <div class="callout-title">Not checking before the appointment</div>
-If you don't check the Plan tab before placing orders, you can be well over plan by the time you notice.
+If you don't check the brand's plan before placing orders, you can be well over plan by the time you notice.
 </div>
 
 <div class="callout callout-warn">
 <div class="callout-title">Confusing committed with received</div>
-Committed means the PO was sent. Received means it arrived. An order not yet shipped still counts against the plan.
+**PO sent** means the PO was sent. Received means it arrived. An order not yet shipped still counts against the plan.
 </div>
 
 ## Next steps
 
-- [Buying Plan](/planning/buying-seasons/): the season page and its other tabs
+- [Buying Plan](/planning/buying-seasons/): the season page, the brand's plan and the other tabs
 - [Merchandising](/planning/trading/): once product starts selling
 - [Parse & Build](/workflows/build-order/): build the next order into the season

@@ -6,10 +6,10 @@ description: Every buying season in one place. How seasons are created, what eac
 
 # Buying Plan
 
-**Buying Plan** is a tab in **Merchandising**, and the buyer's main planning workspace. It lists every buying season, and each season opens to its plan, its brands, its delivery cost and a comparison with an earlier season.
+**Buying Plan** is a tab in **Merchandising**, and the buyer's main planning workspace. It lists every buying season, and each season opens to its plan, its brands, its delivery cost and a comparison with an earlier season. Each brand opens to its own buying plan: how many pieces to book in each category, worked out from how the brand sold.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-17</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a tab or tile name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -58,15 +58,73 @@ If a season shows <strong>needs Stock Type</strong>, or the portfolio total read
 
 ### In the new design
 
-The Buying Plan is redrawn in the new design and wears the same navy colours as the rest of Merchandising. The list opens with one line of figures for the seasons still being bought: "Open seasons: [amount] planned of [amount] budgeted", or "planned at cost withheld" while some styles have no stock type. Seasons are grouped as **In planning**, **Buying**, **Receiving** and **Closed**, and each row answers first how much is planned against its budget, in plain words: **Left to buy**, **Near plan** or **Over plan**, with the percent used (for example "113% · Over plan"). The thresholds are the variance chip's: under 90% is room, 90 to 100% is close, 100% or more is over. The season page and a brand's page inside a season are laid out the same way, with the tabs **Plan**, **By brand**, **Delivery cost** and **Compare**. The figures are the same ones; only the arrangement changed. Anyone on **Classic** in [My preferences](/settings/store-health/#my-preferences) still sees the layout described below.
+The Buying Plan is redrawn in the new design and wears the same navy colours as the rest of Merchandising. The list opens with one line of figures for the seasons still being bought: "Open seasons: [amount] planned of [amount] budgeted", or "planned at cost withheld" while some styles have no stock type. Seasons are grouped as **In planning**, **Buying**, **Receiving** and **Closed**, and each row answers first how much is planned against its budget, in plain words: **Left to buy**, **Near plan** or **Over plan**, with the percent used (for example "113% · Over plan"). The thresholds are the variance chip's: under 90% is room, 90 to 100% is close, 100% or more is over. Anyone on **Classic** in [My preferences](/settings/store-health/#my-preferences) still sees this list in the older layout.
 
-The season page's **Plan** tab has two sections, **Your plan** and **Suggested budget**, with one filled button. In the new design **Concentration** is a quiet figure, and a season bought from one brand is not flagged for it. See [Budget &amp; OTB](/planning/budget-otb/#suggested-budget) for the suggested budget, its plan settings and the in-season reserve. The season page replaces its older parts with the same figures in the new layout, so the legacy tiles described below appear only in the classic design.
+The season page's **Plan** tab is the buying plan's command center: see [The Plan tab](#the-plan-tab). In the new design **Concentration** is a quiet figure under **Show all figures**, and a season bought from one brand is not flagged for it.
 
 The money figures follow the order's size contract: **committed cost** and **planned retail** are summed from the units actually on each style's contract, and a style with no cost or retail counts its units as uncosted or unpriced instead of adding nothing. **Delivery fill** in Merchandising counts ordered units from the same contract.
 
 ## The season page
 
-### Tiles across the top
+The season's code sits at the top (a season switcher when you have more than one: pick another season and the page changes). Four tabs run under it, and **Refresh** reloads the numbers without leaving the tab you're on.
+
+| Tab | Use it for |
+|---|---|
+| **Plan** | The buying plan: the season's four figures, its settings, every brand's plan and every category's plan. See [The Plan tab](#the-plan-tab). |
+| **By brand** | Brand first, then category, then subcategory, with an editable plan amount on each subcategory and what has been placed against it. Covered on [Budget &amp; OTB](/planning/budget-otb/#split-it-by-category). |
+| **Delivery cost** | Planned cost by month of delivery start, with **Next 30 days by delivery start**, **Dated planned cost** and **No delivery date**. Use it to see cash going out before it goes. |
+| **Compare** | Pick a season under **Compare against** and click **Compare**. Shows the season-over-season comparison and the **Category Mix Comparison**. |
+
+Under the tabs, **Show all figures** opens **All figures**: the planned cost with the share of budget used, **Left to buy** (or **Over budget**), **Locked pre-season** (target 70% or more; chase covers the rest), **PO sent**, **In build**, units and styles, **Next 30 days**, any cost with **No delivery date**, concentration, and **Margin** against its target. **Fewer figures** closes it.
+
+### The Plan tab
+
+<div class="callout callout-info">
+<div class="callout-title">Three seasons on one page</div>
+The page plans the season you are buying for, for example **FW-27**. It sets that beside the same kind of season now selling (**FW-26**, the current season) and the last finished one before it (**FW-25**, the reference). Every figure carries its season code.
+</div>
+
+At the top, one row of four figures for the season, each the sum of its brands:
+
+| Figure | What it shows |
+|---|---|
+| **[Season] plan** | Pieces to book this season, with the change from last season's booking for the brands that have a plan ("+4% vs FW-26 for the 42 planned brands"). The change is muted. A **Preview** chip shows while you are trying different settings. |
+| **Budget left** | The season budget less what is booked, less the NOS and STOCK reserves. **Set budget** (or **Change**) edits it. **Not set**, **Not known** or **N over** when that is the case. See [Budget &amp; OTB](/planning/budget-otb/#budget-left). |
+| **[Current] booked** | What the current season booked: pieces and cost |
+| **[Current] will sell** | What ThreadCloud expects the current season to sell by the end of its window, always with **≈**: "≈ 483 of 662 sell · 73% · target 70%" |
+
+Under it, one line says how many brands have a plan ("42 of 48 brands planned"). A brand ThreadCloud holds too little for does not get a figure, and its row says why.
+
+**Plan settings** sits under the figures as one line (**Target 70% · Carryover 20% · Cap +20% · NOS cover 4 wk · Sale starts 07-10**). **Change** opens the settings in a sheet; **View** if you may not change them. Each is a slider or a date:
+
+| Setting | What it does |
+|---|---|
+| **Target** | The share of a booking you aim to sell by the end of the season (60 to 95%). A higher target books fewer pieces. |
+| **Carryover** | The share of last season's leftover stock you expect to sell next season. It is taken off what you book. |
+| **Cap** | When on, no category books more than this season's pieces plus this percent. **off** at zero. |
+| **NOS cover** | Weeks of NOS sales to keep on hand. It sizes the NOS reserve. |
+| **Sale starts** | The day your end-of-season sale starts, for working out full-price sell-through. Left empty, ThreadCloud proposes it from your markdowns. |
+
+As you move a setting the figures update to a **Preview** and the sheet says what changed ("+CAD 8,200 across 42 brands"). Nothing is kept until you click **Save**; closing the sheet drops the draft. The settings are for the whole store. Only the account owner, or someone the owner gave **Store settings** in [Team access](/settings/users-roles/), can save them; everyone else sees **View**. The same settings are on **Settings → Buying → Buying plan** (see [below](#buying-plan-settings)).
+
+Under the settings, switch the view between **Brands** and **Categories**.
+
+**Brands** lists one row per brand: a **Signal** chip, what it **sold** last year (reference), what the current season **booked**, this season's **plan**, and a **will sell** bar against the target. The chips are **Sells out** (at least one of the brand's categories is expected to sell all its stock), **Well below** (projected sell-through 15 points or more under the target), **Estimate** (the projection rests on little history), **Book nothing** and **Not held**. The filter above the list, **All**, **Sells out**, **Well below** and **Estimate**, each with its count, narrows the rows. Click a brand to open its page. Brands that book nothing or cannot be read are folded into one row at the foot (**3 brands not held · 5 book nothing**), which opens to list them with the reason. **Add a brand** adds a brand to the season's plan before any order exists, with no draft order needed; it then stays on the page until you **Remove** it from the same sheet.
+
+**Categories** shows every category as the sum of its brands' plans: **booked**, **will sell**, **plan**, **Budget** and **Open** (a chip, **Open** or **Over**, against the category budget). A line under the table totals the **NOS set aside**, **Stock set aside** and **Customer reserve**. **Edit category budgets** opens **Category budgets**. Click a category to open its [category page](#a-category-page).
+
+At the foot of the tab, **In-season reserve** (see [Budget &amp; OTB](/planning/budget-otb/#in-season-reserve)).
+
+A save of a brand allocation or reserve updates the season figures straight away.
+
+<div class="callout callout-tip">
+<div class="callout-title">"Not held"</div>
+A figure ThreadCloud cannot work out is left blank, with a short reason, or the chip **Not held**. A missing figure is never shown as zero. A season partly counted in the sales history still draws a projection, labelled **Short history**.
+</div>
+
+### The Classic season page
+
+Anyone on **Classic** in [My preferences](/settings/store-health/#my-preferences) also sees the older tiles across the top:
 
 | Tile | What it shows |
 |---|---|
@@ -77,26 +135,63 @@ The money figures follow the order's size contract: **committed cost** and **pla
 
 If the season's orders cost more than its OTB, a warning reads **Planned-at-cost allocation is over the OTB target by** that amount.
 
-### The four tabs
+## The brand's buying plan
 
-| Tab | Use it for |
+Click a brand name on the season's **Plan** tab or **By brand** tab to open that brand's page for the season. It is the brand's buying plan: what to book at the appointment, brand by brand and category by category. Everything is at cost, in store currency, with a **Data as of** date.
+
+<ol class="steps">
+  <li><strong>Needs you</strong> (when something does): a missing setting, with a <strong>Set</strong> link to <a href="#buying-plan-settings">Buying plan settings</a>.</li>
+  <li><strong>Four figures:</strong> <strong>[Season] plan</strong>, <strong>Budget left</strong>, <strong>[Current] booked</strong> and <strong>[Current] will sell</strong>, as on the season page but for this brand. <strong>Set budget</strong> shows where the brand has no allocation.</li>
+  <li><strong>Reserves:</strong> <strong>NOS reserve</strong>, <strong>STOCK reserve</strong>, <strong>Customer orders</strong> (not deducted) and <strong>Total with the brand</strong>. See <a href="/planning/budget-otb/#each-brands-budget-and-what-you-hold-back">Budget &amp; OTB</a>.</li>
+  <li><strong>Plan settings:</strong> <strong>Target</strong>, <strong>Cap</strong> and <strong>Brand minimum</strong> (a brand whose booking at cost is under it books nothing and reads <strong>Skip</strong>). A change applies to every brand, and the sheet says so.</li>
+  <li><strong>By category:</strong> one row or card per category. Click one to open its <a href="#a-category-page">category page</a>.</li>
+  <li><strong>Units by stock type:</strong> a table of <strong>Booking</strong>, <strong>Stock</strong>, <strong>NOS</strong>, <strong>Customer</strong> and <strong>All</strong>: what sold last season, what this season bought and sold, and what is on hand.</li>
+  <li><strong>Fit on the model and the tag disagree</strong> (only if some do), then <strong>Data notes</strong>, closed: why a category books nothing or is not held, where the STOCK reserve came from, products with no model, and what ThreadCloud does not hold.</li>
+  <li><strong>Orders:</strong> the brand's orders in the season (order, <strong>PO #</strong>, <strong>Delivery</strong>, <strong>Status</strong>, units, styles, <strong>Planned at cost</strong>, <strong>Recorded IMU</strong>), then the brand's people and supplier. An order opens on its <a href="/planning/budget-otb/#the-plan-tab-on-an-order">Plan tab</a>.</li>
+</ol>
+
+### How a category's plan is worked out
+
+For each category ThreadCloud reads the brand's own history. It looks at how last season's units sold week by week (the **curve**), how much has sold so far this season, and what is in stock now, and projects what the current season will sell by the end of its window. It divides that by your **Target** to get the pieces to book, takes off the **Carryover** on leftover stock, and applies the **Cap** and the brand minimum. The pieces are split by fit (the brand's own model names where the product is linked to a model, otherwise its fit tag) and by size. Each category row carries three year columns, **[Reference] sold**, **[Current] booked** and **[Buy] plan**, a **will sell** bar against the target, and:
+
+- A **Signal**: **On target**, **Below target**, **Sells out** (the projection hit the stock), **Book nothing** (more is left than will sell) or **Not held**.
+- A **history** chip saying how well the projection is backed: **Full history** (the category's own full curve, with enough units sold), **Short history** (a shorter curve, or the brand's overall curve), or **Estimate** (sales to date, or a repeat of the current booking). A thin history still produces a figure, labelled for what it is, and never a blank.
+- **New**, for a category with no history, and **Not set**, for a missing setting.
+- **At cap**, when the cap held the plan at this season's booking.
+
+A category with a plan you typed (on the **By brand** tab) shows your figure in place of the suggestion.
+
+### A category page
+
+Clicking a category (from the brand's page, from the season's **Categories** view or from an order's **Plan** tab) opens one **category page** in a sheet. It is the same page from every door.
+
+- From a **brand** it leads with the category's card, then **By subcategory**, then sizes, fit, units sold by month, and **Stock and price** (**On hand**, and full-price sell-through).
+- From the **season** it leads with the season's card for the category, then **By subcategory** summed over the brands that book it, then **By brand**: one row per brand that opens that brand's page on the category.
+
+**By subcategory** loads when the page opens (a few grey rows hold the place) and has the same year columns. A subcategory share that has held for three or more seasons shows a firm figure. Any other shows **≈**, and under 10 pieces a range such as **6 to 9 pcs**. A share under 5 pieces that is not steady folds into **Other**, and products with no subcategory are **Not set**. A category with a single subcategory shows none.
+
+**Sizes sold** shows one block for each size scale (letter, collar, waist, numeric and so on), the biggest first, with each size's share of its own scale. A **Fit** switch appears only where there are two or more real fits. **Units sold by month** draws this season's months as bold bars over last season's.
+
+### Buying plan settings
+
+**Settings → Buying → Buying plan** holds the same settings as the dials, plus a few more. **Save** keeps a change.
+
+| Setting | Meaning |
 |---|---|
-| **Plan** | Category, subcategory and brand budgets against what you have placed. Covered on [Budget &amp; OTB](/planning/budget-otb/). |
-| **By Brand** | The same figures turned brand first: brand, then category, then subcategory. |
-| **Delivery Cost** | Planned cost by month of delivery start, with **Next 30 days by delivery start**, **Dated planned cost** and **No delivery date**. Use it to see cash going out before it goes. |
-| **Compare** | Pick a season under **Compare against** and click **Compare**. Shows the season-over-season comparison and the **Category Mix Comparison**. |
-
-**Refresh** reloads the numbers without leaving the tab you're on.
-
-### A brand inside a season
-
-Click a brand name on **Plan** or **By Brand** to open that brand's page for the season. It lists the brand's orders in the season (order, **PO #**, **Delivery**, **Status**, units, styles, **Planned at cost**, **Recorded IMU**), its plan by category and subcategory, and the brand's people and supplier.
+| **Target sell-through** | Share of the booking you aim to sell by season end. Empty uses ThreadCloud's own baseline of 75%. |
+| **Carryover sell rate** | Share of last season's leftover that sells next season. Empty works it out from your sales. |
+| **Cap over current-season booked** and **Cap** | When on, no category books more than this season's pieces plus this percent. |
+| **Brand minimum** and **Minimum at cost** | When on, a brand whose booking is under this amount reads **Skip**. |
+| **NOS cover** | Weeks of NOS sales to keep on hand. The NOS reserve covers what is short. |
+| **Fall & Winter sale starts**, **Spring & Summer sale starts** | The day your end-of-season sale begins, as month and day. Left empty it is proposed from your markdowns. It is limited to that season's selling window. Used for full-price sell-through. |
+| **Target by category** | A different sell-through target for one category, for example Ties. **Add** a row, **Remove** a row. |
+| **Set-asides by brand** | In-season repeat (the STOCK reserve) or Custom (the Customer orders reserve) money you set by hand for a brand and season. |
 
 ## When to use it
 
-- **Before the season's first appointment**: set the Total OTB and the category plan. See [Budget &amp; OTB](/planning/budget-otb/).
-- **Before every appointment**: check what's left in the categories you're about to buy.
-- **Weekly during buying**: watch **PO sent** against **in build**, and the variance chips.
+- **Before the season's first appointment**: set the season budget and read each brand's plan. See [Budget &amp; OTB](/planning/budget-otb/).
+- **Before every appointment**: open the brand's plan and check its **Budget left** and categories.
+- **Weekly during buying**: watch **PO sent** against **In build**, and the **Against plan** chips.
 - **Once product is selling**: use [Merchandising → Seasons](/planning/trading/#seasons) for how the season is selling.
 
 ## Common mistakes
@@ -108,7 +203,7 @@ The delivery window decides which buying season an order belongs to. Choose it c
 
 <div class="callout callout-warn">
 <div class="callout-title">Reading a partly costed season as complete</div>
-When some units have no cost yet, totals cover only the costed units and say so ("Totals cover N of M units"). Variance chips show a dash instead of a percentage. Finish costing before trusting the variance.
+When some units have no cost yet, totals cover only the costed units and say so ("Totals cover N of M units"). The figures that depend on it read **Not known** or show a dash instead of a percentage. Finish costing before trusting the variance.
 </div>
 
 ## Next steps

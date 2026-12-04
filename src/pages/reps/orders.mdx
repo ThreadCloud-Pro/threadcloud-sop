@@ -9,7 +9,7 @@ description: Pick styles in the store, add sizes and prices, email the buyer a v
 An order is one store's order for one brand's season. You pick in the store, send the buyer a version to confirm, then send the order to the brand (or to its supplier). The brand's confirmation, ship notice and invoice go on the order as they arrive.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-24</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell ThreadCloud.
 </div>
 
@@ -38,7 +38,13 @@ The **Styles** tab lists the whole season. Each style shows its codes and price.
 - Once a style has quantities and a price, it shows the units and their total, like **12 units · 2,868.00 EUR**.
 - **Scan a tag** finds a style by its tag (see [Scan to order](#scan-to-order)). **Find a style** searches the season by code or name.
 - The sizes are a table, not a list. Sizes run across the top with one box under each, and the table scrolls sideways inside the card when the run is long. On a picked style the sizes show as a read-only table with a **Units** total.
-- A season with no styles reads **No styles yet**, with **Read the line sheet** beside it.
+- A season with no styles reads **No styles yet**, with **Build the season** beside it.
+
+- A style written as one **Qty** box shows **Add sizes** on its card: press it to give the style its sizes without leaving the order. The number keypad opens only while you are typing a quantity.
+- When the brand has several delivery windows, a line's details let you pick its **Delivery window**. The buyer's version groups the lines by window, in the text and email as well as the **Delivery** column of the export. It also shows each line's category and sizes, like **Outerwear · Sizes 46 to 56**.
+- A made-to-order model can be ordered in another model: the piece is priced with that article's adjustment. An owner or admin types the brand's quote; a Member sees **Price to confirm**.
+- **Start from last order** keeps each line's model. A revision from the brand rewrites a piece's note on the draft, so the note matches the change.
+- A piece code you type is matched when you leave the box or press Enter.
 
 Picking copies the season's wholesale price onto the order, so a later line sheet doesn't reprice an order you're already writing. Quantities are whole numbers up to 999 per size.
 
