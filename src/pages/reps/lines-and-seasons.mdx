@@ -9,7 +9,7 @@ description: Add the brands you sell, say who receives the order and who invoice
 A **brand** is a label whose clothes you sell to stores. Each brand has **seasons** (Spring 2027, Fall 2027), and each season holds its **styles**: every style and colour you can sell, with its sizes and prices. You fill a season by reading the brand's **line sheet** into it.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-24</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell ThreadCloud.
 </div>
 
@@ -106,17 +106,19 @@ Press **Open season**. Each code can be used once per brand: a second SS27 reads
 
 ## Read the line sheet
 
-On the season, press **Add a line sheet** (or **Read the line sheet** in the setup list):
+On the season, press **Build the season**. The sheet takes everything the brand sent in one go: line sheets, price lists, order forms and any other documents. PDFs, photos (HEIC from an iPhone is accepted and converted), and spreadsheets (XLSX, XLS or CSV, including sheets whose headings are not in English).
 
 <ol class="steps">
-  <li><strong>Choose the file</strong>: a PDF, a photo (JPEG or PNG), or a spreadsheet (XLSX, XLS or CSV), up to 32 MB.</li>
-  <li><strong>Pick the currency</strong> under <strong>Prices on this sheet are in</strong>: CAD, USD, EUR, GBP, or <strong>Other</strong> and type the code (like CHF).</li>
-  <li>If retail is in a different currency, open <strong>Retail in another currency</strong> and pick it. Otherwise leave it on <strong>Same</strong>.</li>
-  <li>Optional: add a <strong>Note for the reader</strong>, for anything the sheet doesn't say.</li>
-  <li>Press <strong>Read line sheet</strong>. A PDF or photo can take up to a minute; the button reads <strong>Reading the line sheet…</strong></li>
+  <li><strong>Choose the files</strong>. Add as many as you have, up to 32 MB each.</li>
+  <li>Optional: add a <strong>Note for the reader</strong>, for anything the documents don't say.</li>
+  <li>Press <strong>Read N documents</strong> (or <strong>Read the document</strong> for one). It can take a minute; the sheet reads <strong>Reading N files</strong> meanwhile.</li>
 </ol>
 
-The result shows above the form, for example **Styles updated: 24 added. Unmarked prices read as USD. 18 photos from the sheet added to 24 styles.** Read any notes listed under it.
+ThreadCloud works out what each file is, and its currency. It asks only when the documents do not say: **The documents do not say the currency of 12 prices. Say it once for all of them.** Pick it under **Prices are in** (CAD, USD, EUR, GBP, or **Other** and type the code like CHF), and open **Retail in another currency** if retail differs. Then press **Set the currency**.
+
+The result shows at the top, for example **Styles updated: 24 added.** Under **What each file gave** you see what each file brought, and **Price lines with no style** lists prices that matched no style. A file that gave no styles sits under **Not used**: press **Read as line sheet** to read it again as one, or **Read as price list** from the list of files that were used. When styles are still missing photos, **Photograph the samples** walks you through shooting them.
+
+When you sell as a distributor, **Prices to stores** at the foot of the sheet shows how many styles are priced and the markup used.
 
 ### How the currency is decided
 
@@ -183,6 +185,14 @@ A style's first photo is the one shown on its row and on orders.
 ### Removing a wrong photo
 
 If a photo landed on the wrong colour, or is simply wrong, open the style, tap **Remove a photo**, and press **Remove** beside it. The page reads **Photo removed from this style.** It comes off this style only: the same photo on another colour stays. The next photo becomes the first.
+
+## Collections, delivery for a group, and hiding a season
+
+- **Collections.** A capsule, a sub-brand or a collaboration can sit as its own group in the season. The main group is headed by the brand's name. A style's page has a **Collection** sheet to move it.
+- **Delivery for all N.** When the season has more than one delivery window, each group ends with **Delivery for all 12**: pick one window and press **Set for 12 styles**. It shows only on the full book, not when you are looking at the styles to check. A single style can also have its own window on its page. A style with none takes the season's first window.
+- **Add colours.** On a style's page, **Add colours** takes the colour numbers in one line, like **27 34 16 51**, and makes each one the same article in its own colour.
+- **Delete this style.** At the foot of a style's page, after a confirmation. A style that is already on an order stays on that order.
+- **Hide this season.** At the foot of the season, **Hide this season** takes it off your brand page, Write an order, Today and the scanner. Its styles, orders and earnings stay. A hidden season shows **Hidden** with **Show it again**.
 
 ## Setting up the season
 
@@ -257,7 +267,7 @@ If someone reads the sheet again while you have a style open, nothing you press 
 
 ## A distributor's prices to stores
 
-Only a distributor sees this. On the brand page, under **On ThreadCloud**, press **Your prices to stores**. You set what stores pay you for the brand: a markup from retail or your own price per style, the currency you bill stores in, and your costs (shipping %, duty %, **Broker, per unit**), kept under the **Landed cost** row. A price typed on a style wins. Until you save, the buyer sees **Price to come**. Press **Save** and you return to the brand page, which reads **Your prices are saved.**
+Only a distributor sees this. On the brand page, under **On ThreadCloud**, press **Your prices to stores**. You set what stores pay you for the brand: a markup from retail or your own price per style, the currency you bill stores in, and your costs (shipping %, duty %, **Broker, per unit**), kept under the **Landed cost** row. A price typed on a style wins. The brand's markup is worked on your landed cost, and a style can carry its own markup or a final price: tap the style in the season book, and press **Use the brand's markup** to go back. Once an order is sent, its prices no longer change. Until you save, the buyer sees **Price to come**. Press **Save** and you return to the brand page, which reads **Your prices are saved.**
 
 ### The exchange rate
 

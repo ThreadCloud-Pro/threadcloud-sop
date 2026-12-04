@@ -14,7 +14,7 @@ On every order after parse, before push. The background pass usually runs on its
 </div>
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a button name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -153,6 +153,8 @@ Walk down the fields top to bottom:
 | Fabric content | Matches the linesheet (this is the most common AI miss) |
 | Country of Origin | Only "prestige" origins get mentioned in description (Italy, Japan, etc.) |
 | Category/Subcategory | Should be correct from parse. Verify. The **Category** picker on a style offers the order's own category and subcategory pairs (for example Footwear, then Lace-up). A value already stored that the list doesn't carry still shows, and is left alone unless you change it. Changing only the subcategory resets the style's approval, so it is reviewed again. |
+
+When you correct a product's category or subcategory (here, on the style's page, or by hand-picking a category on Parse & Build for a style already on Shopify), that product's past sales move to the new category too. [Merchandising](/planning/trading/) and the [buying plan](/planning/buying-seasons/#the-brands-buying-plan) then count its history under the category it is in now. Only the category and subcategory move; the season, stock type and prices on past sales stay as they were. Nothing is written to Shopify. A product whose styles disagree about the category across its orders is left alone. Corrections made before this existed were caught up once, automatically, in the background: there is no button for it. A bulk import or a Shopify sync does not re-file sales.
 
 Fields save as you edit them. If a save fails, the editor shows "Your change could not be saved." with a <strong>Retry saves</strong> button. While a product is saving, or has a failed save, the page will not let you open another product or leave the tab: you get <strong>Stay and finish</strong> or <strong>Leave without saving</strong>.
 

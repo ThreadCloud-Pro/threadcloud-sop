@@ -9,7 +9,7 @@ description: One-off made-to-measure and special orders. Drop in the supplier co
 Custom orders are one-off special orders: a made-to-measure suit, a special-order jacket, a monogrammed tie, anything you buy for one customer (or a few customers on one maker's order). You start from the maker's confirmation, review the details, send the products to Shopify so they can be scanned at the register, and receive and tag them when they land.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 This screen is labelled <strong>Custom orders</strong> in the app (it used to be called MTM). If a button name here doesn't match, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -121,7 +121,9 @@ Once received, **What came in** shows the **Final cost**, the **Retail price** a
 
 ## On the sales floor (POS)
 
-There is no special tile or cart for custom orders. When **SEND TO SHOPIFY** runs, each piece (or each suit, which is one product) becomes a Shopify product that sells only at the register, never online. Its SKU is the order's code and the piece's number, the same code printed on its label.
+There is no special tile or cart for custom orders. When **SEND TO SHOPIFY** runs, each piece (or each suit, which is one product) becomes a Shopify product that sells only at the register, never online. Its SKU is the order's code and the piece's number, the same code printed on its label. The code starts **MTM** when any garment has try-on adjustments (a true made-to-measure order) and **CUST** otherwise, for example a special-order jacket. A measurement on file, or a test size tried, does not make an order MTM.
+
+On the order's review page, the **Order SKU** group says which it will be (**SKU starts CUST, not made to measure**). To change it, for example a made-to-measure order that has body measurements only, pick **MTM** or **CUST** under it (**Work it out** goes back to ThreadCloud's own answer). The choice saves with the page. Once any garment has a code, or has been sent to Shopify, the SKU is fixed (**The SKU is fixed: it is in Shopify and on labels.**) and a code that exists is never renamed. Scanning, sales and receiving all accept both prefixes.
 
 When the customer collects, **scan each tag at the register** and ring it up like any other sale. Add the customer to the cart in POS before you take payment: Shopify credits the salesperson and the customer natively. No draft order is created.
 

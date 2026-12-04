@@ -9,7 +9,7 @@ description: The master list of brands, suppliers and agents, who each brand ord
 **Brand network** in the ThreadCloud menu is the directory of every brand you carry, the suppliers who bill you, and the agents who introduce brands. Each brand opens to its **brand record**: its facts, its fit, its photography and its people.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a tab or field here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -30,6 +30,10 @@ Before the first order with a new brand. A brand needs a record and a code befor
 Three tabs: **Brands**, **Suppliers**, **Agents**. In the new design the search box comes first on the page, with the **Add** button for the tab you are on beside it. One search finds brands, codes, suppliers and people at once (it reads "Search brands, suppliers, people" on **Brands**, and the matching words on the other two tabs). There is no row of counts above the list: the tab names the total, and a count appears over the list only while a search or filter narrows it.
 
 Each brand tile shows its code, its name, **· inactive** if it is no longer active, **biller pending** if it has no supplier, and **Foundation ✓** or **Draft** for the state of its brand facts. Click a tile to open the brand record.
+
+### Hide a brand, a supplier or an agent
+
+A record you no longer use can be hidden without deleting it. Click it in the list to open its sheet and press **Hide brand** (or **Hide supplier**, **Hide agent**). The row reads "Moves it to Status: Inactive". A hidden record leaves every list except **Status → Inactive**, where **Unhide** brings it back. Only people who can edit the network see the button. Suppliers and agents have the same **Status** chip as brands, with **Any** and **Inactive**. The sheet also holds **Open page** for the full record.
 
 ### Add a brand
 
@@ -77,6 +81,8 @@ A brand opens to rooms: **About**, **Models**, **Kit**, **People** and, in the n
 
 - **Brand details**: brand name and brand code. Click **Save details**.
 - **The Foundation**: source-cited facts about the brand, such as **Headquarters**, **Founders**, **Heritage**, **Known for**, **Typical materials** and **Typical construction**. Click **Research with Claude** to fill them from the brand's own sources (it needs an Anthropic key under **Settings → Connections & sync → AI connection**; see [AI &amp; Pipeline](/settings/ai-models/)). Edit anything, then **Save draft** or **Approve**. Approved facts feed product descriptions. **Do not claim** lists things the copy must never say.
+- **From [agency], your agent**: when you have confirmed an agency for the brand and it uses TC Wholesale (see [Orders from an agency](#orders-from-an-agency)), what the agency states about the brand shows here, one group per agency: **Story**, **Founded**, **Country of origin**, **Made in**, **Mills and fabrics** and **Construction**, each with the date the agency set it. Tick the facts you want and press **Take into your brand record**. They go into the Foundation as the agency's words, with its website as the source, and the Foundation goes back to **Draft** until you **Approve** it again (**Taken. Review it below, then approve it.**). An agency with no website reads "add a source link to a taken fact before your storefront shows it". Whatever a taken fact replaced is kept under **Replaced values**, each with **Put back**. Nothing from the agency reaches descriptions or the storefront until you approve it. Only people who can manage the brand's record can take; others see the facts only.
+- **Kit from [agency]**: the agency's logo for the brand, and each season's lookbook, line sheet and campaign images, each with **Open**. A season's files show only if you ordered that season from the agency, not counting drafts or cancelled orders.
 - **Description intro**: your own opening line for this brand's product descriptions.
 - **Billed via** and **Agency**: the brand's supplier and agent. **Billed via** in the brand's header opens the same **Billed via** sheet as **Change biller**: pick **Biller pending**, **Direct** (the brand bills you itself) or one of your suppliers. When a purchase order has no one to send to, the PO page links straight to this sheet, already open.
 - **Order portal** (shown as **B2B portal** in the classic design): the brand's wholesale ordering website and its login, if it has one. **Add B2B portal** saves the platform, link and login (stored encrypted; any staff can reveal it). Once saved the card reads **Open [portal]** and **Manage portal**. This is your login to the brand's ordering site; it is not something the brand sees.

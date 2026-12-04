@@ -9,7 +9,7 @@ description: Send approved products from Enrich to Shopify as drafts, send later
 Pushing is how a product gets into your Shopify store. You push from the **Enrich** tab. The first push creates the product in Shopify as a **draft**, with its sizes, SKUs, cost, price, photos and product details. Later pushes send your edits to the product that is already there.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-04</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -100,6 +100,7 @@ Each product's footer shows one line for what happened:
 
 - **Pushed to Shopify**: the push created the product.
 - **Updated on Shopify**: the push updated a product that already existed.
+- **Updated on Shopify as you approved it. Enrich had not finished its review.**: the product was already live and you had approved it, so the push went through even though Enrich's own review of the order was still open. An approved product that is already on Shopify always pushes; Enrich's review never holds it back. A push still refuses a row that was rebuilt or skipped since the page loaded.
 - **Not everything landed:** followed by what didn't go through (a cost, a product detail). Fix it and push again.
 - **Fields changed during that push, so push again.** Something was edited while the push was running.
 - A failure names its reason. A failure doesn't always mean nothing landed: the product may already exist in Shopify with the write unfinished. Push again. Never create the product a second time by hand.
