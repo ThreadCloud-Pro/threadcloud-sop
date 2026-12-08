@@ -9,7 +9,7 @@ description: One brand's performance in Merchandising, its products ledger and s
 Every brand in Merchandising has its own page: how it sold in the period, how its season is going, what is on hand now, and every product you bought from it. Its **Letter** tab turns that into a page you can share with the brand.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-17</div>
+<div class="callout-title">Last verified against the app: 2026-12-08</div>
 If a tab or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -18,25 +18,33 @@ If a tab or label here doesn't match the app, it changed and this page is stale.
 - From **Merchandising → Overview**, click a brand name in the **Brands** table.
 - Or use the search in the Merchandising header and pick a brand.
 
-The header reads **Merchandising › Brand name**, and **Overview** stays marked in the tab row. The period picker works as on the Overview. See [Merchandising](/planning/trading/#the-period-picker).
+The header reads **Merchandising › Brand name**, and **Overview** stays marked in the tab row. With no dates in the link, the page opens on the selected season from its start to today (or to its end, once the season is over). A season that has not opened yet, or no season, opens on the month so far. On **Performance** a range control replaces the period picker (see below). The **Letter** tab keeps the period picker. See [Merchandising](/planning/trading/#the-period-picker).
 
 ## Performance
 
 The **Performance** tab is the default.
 
+### The range
+
+One control sits at the top: **This season** (season to date, the default), **Last season**, **28 days** (the last 28 full days), **12 months** and **Other dates**, which opens the date sheet. The range is stated once under it, for example "FW-26 · Aug 1 to Dec 7 · day 129 of 184".
+
 ### The figures
 
-| Group | Figures |
-|---|---|
-| The period you picked | **Units sold**, **Net sales**, **Gross margin** |
-| The season | **Sell-through**, **Delivery fill**. **Season page** opens the season in Merchandising. These count every product except STOCK and NOS, as the [Seasons page](/planning/trading/#what-the-season-figures-count) does. |
-| **Private to you** (click to open) | **Season net sales**, **Season margin**, **Plan** (the brand's target, OTB left and OTB used) |
-| **Now** | **On hand**, **Cover** (weeks). **Stock** opens the Stock tab filtered to this brand. |
+The page is five groups of figures under that control, and a short list above them when something needs a look.
 
-<div class="callout callout-info">
-<div class="callout-title">Private to you</div>
-The figures under the lock are your own finance and plan. They never appear on the Letter.
-</div>
+| Part | What it shows |
+|---|---|
+| **Needs a look** | Up to three rows, the biggest dollars at cost first, and not drawn when nothing qualifies. The signals are **Slow**, **Overstocked**, **Running out** and **Short delivery**. A **Short delivery** needs every order of the brand's season to be past its delivery end date. |
+| **Selling** | How the season is selling against the plan, with the gauge and its target tick. It reads the same buying plan as the [plan pages](/planning/buying-seasons/#the-brands-buying-plan), so the figures match. |
+| **Money** | **Net sales** and **Margin** for the range, and last year's net sales for the same dates. Where last year is not held, the comparison line is left off. |
+| **Stock today** | What is on hand and the weeks of cover. It does not move with the range. |
+| **By category** | One row for each category, from the buying plan. A row opens the [category page](/planning/buying-seasons/#a-category-page). |
+| **Deliveries** | What was received, what is still owed, and NOS reorders in the range. |
+| **Next season** | The plan, what is booked and the change, with a link to the brand's buying plan page. |
+
+When the range holds any custom orders, one quiet row says so. A figure ThreadCloud cannot work out is left out, never drawn as zero, and one **Not stated** line at the foot gives the reasons. If a read fails the rest of the page still opens, and only that figure reads **Not stated**.
+
+**Selling** and **By category** are the buying plan's season to date, so they follow the season the range ends in, not an arbitrary 28 days.
 
 ### Products
 
@@ -56,6 +64,8 @@ Every style you bought from the brand. Columns: **Product**, **Ref**, **Landed**
 The **Letter** tab prepares a page for the brand: what sold, sizes, sell-through and delivery, for the period you picked. The tab label shows the letter's state, and the **Letter** column in the Overview's Brands table reads **Draft** or **Shared**.
 
 The left side, **What Brand will see**, is the preview. The right side holds every action, in the order you take them.
+
+The Letter opens on the same default as the Overview: the selected season to date.
 
 <ol class="steps">
   <li>Pick the period in the period picker. The heading reads <strong>Letter · period</strong>.</li>
@@ -89,7 +99,9 @@ The letter groups the brand's goods by how they were bought, in this order, with
 3. **Stock and NOS**.
 4. **Special orders**: stated by category and counts only. A special order never shows its title, which could name a customer.
 
-Every section and tile counts over one window, and the figures tie out (reorders, sizes, holds and references add up to the tiles). The season's tile carries **Delivered %** and **Received at cost**. Sell-through is stated on the season's tile only, since it is a season figure. Dates read in words. A section the brand has nothing in is left out.
+The dates you chose set the masthead, the period label, **All Brand** and every section except one: the buy-season section (for example **Fall &amp; Winter 2026**) keeps counting from the day its goods first landed to today, and its heading says so ("Fall &amp; Winter 2026, since it landed July 2"). The tiles of that section therefore do not add up to **All Brand**. Inside each section the figures tie out (reorders, sizes, holds and references add up to the tiles). The season's tile carries **Delivered %** and **Received at cost**. Sell-through is stated on the season's tile only, since it is a season figure. Dates read in words. A section the brand has nothing in is left out.
+
+A Resort or Pre-Fall product sits in the season it sells in (Spring &amp; Summer or Fall &amp; Winter), not under **Other seasons in the store**.
 
 ### The share link
 
@@ -99,7 +111,7 @@ If a brand rep tells you their link opens a page that reads **This link was cut 
 
 ### Versions and links
 
-- **Versions** lists every letter you shared for the period, with its status: **Active**, **Superseded**, **Expired** or **Disabled**. **Show share link** recovers the link for the active version.
+- **Versions** lists every letter you shared for the period, with its status: **Active**, **Superseded**, **Expired** or **Disabled**. **Show share link** recovers the link for the active version. A brand with no letters says **None shared yet.** If ThreadCloud cannot read the versions at that moment, it says **Shared versions could not be read right now. Try again.** with a **Try again** button, and does not say none were shared.
 - **Live links from other periods** lists every link that is still working for a period other than the one on screen, with its period, version, when it was published and when it expires. **Show share link** on any row recovers it. So a link you sent for last season is never lost because you changed the period picker.
 - A link lasts 365 days. Sharing a new version supersedes the old one.
 - **Disable this period's links** turns off the links for this period.
