@@ -9,7 +9,7 @@ description: Send approved products from Enrich to Shopify as drafts, send later
 Pushing is how a product gets into your Shopify store. You push from the **Enrich** tab. The first push creates the product in Shopify as a **draft**, with its sizes, SKUs, cost, price, photos and product details. Later pushes send your edits to the product that is already there.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-04</div>
+<div class="callout-title">Last verified against the app: 2026-12-08</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -66,6 +66,8 @@ The confirmation spells it out:
 - The product's photos, hero first
 - Product details Shopify filters and the product page read: category, subcategory, fabric, fit, country of origin, care, pattern, occasion, colour group, weight, HS code, and the fields that depend on the product (lapel, collar, and so on)
 - Measurements, and the size chart on the product page when the product has a brand model
+
+The season written on the product (the season tags and the season detail) is the season it sells in. A Resort order writes Spring &amp; Summer (for example SS-27, not RESORT-27) and a Pre-Fall order writes Fall &amp; Winter (FW-26, not PRE_FALL-26). Products already in Shopify are not rewritten by this: they change only when you push them again.
 
 Every product is also tagged with `tc-imported` and `tc-order-` plus the order number, so you can pull up a whole order in Shopify admin. When a size has no barcode, its SKU is written into the barcode field, so the hang tag and Shopify's own barcode labels scan to the same product.
 

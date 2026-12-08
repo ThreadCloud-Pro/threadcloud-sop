@@ -9,7 +9,7 @@ description: Set a season's open-to-buy, split it by category and brand, see wha
 Open to buy is the season budget you haven't spent yet. In ThreadCloud you set it on the season page in **[Buying Plan](/planning/buying-seasons/)**, plan each brand on its own page, and check each order against it on the order's **Plan** tab.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-04</div>
+<div class="callout-title">Last verified against the app: 2026-12-08</div>
 If a column or button here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -62,7 +62,7 @@ Three kinds of money sit beside the brand's booking. Together they are what you 
 
 | Reserve | What it is |
 |---|---|
-| **NOS reserve** | Money held to keep NOS (never out of stock) pieces on hand. It is worked out from the brand's NOS sales and the **NOS cover** weeks in the plan settings. Until it can be, it reads **NOS reserve not set**. |
+| **NOS reserve** | Money held to keep NOS (never out of stock) pieces on hand. It is worked out from the brand's NOS sales and its NOS cover, shown as "≈ CAD X" with the cover under the name (for example **5 wk cover · proposed**). ThreadCloud proposes the cover from the brand's reorder history: the weeks a reorder takes to arrive plus the usual gap between reorders, between 2 and 12 weeks. A brand with fewer than 3 reorders gets the store's default, 4 weeks. **Change** opens the plan settings, where **Weeks of NOS stock to keep** is one figure for all brands, with the basis above it (for example "3 wk to arrive + 2 wk between reorders, from 6 reorders"). The row is left off only when the brand has no NOS sales, no NOS stock and no NOS spend. |
 | **STOCK reserve** | Money held for in-season repeats of STOCK pieces. A figure you type in the brand's plan wins. Where none is typed it reads the repeats reserve from the order's Budget tab and says so (**From the Budget tab's repeats reserve**). One figure, never added twice. |
 | **Customer orders** | Money for customer orders and made to measure. It sits beside the budget and is **never deducted** from it. It is left out of sell-through and every risk figure. |
 
@@ -70,7 +70,7 @@ Three kinds of money sit beside the brand's booking. Together they are what you 
 
 ### Budget left
 
-**Budget left** is the brand's allocation, less what Booking has already spent (the brand's other orders plus the one you are building), less, for NOS and for STOCK, the larger of its reserve and what is already used on it. Customer orders never reduce it. Spending on NOS or STOCK draws down its own reserve and is not counted twice.
+**Budget left** (marked **incl. proposed NOS** while its NOS hold rests on a proposed cover) is the brand's allocation, less what Booking has already spent (the brand's other orders plus the one you are building), less, for NOS and for STOCK, the larger of its reserve and what is already used on it. Customer orders never reduce it. Spending on NOS or STOCK draws down its own reserve and is not counted twice.
 
 - It can go negative. It then reads **Over budget** and never blocks you.
 - While a line has no cost yet (ordinary in the middle of a build), or a style has no stock type, it reads **Not known** and says why (**N pcs no cost**), rather than show a figure on a partial spend.

@@ -17,7 +17,7 @@ description: How the store and each brand are selling. The Overview with its Bra
 | **Money** | Store financials for a period. See [Money](/planning/money/). |
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-08</div>
 If a tab or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -107,12 +107,14 @@ The store table: one row per brand, the heart of the Overview.
 - **Show all N brands** shows the full list.
 - **CSV** downloads the table as you see it.
 
-### Sales and purchases by stock type (new design)
+### Sales and received by stock type (new design)
 
-Two short sections sit under the figures, each a single bar split into the stock types, with the amounts and shares listed beneath it.
+Two short sections sit under the figures, each a single bar split into the stock types, with the amounts and shares listed beneath it. They are twins: the same four rows, one for what sold and one for what came in.
 
 - **Sales by stock type** splits the window's net sales (for example Booking, STOCK, NOS and Customer). It reads **No sales in this window.** when there are none.
-- **Purchases at cost by stock type**, headed with the season (for example "· FW-26"), splits what the season's orders cost. It reads "N units have no cost" while some units are uncosted, and **Nothing is on order for this season.** when there is nothing. **Includes estimated FX** appears where an estimated exchange rate was used.
+- **Received at cost** splits what you received in the page's own dates by **Booking**, **Stock**, **NOS** and **Customer**, each as an amount and a share (for example "$4,200 · 31%"), at the cost frozen when the goods were received. **Customer** is custom and made-to-measure orders received in the dates, at the maker's cost. Pieces with no cost are left out of the amounts, and a note says how many ("N pcs received with no cost, not counted"). When none of the pieces has a cost it reads **Not known**, with the count of pieces with no cost. **By product type** on the section opens a sheet with one row for each category and a **Total**, counting exactly the same receipts as the bar. It replaces the old **Purchases at cost by stock type** section, which showed what the season's orders cost.
+
+Only stock received through ThreadCloud receiving counts. A product received in parts is dated by its first delivery, so a later top-up falls in the first delivery's dates.
 
 A split that can't be proved shows the sentence the page states for its cause, never a guess.
 
@@ -153,6 +155,8 @@ Any figure ThreadCloud can't prove shows a mark instead of a number. The reason,
 ## Seasons
 
 One buying season over its whole life. Pick the season in the period picker (the **Season** picker in the new design). Filters: Brand, Category, and one Stock type.
+
+A Resort or Pre-Fall product counts in the season it sells in. Resort (CR) products read as Spring &amp; Summer and Pre-Fall (PF) products as Fall &amp; Winter, so a Resort 2027 product counts under SS-27 rather than as a season of its own.
 
 ### What the season figures count
 
