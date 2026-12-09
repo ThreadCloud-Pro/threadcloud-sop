@@ -9,7 +9,7 @@ description: One brand's performance in Merchandising, its products ledger and s
 Every brand in Merchandising has its own page: how it sold in the period, how its season is going, what is on hand now, and every product you bought from it. Its **Letter** tab turns that into a page you can share with the brand.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-08</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 If a tab or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -35,7 +35,7 @@ The page is five groups of figures under that control, and a short list above th
 | Part | What it shows |
 |---|---|
 | **Needs a look** | Up to three rows, the biggest dollars at cost first, and not drawn when nothing qualifies. The signals are **Slow**, **Overstocked**, **Running out** and **Short delivery**. A **Short delivery** needs every order of the brand's season to be past its delivery end date. |
-| **Selling** | How the season is selling against the plan, with the gauge and its target tick. It reads the same buying plan as the [plan pages](/planning/buying-seasons/#the-brands-buying-plan), so the figures match. |
+| **Selling** | How the season is selling against the plan, with the gauge and its target tick. The gauge is named for the season, for example **FW-26 Booking sell-through**: it counts the Booking goods the plan is built on. One plain line under it gives the figure the brand's letter states for all of the season's goods, for example "All FW-26 goods: 432 sold, 415 left, 51% (as on the brand letter)". That line loads a moment after the page and is left off when the figure cannot be worked out. The gauge reads the same buying plan as the [plan pages](/planning/buying-seasons/#the-brands-buying-plan), so the figures match. Sell-through divides what sold by what sold plus what is available on hand now. Units already committed to an open order are not counted a second time. |
 | **Money** | **Net sales** and **Margin** for the range, and last year's net sales for the same dates. Where last year is not held, the comparison line is left off. |
 | **Stock today** | What is on hand and the weeks of cover. It does not move with the range. |
 | **By category** | One row for each category, from the buying plan. A row opens the [category page](/planning/buying-seasons/#a-category-page). |
@@ -88,7 +88,11 @@ If you change the sections after previewing, the screen says <strong>Refresh pre
 
 The brand sees the letter in the new design when the store's design is the new one, or when the store has switched on the new letter on its own. That is a store-wide setting, not your **Design** choice in [My preferences](/settings/store-health/#my-preferences). At this store brands see the new letter. The preview on the left shows the letter in the design the brand will see.
 
-The new letter reads like a product page. The brand and period sit at the top, then the performance as cards with a bar for each rate. Each product category is its own section with its subtotal, with the size curves per category and the products under a disclosure. The notes are stated once at the foot. A bar of links (**Performance**, **Products**, **Sizes**, **Notes**) jumps to each section. It reads the same on a phone and a computer. The foot of the letter has a small link, **What this letter is**, to a page that tells the brand what produced it.
+The new letter opens on one figure: the season's sell-through, with a bar and a line such as "248 sold, 333 left, day 130 of 184". It counts the season's goods of this brand. Where every piece was received through ThreadCloud, sell-through is sold over received. Where some pieces arrived before the store received through ThreadCloud, it is sold over sold plus left, the caption says so, and a note at the foot says some pieces arrived earlier.
+
+Under it, **What stood out** draws the few things worth the brand's attention as bars, such as a size that sold a larger or smaller share than it was booked. ThreadCloud fixes it when the letter is prepared, so it does not change afterwards. A letter prepared before this section existed does not show it. The detail is folded, one section open at a time: **By category**, **Sizes**, **Best sellers**, **Stock type mix** and, where you ticked it, **Sales at retail**. The notes are stated once at the foot. It reads the same on a phone and a computer, and **Download CSV** is at the top. The foot of the letter has a small link, **What this letter is**, and the "Sent with" ThreadCloud mark that links to the ThreadCloud brands page. Letters already shared keep the same link and show in this design.
+
+The delivery block, and the received, booked and reordered figures, are left off the letter (page, data and CSV) until delivery fill can be reconciled.
 
 ### How the letter is laid out
 
@@ -99,7 +103,9 @@ The letter groups the brand's goods by how they were bought, in this order, with
 3. **Stock and NOS**.
 4. **Special orders**: stated by category and counts only. A special order never shows its title, which could name a customer.
 
-The dates you chose set the masthead, the period label, **All Brand** and every section except one: the buy-season section (for example **Fall &amp; Winter 2026**) keeps counting from the day its goods first landed to today, and its heading says so ("Fall &amp; Winter 2026, since it landed July 2"). The tiles of that section therefore do not add up to **All Brand**. Inside each section the figures tie out (reorders, sizes, holds and references add up to the tiles). The season's tile carries **Delivered %** and **Received at cost**. Sell-through is stated on the season's tile only, since it is a season figure. Dates read in words. A section the brand has nothing in is left out.
+The dates you chose set the masthead, the period label, **All Brand** and every section except one: the buy-season section (for example **Fall &amp; Winter 2026**) keeps counting from the day its goods first landed to today, and its heading says so ("Fall &amp; Winter 2026, since it landed July 2"). The tiles of that section therefore do not add up to **All Brand**. Inside each section the figures tie out (reorders, sizes, holds and references add up to the tiles). Sell-through is stated on the season's tile only, since it is a season figure. Dates read in words. A section the brand has nothing in is left out.
+
+Inside the buy-season section, where a product starts counting depends on how it was bought. Booking and in-season Stock reorders count from the season's first sale, the same start the brand page uses. NOS counts from the start of the season's window. Customer orders stay out. Before the window opens, a sale counts only when it carries the season, so a carryover's sales from an earlier season stay out. Every season figure on the letter (the hero, categories, best sellers, What stood out, net sales, the size curves and the CSV) follows this one rule, and the size curves read the season to the letter's date, not the dates you picked.
 
 A Resort or Pre-Fall product sits in the season it sells in (Spring &amp; Summer or Fall &amp; Winter), not under **Other seasons in the store**.
 

@@ -9,7 +9,7 @@ description: Make your existing Shopify products filterable. Scan, review the un
 Catalog setup brings the products already in your Shopify store up to ThreadCloud's standard: category, colour, size, pattern, season and stock type. Once published, they show up in your storefront filters and in Merchandising. The page is titled **Clean Catalog**.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 If a tab or button here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -69,7 +69,7 @@ From the top:
   <li>If the row is a service, such as an alteration, and not something you sell, click <strong>Not a product (service)</strong>. It leaves the review list and nothing is written to Shopify.</li>
 </ol>
 
-Every row and the review sheet show the product's **SKU** and a **View in Shopify** link, so you can check the real product before you decide. Services stay out of review and publishing. Products created for a custom order are left alone by Clean Catalog, so they never show up here.
+Every row and the review sheet show the product's **SKU** and a **View in Shopify** link, so you can check the real product before you decide. Services stay out of review and publishing. Products created for a custom order are left alone by Clean Catalog, so they never show up here. So are the price placeholders a store keeps only to ring up a custom order at a set price: a special order product whose every SKU is a plain number equal to its price. They are skipped with the reason "Custom order price placeholder, not merchandise" and never enter the review list.
 
 <div class="callout callout-tip">
 <div class="callout-title">"To review" doesn't mean wrong</div>
@@ -119,6 +119,8 @@ When some products did not finish, a **Problems** section names how many, for ex
 - **Try again** checks them again. If a catalog repair is still running, it says so; try again when it finishes.
 - **Dismiss** takes them off the list without writing anything to Shopify. Products that may be partly written are kept, so they can still be fixed or undone.
 - **See the products** opens the **Problems** tab, with the reason on each product. A product repair from Reorder that failed shows **Retry repair** there.
+
+A row on the **Problems** tab opens with its real values (catalog family, category, subcategory, colour group and pattern), not blanks, and you can fix and save it like a row in review. Saving reopens the row for review, and the next pass applies it. A row that is being published, still being read, already published or mid-repair tells you what to do instead. Shoe runs that open on a European half size, such as 40.5 or 41.5, now read as European shoe sizes, so those rows stop failing for "no verified size scale". A row that already failed on this heals when you press **Try again**.
 
 ### Products that change in Shopify
 

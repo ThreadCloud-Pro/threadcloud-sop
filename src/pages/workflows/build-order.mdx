@@ -9,7 +9,7 @@ description: Start a buying order, drop the order and the appointment photos on 
 Parse & Build is the first tab of every buying order. You drop the supplier's order and everything from the appointment onto one table, press **Parse**, and ThreadCloud reads it into products with sizes, quantities, costs and prices. You check what it built, then send the purchase order and move on to Enrich.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-04</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 This screen used to be called Build Order. If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -102,15 +102,15 @@ While it reads, each sheet shows as a card that fills as it goes (**Waiting**, *
 
 To abandon a parse, press <strong>Stop</strong> on the live line. That discards this parse and keeps whatever was already on the order.
 
-Once Parse runs, the notes you typed show as plain text labelled **Sent with this order**. When it finishes, the table shrinks to one band, for example "24 styles woven." with the time, sheets, units, cost and IMU under it, and your products show underneath. Use **+ Add files** on the band to add more later, and **Context** to see the files and notes again.
+Once Parse runs, the notes you typed show as plain text labelled **Sent with this order**. When it finishes, the table shrinks to one band, for example "24 styles woven." with the time, sheets, units, cost and IMU under it, and your products show underneath. Use **+ Add files** on the band to add more later, and **Context** to see the files and notes again. Once the order holds photos, **Download N photos** sits beside **Add photos** in the Context row and saves the whole roll as one ZIP (the same files the phone gives, named by brand, piece and role). It reads **Preparing...** while the ZIP builds, and is left off when the order has no photos.
 
 Spreadsheets are read in English, French, Italian, Japanese, German and Spanish, including a header that mixes languages, and cover and terms rows are skipped rather than turned into styles. A maker's workbook with a cover sheet first is read from every sheet.
 
 If a sheet shows **Could not read**, try it once more, then ask the supplier for an Excel or a cleaner PDF. See <a href="/runbook/">If something breaks</a>.
 
-### The plan strip
+### The plan
 
-When the order belongs to a brand in a buying season, a strip at the top of the page shows the brand's plan counting down as you add rows: **Budget left**, **Left to pick**, **Styles left**, the reserves, and each planned category with its subcategories. It only reads, and going over the plan never blocks you. See [Budget & OTB](/planning/budget-otb/#the-strip-on-parse--build) for what each part means.
+Parse & Build no longer carries the brand's plan strip, so the drop zone and your products stay at the top of the page. The plan lives on the order's **Plan** tab, one tap away: budget left, the reserves, each planned category and what is on order. It reads the saved order, so it updates when you save quantities and costs, not as you type. See [Budget & OTB](/planning/budget-otb/#the-plan-tab-on-an-order) for what each part means.
 
 ## Stage 4: Check the order
 
@@ -164,6 +164,16 @@ Each product shows its article, title, colour, sizes and quantities, cost, MSRP 
 | **Sizes and quantities** | Always check against the paper. This is the most common parse error. |
 | **Cost** and **MSRP** | The wrong column was read, or a price is missing. |
 | **Stock type** | Tap the badge to change it. |
+
+In **Grid**, each row leads with the product's photo (tap it to enlarge), and every size cell is a visible box, hairline when empty and white with a strong border once it holds a quantity.
+
+An open product is a calm card that does not scroll on its own, so the page scrolls instead. On a computer it has two columns, the photos on the left and the details on the right. On a phone the photos come first.
+
+- **Photos**: one large main photo, then every photo as a small square, with an add tile last and **Match photos** as plain text under them. Tap a small photo to see it large, and **Make main photo** puts it first. **Rotate** and **Remove** sit in a plain row under the main photo.
+- **The top of the card**: the product's name, one line with its article, colour, category and stock type, and one status line. It reads, for example, **2 to check**, with each field a link, or **Ready**.
+- **Sizes**: the size boxes with the units total and the arrows that shift the quantities.
+- **Cost and price** in one row: **Cost**, **Duties**, **Line discount**, **Landed** (with a **how** link that opens the breakdown), **MSRP** and **Margin**. When the price is worked out from the cost, a note under **MSRP** says so, for example "From cost at 2.5×". Once you type a price, **Use cost price** clears it again.
+- **Details**: always open on a computer, folded on a phone.
 
 To add a product the supplier added later, click <strong>+ Add Product</strong>. To move a whole group of products to a different size scale, use that group's size scale control. <strong>Reassign and reset</strong> clears the group's quantities, because the old size columns don't carry over.
 

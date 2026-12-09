@@ -17,7 +17,7 @@ description: How the store and each brand are selling. The Overview with its Bra
 | **Money** | Store financials for a period. See [Money](/planning/money/). |
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-08</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 If a tab or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -77,17 +77,33 @@ Click **+ Filter** to add a filter for **Brand**, **Category** or **Stock type**
 
 ## Overview
 
+### The range
+
+One control at the top picks the range: **This season** (season to date, the default), **Last season** (the whole season before), **Last 28 days** (the last 28 full days, ending yesterday) and **Custom**, which opens the dates sheet. The range is stated once under it, naming the season and the day, with last year's matching dates beneath, matched by weekday. A running season counts through yesterday, and the line says so ("through yesterday"), so every figure shares one boundary with this morning's stock count. A short sentence, **The read**, says in words how the range is selling.
+
 ### The figures
 
-The figures are grouped by what they are counted over, with one heading per group:
+A strip of four figures sits under the range, then the stock you hold today.
 
-| Group | Figures |
+| Figure | What it is |
 |---|---|
-| The period you picked | **Net sales**, **Units sold** |
-| The season | **Sell-through**, **Delivery fill**. **Season page** links to the season. |
-| **Now** | **On hand**. **Stock** links to the Stock tab. |
+| **Net sales** | For the range, against the same days last year |
+| **Sell-through** | The season's, over its whole life. It divides what sold by what sold plus what is available on hand, so units committed to an open order are not counted twice. On a running season the note reads "lifetime, counted to now", because it counts today's sales while the rest of the page stops at yesterday. |
+| **Cover** (on a short range) | Weeks of cover at the range's own rate |
+| **Margin** | On the sales that have a cost |
+| **Today, on hand** | At cost. It does not move with the range. |
+
+On a season, a line under the strip splits what is on hand into this season, past seasons and other, and NOS.
 
 If no buying season exists yet, the page says **No buying season is ready.** and offers **See whole-store numbers** (Money) and **Open Buying Plan**.
+
+### Where the season's money went
+
+On a season range, ribbons at cost show **In**, **Sold** and **Here** (still here), split by stock type, for the season's own goods. **In** is what was received in the window on the season's own orders, plus NOS on hand at the start. **Sold** is the season's sales plus every NOS sale. Past-season Booking and Stock do not count. When the three do not add up, one **Adjustments** line shows the gap rather than hiding it. A piece with no cost is left out of the cost and counted apart, and one line under the ribbons says how many, with a link to each product so you can set its cost. A real cause, such as a cost in another currency or no stock count for the day, withholds the ribbons and says why.
+
+Under the ribbons, a card for each stock type shows its sold share and what is still here. **NOS** leads with weeks of cover against its reorder lead time, which reads "under a week" when reorders usually arrive within a week. **Customer** leads with the dollars awaiting pickup. The chart, **The season so far**, draws received and sold by week against last year, with a dotted **Expected** line from open orders' delivery windows. Chips filter it by stock type, and **All product types** filters it by category. On a short range, **What moved** replaces the ribbons.
+
+The stock on this page follows your filters. Pick a stock type and only that type counts in what is on hand, still here and the cards. Pick a subcategory and today's stock is not counted at all: the page says "Today's stock is not counted by subcategory" instead of showing an unfiltered figure. Expected receipts follow the stock type filter, and goods with no type are kept apart under **Not set**.
 
 ### Brands
 
@@ -101,7 +117,7 @@ The store table: one row per brand, the heart of the Overview.
 | **On hand**, **Cover** | Now. Cover is weeks of cover, for STOCK and NOS only. It counts the last 28 full days, ending last midnight, so it does not move during the day. |
 | **Letter** | The state of the brand letter for the period. See [Brand page](/planning/brand-page/#the-letter). |
 
-- **Brand rows ignore the subcategory filter.** The Sell-through tile and each brand's season sell-through read the whole season across all subcategories, so the rows match the tile and the Seasons page. The category, brand and stock type filters still apply.
+- **Brand rows ignore the subcategory filter.** The **Sell-through** figure and each brand's season sell-through read the whole season across all subcategories, so the rows match the tile and the Seasons page. The category, brand and stock type filters still apply.
 - **Filter brands** narrows the list as you type.
 - **Sort brands** by **Sold**, **Net sales** or **Season sell-through**.
 - **Show all N brands** shows the full list.
@@ -159,6 +175,8 @@ One buying season over its whole life. Pick the season in the period picker (the
 A Resort or Pre-Fall product counts in the season it sells in. Resort (CR) products read as Spring &amp; Summer and Pre-Fall (PF) products as Fall &amp; Winter, so a Resort 2027 product counts under SS-27 rather than as a season of its own.
 
 ### What the season figures count
+
+Sell-through on the Seasons page, the Overview and the brand rows divides what sold by what sold plus what is available on hand, not all physical stock. Units committed to an open, paid order are already in sold, so they are not counted again as stock. Every season's figure moves up a little where open orders are waiting.
 
 Season figures (**Sell-through**, **Units available**, **Received**, the receipt shortfall and **Delivery fill**, including each order's Received and Ordered in the delivery drill) count every product except STOCK and NOS, which are read on **Stock**. A line on the page says so: "Season figures, delivery fill included, count everything except STOCK and NOS, which are on Stock." The grain is the whole product (and, for delivery fill, the whole order line): a product's sales, receipts and stock are in or out together, so the rate never divides one group by another. **Net sales**, **Net units**, **Gross margin** and the sales split by stock type keep every stock type, special orders included.
 
@@ -278,7 +296,7 @@ Every product has a stock type (Booking, STOCK, NOS or Customer), and Merchandis
 
 <div class="callout callout-warn">
 <div class="callout-title">Comparing a period figure with a season figure</div>
-Net sales and Units sold are for the period you picked. Sell-through and Delivery fill are for the season's whole life. The group headings say which is which. Don't read a season figure as if it covered last month.
+Net sales is for the range you picked. Sell-through is for the season's whole life, counted to now. Don't read a season figure as if it covered last month.
 </div>
 
 <div class="callout callout-warn">

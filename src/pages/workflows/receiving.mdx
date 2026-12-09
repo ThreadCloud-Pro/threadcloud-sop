@@ -9,7 +9,7 @@ description: Count the box against the order, press Receive, print hang tags, cl
 When a box arrives, you open the order's **Receive** page, count what's in this box, and press **Receive**. ThreadCloud books the stock into Shopify, locks the exchange rate, puts the products on your Point of Sale, and prints the hang tags. It's usually done at the receiving table with a tablet beside the open box.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -129,6 +129,7 @@ If two products on the order share a name and colour, both carry a <strong>twin,
 
 - **Fewer than ordered:** enter what arrived. The rest stays owed and the order stays open.
 - **More than the current order, but within the PO the supplier was sent:** ThreadCloud asks you to confirm ("Some quantities exceed the current draft but fit the issued PO."). Check the carton and the PO first.
+- **Sizes left over from an earlier read:** if a product was read twice and the second read changed its size run (waists first, then waist and inseam), the first read's sizes are not shown as **not ordered** cells. A size with nothing ordered, nothing received and no Shopify variant is hidden. A size that was ordered, has anything received, or exists in Shopify always stays.
 - **A size you didn't order:** if the product already has that size in Shopify, it shows in the size run marked **not ordered**. Enter the count. It's kept separate, so it doesn't count against what the supplier still owes.
 
 ### Checks
