@@ -9,7 +9,7 @@ description: Sign a staff phone in from Settings, then shoot appointments and pr
 The phone app is the store's staff app for the phone: **Buy** by shooting photos into an order or a pre-owned lot, **Receive** a box, and **Sell** from the floor. It opens in the phone's browser and signs in as the person who approves it. It shows the design the person chose in **Settings → My preferences** (see [Settings and store health](/settings/store-health/#my-preferences)), so the same screen can look different from one person's phone to the next.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-09</div>
 The phone app is switched on per ThreadCloud. If <strong>Settings</strong> has no <strong>Phones</strong> tile, or the Phones page says <strong>The phone app is not switched on for this ThreadCloud yet.</strong>, it is not on for your store. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -60,13 +60,31 @@ The camera names the next photo over the viewfinder. On a product (opened from t
 
 #### A colour you only have a swatch of
 
-Sometimes the garment is not on the table, only a colour card or a swatch. At the start of a piece, tap the switch to **Hangtag or colour card**. The piece then asks for **Swatch**, then **Lining** and **Buttons** if you want them, then **Next piece**. It has no care label, front, back or side. On a custom order's camera there is no hangtag step: it starts at **Swatch**, then **Lining** and **Buttons**. A product's own camera does not have this switch yet.
+Sometimes the garment is not on the table, only a colour card or a swatch. At the start of a piece, tap the switch to **Hangtag or colour card**. The piece then asks for **Swatch**, then **Lining**, **Buttons** and **Close-up** (the cloth shot near) if you want them, then **Next piece**. Once the first swatch is shot, the choice that takes one more swatch off the same card reads **Another colour**. It has no care label, front, back or side. On a custom order's camera there is no hangtag step: it starts at **Swatch**, then **Lining** and **Buttons**. A product's own camera does not have this switch yet.
 
 Make showroom images from these later in Enrich (see [Showroom images](/workflows/enrich/#showroom-images)).
 
+#### Zoom and focus
+
+The camera has a round **1x / 2x** chip at the foot of the viewfinder, and you can pinch for anything between. A tap on the picture focuses at that point and shows a small ring for under a second. Phones differ. Where the camera has no zoom of its own, the picture is cropped from the centre (never past 2x), and where it cannot focus on a point, a tap does nothing. The torch button, top right, is unchanged, and brightness and colour stay automatic.
+
+### The appointment roll
+
+On an order that has no products yet, the order page lists **Pieces**: one card for each piece you shot, with **Next piece** between garments. The front shot is the card's picture, and a swatch piece shows its swatch. A piece with no front shot says **No front yet**. Tap a card to open the piece.
+
+- **The piece page** shows its shots under their names. Tap a shot to open **What is this photo?** and change what it is, for example from **Hangtag** to **Swatch**, so a colour card shot under the wrong name becomes a swatch card. **Add photo** asks what the photo is, then opens the phone's own picker. A photo added there refreshes the page once it has been read.
+- **A sample and its swatch card** become one card when each prints the same article code and there is exactly one of each on the appointment. The card keeps the sample's front, and its note lists the card's colours in words, such as "Navy, Olive +2 · 9 photos". Where there is any doubt (two samples of one article, two cards, or a code that is too short) every piece stays its own card.
+- **Goes with**: when a brand's sample tag and colour card print different codes, open the swatch card and tap **Goes with**, then pick the garment on the roll that has no swatch card yet. The two then show as one card. The sample's page shows a **Swatch card** row naming the card, marked **Linked by you**. **Separate from this sample** undoes a link you made. A link you make wins over a code match.
+
+Nothing is made on the desk from a card. When the order form is read, each piece is placed on its own.
+
+### Download the roll
+
+Once an order holds a photo, the order page shows **Download N photos** (for example "Download 86 photos"). It gives one ZIP of the whole roll, with a line beside it: "Downloads are 2048 px. Originals are not kept." Files are named by brand, piece and role, such as `eton-piece-01-front.jpg` and `eton-piece-01-close-up.jpg`. Two phones that each shot their own piece 1 come out as two pieces. A photo not in a piece is named `other-001` and up. A photo that cannot be read is left out and listed in `not-included.txt`. The same button is on the desk order's Build page (see [Build an order](/workflows/build-order/)).
+
 #### Hangtag, care label and swatch photos stay off Shopify
 
-Photos taken as a hangtag, a care label or a swatch are for you. They never go to Shopify as product pictures, and they are never a tile's main photo or a piece's hero. Products already on Shopify are not changed.
+Photos taken as a hangtag, a care label, a swatch or a close-up are for you. They never go to Shopify as product pictures, and they are never a tile's main photo or a piece's hero. Products already on Shopify are not changed.
 
 ## Pre-owned lots
 
