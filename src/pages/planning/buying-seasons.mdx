@@ -9,7 +9,7 @@ description: Every buying season in one place. How seasons are created, what eac
 **Buying Plan** is a tab in **Merchandising**, and the buyer's main planning workspace. It lists every buying season, and each season opens to its plan, its brands, its delivery cost and a comparison with an earlier season. Each brand opens to its own buying plan: how many pieces to book in each category, worked out from how the brand sold.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-10</div>
 If a tab or tile name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -144,7 +144,7 @@ Click a brand name on the season's **Plan** tab or **By brand** tab to open that
   <li><strong>Four figures:</strong> <strong>[Season] plan</strong>, <strong>Budget left</strong>, <strong>[Current] booked</strong> and <strong>[Current] will sell</strong>, as on the season page but for this brand. <strong>Set budget</strong> shows where the brand has no allocation.</li>
   <li><strong>Reserves:</strong> <strong>NOS reserve</strong> (with a line under it, such as <strong>NOS reorders in FW-26: CAD 3,700 · 37% of booking</strong>, left off when there are none), <strong>STOCK reserve</strong>, <strong>Customer orders</strong> (not deducted) and <strong>Total with the brand</strong>. See <a href="/planning/budget-otb/#each-brands-budget-and-what-you-hold-back">Budget &amp; OTB</a>.</li>
   <li><strong>Plan settings:</strong> <strong>Target</strong>, <strong>Cap</strong> and <strong>Brand minimum</strong> (a brand whose booking at cost is under it books nothing and reads <strong>Skip</strong>). A change applies to every brand, and the sheet says so.</li>
-  <li><strong>By category:</strong> one row or card per category. Click one to open its <a href="#a-category-page">category page</a>.</li>
+  <li><strong>By category:</strong> one row or card per category. Click one to open its <a href="#a-category-page">category page</a>. Where you may edit the plan, <strong>Change</strong> and <strong>Use suggested</strong> are there too (see <a href="#type-a-categorys-plan-in-pieces">Type a category's plan in pieces</a>), and an <strong>Approval</strong> group follows the table (see <a href="#approve-a-brands-plan">Approve a brand's plan</a>).</li>
   <li><strong>Units by stock type:</strong> a table of <strong>Booking</strong>, <strong>Stock</strong>, <strong>NOS</strong>, <strong>Customer</strong> and <strong>All</strong>: what sold last season, what this season bought and sold, and what is on hand.</li>
   <li><strong>Kept from the draft</strong> (only when the brand has a saved plan from an appointment or a PO send): one sentence and a table of <strong>Category</strong>, <strong>Draft</strong>, <strong>Booked</strong>, <strong>Kept</strong>, <strong>Your call</strong> and <strong>Total</strong>. It shows how much of ThreadCloud's suggested booking you kept; the rest of what you booked is your own call. The season page adds one quiet line under its figures ("Kept ThreadCloud's draft: 88% of CAD 16,000 on sent POs, 2 brands").</li>
   <li><strong>Fit on the model and the tag disagree</strong> (only if some do), then <strong>Data notes</strong>, closed: why a category books nothing or is not held, where the STOCK reserve came from, products with no model, and what ThreadCloud does not hold.</li>
@@ -153,14 +153,32 @@ Click a brand name on the season's **Plan** tab or **By brand** tab to open that
 
 ### How a category's plan is worked out
 
-For each category ThreadCloud reads the brand's own history. It looks at how last season's units sold week by week (the **curve**), how much has sold so far this season, and what is in stock now, and projects what the current season will sell by the end of its window. It divides that by your **Target** to get the pieces to book, takes off the **Carryover** on leftover stock, and applies the **Cap** and the brand minimum. The pieces are split by fit (the brand's own model names where the product is linked to a model, otherwise its fit tag) and by size. Each category row carries three year columns, **[Reference] sold**, **[Current] booked** and **[Buy] plan**, a **will sell** bar against the target, and:
+For each category ThreadCloud reads the brand's own history. It looks at how last season's units sold week by week (the **curve**), how much has sold so far this season, and what is in stock now, and projects what the current season will sell by the end of its window. It divides that by your **Target** to get the pieces to book, takes off the **Carryover** on leftover stock, and applies the **Cap** and the brand minimum. The pieces are split by fit (the brand's own model names where the product is linked to a model, otherwise its fit tag) and by size. The category table has six columns: **Category**, **[Reference] sold**, **[Current] booked**, **[Current] sold**, **[Current] will sell** (a bar against the target) and **[Buy] plan**, which stands out as the main figure. Reorders show as **+N reordered** under the booked figure. A piece count worked out from a dollar budget you typed reads **about N**, and on the category page **about N pcs at cost**. Each row also carries:
 
-- A **Signal**: **On target**, **Below target**, **Sells out** (the projection hit the stock), **Book nothing** (more is left than will sell) or **Not held**.
+- A **Signal**: **On target**, **Below target**, **Sells out** (the projection hit the stock), **Book nothing** (more is left than will sell) or **Not held**. **Below target** and **Sells out** show as a thin coloured edge on the row (amber and cobalt); the signal's words stay under the category name, so colour is never the only cue. **On target** has no edge. **Book nothing** and **Not held** rows collapse to one quiet line instead of a row of dashes.
 - A **history** chip saying how well the projection is backed: **Full history** (the category's own full curve, with enough units sold), **Short history** (a shorter curve, or the brand's overall curve), or **Estimate** (sales to date, or a repeat of the current booking). A thin history still produces a figure, labelled for what it is, and never a blank.
 - **New**, for a category with no history, and **Not set**, for a missing setting.
 - **At cap**, when the cap held the plan at this season's booking.
 
 A category with a plan you typed (on the **By brand** tab) shows your figure in place of the suggestion.
+
+### Type a category's plan in pieces
+
+On the brand's page you can type a category's plan yourself, in pieces. Open the category (click its row), then click **Change**. A sheet titled **[Category] plan** opens with one field, **Pieces**, and a line under it with what those pieces cost at the category's cost per piece ("CAD 4,200 at cost"), or **Book nothing** for 0, or **No cost held for this category**. Type whole pieces, 0 or more (anything else reads **Type whole pieces, 0 or more**), then click **Save**. Enter saves too.
+
+ThreadCloud shares your pieces across the category's subcategories the way it already does, so the parts add up to exactly what you typed. The figure then shows as yours, with **suggested N pcs** beside it so you can see the difference.
+
+- **Use suggested** puts ThreadCloud's figure back. It clears what you typed. If you typed figures in more than one subcategory it asks first, in a sheet titled **Use suggested for [Category]?**, and says how many it replaces: **Clears your 3 typed figures**. Click **Keep mine** to stop, or **Use suggested** to go ahead. With one typed figure it clears at once and the line beside the button says **Clears your typed figure**.
+- A category that is not one of the pack's own categories stays read-only, with the reason **Repair this mapping from the Plan tab before editing**.
+- Only the account owner, or someone with **Store settings** in [Team access](/settings/users-roles/) (and Buy), can type the plan. Everyone else sees the figures.
+
+### Approve a brand's plan
+
+Below the category table, an **Approval** group records that the plan was signed off. It reads **Not approved** until someone clicks **Approve plan**. After that it reads **Approved Dec 9 by [name]**, with the date in the store's time zone. Whoever may type the plan (the same people as above) sees the button, and it is not offered where the plan is not held yet.
+
+An approval is a dated record of the plan as it stood: each category's figure (typed or suggested), the total, and the settings behind the suggestions. Approvals are only ever added; an earlier one is never changed or deleted. If a category's figure moves after you approve, the line shows **Changed since approval** and the button becomes **Approve again**, which adds a new record. If the plan moved while the page was open, ThreadCloud refuses with **The plan changed since this page loaded. Reload, then approve.**
+
+Approving gates nothing: it does not stop an order from being built or sent, and it never locks editing of the plan.
 
 Where a category's sales are filed by subcategory, ThreadCloud books each subcategory on its own history and the category books the sum of them. A strong subcategory no longer hides weak ones inside one healthy-looking category figure. For example, when the rule began, Eton's Neckwear for FW-27 went from 255 to 132 pieces (CAD 9,561). A typed plan still wins, the cap still bounds the category, and where a subcategory cannot be worked out the category keeps its own figure with a note.
 
