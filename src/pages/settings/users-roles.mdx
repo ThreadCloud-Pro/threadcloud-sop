@@ -9,7 +9,7 @@ description: Staff see nothing in ThreadCloud until the account owner lets them 
 ThreadCloud uses your Shopify staff accounts, but opening the app is not enough. **A staff member sees nothing in ThreadCloud until the account owner lets them in.** The owner then picks a level for them, and each level opens only the screens it needs.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-11</div>
+<div class="callout-title">Last verified against the app: 2026-12-10</div>
 If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -54,11 +54,11 @@ A level is a starting point. Choosing one sets the person's switches. You can ch
 | **Floor** | Sells: scans tags, finds clients and holds sizes on the phone, takes special orders. | Sell, Supplier updates |
 | **Receiver** | Receives at the desk and on the phone, fixes receipts, prints tags. | Receive, Supplier updates |
 | **Buyer** | Orders, Enrich, purchase orders, reorders and Merchandising, plus receiving and selling. | Sell, Receive, Buy, Merchandising, Supplier updates |
-| **Manager** | Everything a buyer does, plus store settings. | All six, **Store settings** included |
+| **Manager** | Everything a buyer does, plus store settings. | Sell, Receive, Buy, Merchandising, Supplier updates, **Store settings** |
 
 ## Change a switch or a level
 
-On **Settings → Store &amp; team → Team access**, each person you have let in has a level list, a **Remove** button and six switches. Each switch reads **On** or **Off**.
+On **Settings → Store &amp; team → Team access**, each person you have let in has a level list, a **Remove** button and seven switches. Each switch reads **On** or **Off**.
 
 | Switch | What it opens |
 |---|---|
@@ -68,15 +68,28 @@ On **Settings → Store &amp; team → Team access**, each person you have let i
 | **Merchandising** | Buying Plan, Merchandising and Money. |
 | **Supplier updates** | The **Seen** buttons on Home's supplier updates. Without it the person still sees every update. |
 | **Store settings** | Change store-wide settings like pricing, labels and catalog rules. |
+| **Catalog** | Run Clean Catalog and the storefront filter check. Undoing a publish stays with the owner. See [Catalog switch](#the-catalog-switch). |
 
 The Logistics page opens for anyone with Sell, Receive or Buy, and shows each part to the switch it belongs to. Home, Help and the two personal settings pages (My preferences, and Phones where the phone app is on) open for everyone let in. Anyone without Buy or Store settings is sent to one of those two from the Settings front door instead of the Settings hub.
 
 <div class="callout callout-info">
 <div class="callout-title">When someone opens a screen their switches don't cover</div>
-They land on Home with a line such as <strong>Receiving is not turned on for your account. Ask the store owner to turn it on in Settings › Team access.</strong> The line names the switch: Selling, Receiving, Buying, Merchandising or Store settings.
+They land on Home with a line such as <strong>Receiving is not turned on for your account. Ask the store owner to turn it on in Settings › Team access.</strong> The line names the switch: Selling, Receiving, Buying, Merchandising, Store settings or Catalog.
 </div>
 
 A switch change takes effect on the person's next page load.
+
+### The Catalog switch
+
+**Catalog** lets a person who runs your inventory, but is not the Shopify account owner, do the catalog jobs. It is **Off** for everyone by default, and none of the four levels turns it on: the account owner switches it on for one person at a time. With it on, that person can:
+
+- **Publish** in Clean Catalog (see [Catalog setup](/settings/legacy-enrichment/#publish-to-shopify)).
+- **Check footwear** and click **Apply fix** on what it finds, in the **Checks** group on the Clean Catalog tab.
+- Run the filter check, **Check now** on the Storefront page and **Run the filter check** on the Storefront filters health line (see [Settings and store health](/settings/store-health/)).
+
+The switch also opens the three pages those jobs run from (Clean Catalog, Storefront and the Shopify settings page) for someone whose level would not otherwise open them. It does not open the rest of Settings.
+
+It does not cover **Undo a publish** (the Danger zone), credentials, **Team access** or billing. Those stay with the account owner. Someone without the switch who reaches a catalog job sees **Only the store owner, or someone they allow in Team access, can run the filter check.** A refused action reads **Running the catalog is not enabled for your account. Ask the store owner to turn on Catalog in Settings › Team access.**
 
 ## What Floor and Receiver do not see
 
@@ -95,13 +108,14 @@ Remove staff who leave in ThreadCloud and in Shopify. Access follows the Shopify
 Some actions change the whole store or reach into Shopify, so ThreadCloud keeps them for the account owner, whatever level a person has. Where a staff member would see one, the screen says who can do it, for example **Store account owner only** or **Only the account owner can answer this.** They include:
 
 - Everything on **Team access**.
+- **Undo a publish** in the Clean Catalog **Danger zone**, credentials and billing. No switch opens them.
 - **Settings → Claude**: connecting Claude. See [Connect Claude](/settings/claude/).
 - Answering the setup walk's questions and finishing setup. See [First-time setup](/setup/onboarding/).
 - Testing, replacing or clearing the AI key. See [AI &amp; Pipeline](/settings/ai-models/).
 - Saving **Store codes** (see [Catalog setup](/settings/legacy-enrichment/#store-codes)).
 - **Order qty to qualify as Essential** in Storefront (see [Storefront](/settings/theme/#essentials-page)).
 - Changing the store's season calendar in the Merchandising gear.
-- **Run the filter check** on the Storefront filters health line, and **Receiving readiness** in Settings.
+- **Receiving readiness** in Settings. (**Run the filter check** on the Storefront filters health line is the owner's, or anyone with the **Catalog** switch.)
 - The sales history recovery buttons and **Resume the reset** in **Settings → Connections &amp; sync**. See [Settings and store health](/settings/store-health/).
 - **Barcode check** and **Brand check** on the Custom orders list. See [Custom orders](/workflows/mtm/).
 
