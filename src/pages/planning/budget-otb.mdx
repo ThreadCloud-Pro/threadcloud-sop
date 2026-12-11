@@ -9,7 +9,7 @@ description: Set a season's open-to-buy, split it by category and brand, see wha
 Open to buy is the season budget you haven't spent yet. In ThreadCloud you set it on the season page in **[Buying Plan](/planning/buying-seasons/)**, plan each brand on its own page, and check each order against it on the order's **Plan** tab.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-11</div>
 If a column or button here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -37,14 +37,14 @@ Anyone on the Classic design sees the older **Total OTB** tile instead: click it
 
 On the **Plan** tab, switch the view under the figures to **Categories**. **Edit category budgets** opens **Category budgets**: one box per category for what it may spend this season, at cost. Leave a box empty for no budget, then click **Save budgets**.
 
-The **By brand** tab is the other way to read it: brand first, then category, then subcategory. A subcategory row has an editable plan amount, and **+ brand** or **+ category** under it tracks a brand or category before any order exists. If the parts add up to more than the whole, a warning mark appears: **Subcategory plans exceed the category budget**, or **Brand plans exceed the subcategory plan**. A row marked **legacy plan** was planned under an older category name: click **Move plan** and choose the current category before editing it.
+The **By brand** tab is the other way to read it: brand first, then category, then subcategory. A subcategory row has an editable plan amount, and **+ brand** or **+ category** under it tracks a brand or category before any order exists. A row marked **legacy plan** was planned under an older category name. It stays read-only, and its tooltip reads **Repair this mapping from the Plan tab before editing**.
 
 ### The By brand columns
 
 | Column | Meaning |
 |---|---|
 | **Plan** | The amount you planned for this row |
-| **Seasonal** | Placed cost for seasonal (Booking) buys |
+| **Seasonal** | Placed cost for seasonal (BOOKING) buys |
 | **Repeats** | Placed cost for STOCK and NOS, the replenishment of known winners |
 | **PO sent** | Cost on orders whose PO has been sent |
 | **In build** | Cost on orders still in build, PO not sent yet |
@@ -64,13 +64,13 @@ Three kinds of money sit beside the brand's booking. Together they are what you 
 |---|---|
 | **NOS reserve** | Money held to keep NOS (never out of stock) pieces on hand. It is worked out from the brand's NOS sales and its NOS cover, shown as "≈ CAD X" with the cover under the name (for example **5 wk cover · proposed**). ThreadCloud proposes the cover from the brand's reorder history: the weeks a reorder takes to arrive plus the usual gap between reorders, between 2 and 12 weeks. A brand with fewer than 3 reorders gets the store's default, 4 weeks. **Change** opens the plan settings, where **Weeks of NOS stock to keep** is one figure for all brands, with the basis above it (for example "3 wk to arrive + 2 wk between reorders, from 6 reorders"). The row is left off only when the brand has no NOS sales, no NOS stock and no NOS spend. |
 | **STOCK reserve** | Money held for in-season repeats of STOCK pieces. A figure you type in the brand's plan wins. Where none is typed it reads the repeats reserve from the order's Budget tab and says so (**From the Budget tab's repeats reserve**). One figure, never added twice. |
-| **Customer orders** | Money for customer orders and made to measure. It sits beside the budget and is **never deducted** from it. It is left out of sell-through and every risk figure. |
+| **CUSTOMER orders** | Money for customer orders and made to measure. It sits beside the budget and is **never deducted** from it. It is left out of sell-through and every risk figure. |
 
-**Total with the brand** adds the Booking plan, the NOS reserve, the STOCK reserve and the Customer orders (each reserve, or what is already used if that is more). It is the figure to quote when a brand talks about minimums and terms.
+**Total with the brand** adds the BOOKING plan, the NOS reserve, the STOCK reserve and the CUSTOMER orders (each reserve, or what is already used if that is more). It is the figure to quote when a brand talks about minimums and terms.
 
 ### Budget left
 
-**Budget left** (marked **incl. proposed NOS** while its NOS hold rests on a proposed cover) is the brand's allocation, less what Booking has already spent (the brand's other orders plus the one you are building), less, for NOS and for STOCK, the larger of its reserve and what is already used on it. Customer orders never reduce it. Spending on NOS or STOCK draws down its own reserve and is not counted twice.
+**Budget left** (marked **incl. proposed NOS** while its NOS hold rests on a proposed cover) is the brand's allocation, less what BOOKING has already spent (the brand's other orders plus the one you are building), less, for NOS and for STOCK, the larger of its reserve and what is already used on it. CUSTOMER orders never reduce it. Spending on NOS or STOCK draws down its own reserve and is not counted twice.
 
 - It can go negative. It then reads **Over budget** and never blocks you.
 - While a line has no cost yet (ordinary in the middle of a build), or a style has no stock type, it reads **Not known** and says why (**N pcs no cost**), rather than show a figure on a partial spend.
@@ -95,7 +95,7 @@ If some units have no cost yet, the totals cover only the costed units and say s
 
 <div class="callout callout-warn">
 <div class="callout-title">Styles with no stock type</div>
-If any style has no stock type, the By brand tab says <strong>Brand rollups are withheld because N styles need a Stock Type.</strong> (the Classic Plan and By Brand tabs say <strong>Plan rollups are withheld because N styles need a Stock Type.</strong>) Set the stock type on Enrich, then come back. **Budget left** reads **Not known** with the number of styles that have no stock type.
+If any style has no stock type, the By brand tab says <strong>Brand rollups are withheld because N styles need a Stock Type.</strong> Set the stock type on Enrich, then come back. **Budget left** reads **Not known** with the number of styles that have no stock type.
 </div>
 
 ## The Plan tab on an order
@@ -106,12 +106,12 @@ In the new design every order has a **Plan** tab, after **Parse &amp; Build**, *
 |---|---|
 | **[Brand], [season]** | The brand's four figures: **Plan**, **Budget left**, **Booked** and **Will sell** (see [Buying Plan](/planning/buying-seasons/#the-brands-buying-plan)) |
 | **This order** | Quiet rows: **On this PO** (pieces and styles), **Cost** (with the share of the PO cap if you set one, and an **Over cap** chip), **Retail** with margin, and **Season open to buy**. **Set cap** or **Change cap** gives this one order its own ceiling. |
-| **Needs you** | What stops the figures being whole: units with no cost, styles with no stock type, special orders, an estimated exchange rate. Each has a button to fix it. It reads **Nothing needs you on this order** when clear. |
-| **[Brand], full season** | **Allocation** and **Deliveries**. **Allocation** opens a sheet to set the brand's allocation (**Brand allocation**) and the STOCK reserve, and shows the reserves as one record: **NOS reserve**, **STOCK reserve**, **Customer orders** (never deducted) and **Open after reserves** (or **Over budget after reserves**). **Deliveries** lists the brand's deliveries in the season with each one's cost. |
+| **Needs you** | What stops the figures being whole: units with no cost, styles with no stock type, custom styles outside open to buy, an estimated exchange rate. Each has a button to fix it. It reads **Nothing needs you on this order** when clear. |
+| **[Brand], full season** | **Allocation** and **Deliveries**. **Allocation** opens a sheet to set the brand's allocation (**Brand allocation**) and the STOCK reserve, and shows the reserves as one record: **NOS reserve**, **STOCK reserve**, **CUSTOMER orders** (never deducted) and **Open after reserves** (or **Over budget after reserves**). **Deliveries** lists the brand's deliveries in the season with each one's cost. |
 | **By category** | The brand's category list, as on the brand page, with an extra column, **On this order**: the pieces and cost this order books in the category against the plan. A category the order books that the plan does not hold is listed under **Also on this order, outside the brand plan**. Click a category for its [category page](/planning/buying-seasons/#a-category-page). |
 | **Sizes on this order** | For each category, this order's share of units by size beside what the category sold |
 
-While a Booking, NOS or STOCK line has no cost yet, **Open after reserves** reads **Not known** and says how many pieces have no cost.
+While a BOOKING, NOS or STOCK line has no cost yet, **Open after reserves** reads **Not known** and says how many pieces have no cost.
 
 Saving a cap, an allocation or a reserve uses the same saves as the Budget tab, so the figures agree everywhere.
 

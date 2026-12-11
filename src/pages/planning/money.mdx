@@ -9,7 +9,7 @@ description: The store's financial figures for a period. Gross revenue to gross 
 **Money** is the store's cash view: what came in, what went back, what it cost and what you kept, for any period. It is always the whole store. It replaces the old Financials pages.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-10</div>
+<div class="callout-title">Last verified against the app: 2026-12-11</div>
 If a figure name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -46,7 +46,7 @@ Where the filters would be on other tabs, Money says **Store-wide**.
 | **Gross margin** | Gross margin value as a share of that net revenue |
 | **GMROI, trailing 13 weeks** | Gross margin earned for each dollar of average STOCK and NOS inventory at cost |
 
-Each figure has a fold that explains it. Open it for the **Source**, the **Window** it was counted over, and how the currencies were reconciled.
+In the new design the page opens on three headline figures under **Store-wide** (**Net revenue**, **Gross margin** and **GMROI, trailing 13 weeks**), then the rest in two groups, **Sales** and **Margin**. Click a figure to open its sheet, with its **Source** and the **Window** it was counted over. In the classic design each figure has a fold that explains it, with the same **Source** and **Window** and how the currencies were reconciled.
 
 <div class="callout callout-info">
 <div class="callout-title">These are merchandise figures, not your books</div>
@@ -57,8 +57,8 @@ Tax, duty, shipping and order-level charges are not in these figures. Use Money 
 
 <ol class="steps">
   <li>Set the period first. The export carries the period on the screen.</li>
-  <li>Click <strong>CSV</strong> beside <strong>Store-wide</strong> for every figure with its basis and coverage.</li>
-  <li>Or click <strong>CSV evidence</strong> on one figure for the Shopify order lines behind it. The contribution column adds up to the figure on screen.</li>
+  <li>Click <strong>Export CSV</strong> for every figure with its basis and coverage. In the classic design it is the <strong>CSV</strong> button beside <strong>Store-wide</strong>.</li>
+  <li>Or open one figure and click <strong>Download evidence CSV</strong> for the Shopify order lines behind it (<strong>CSV evidence</strong> on the figure in the classic design). The contribution column adds up to the figure on screen.</li>
 </ol>
 
 <div class="callout callout-tip">
@@ -69,7 +69,7 @@ Send the CSV, not a screenshot. It keeps raw numbers rather than rounded ones, a
 ## Blank and withheld figures
 
 - A figure that can't be counted from the evidence shows a mark, with the reason. **A blank is not zero.**
-- A sale on a line that was later returned, refunded, exchanged or edited is placed by its dated events, so the sale counts in its own period and the return in the period it came back. The rows behind a figure (**CSV evidence**) include those events, dated by when they happened, with the cost of goods reversed on a return, so the rows still add up to the figure on screen. A line with no dated events recorded stays undated and is treated as before. Lines from before dated events were recorded have none, so they stay undated until the backfill runs.
+- A sale on a line that was later returned, refunded, exchanged or edited is placed by its dated events, so the sale counts in its own period and the return in the period it came back. The rows behind a figure (the evidence CSV) include those events, dated by when they happened, with the cost of goods reversed on a return, so the rows still add up to the figure on screen. A line with no dated events recorded stays undated and is treated as before. Lines from before dated events were recorded have none, so they stay undated until the backfill runs.
 - **GMROI** needs 92 days of daily stock counts in a row. On a new store it waits, and says when it will publish.
 - If the figures changed while an evidence CSV was being prepared, ThreadCloud refuses the file rather than mixing two readings. Refresh the page and ask again.
 
