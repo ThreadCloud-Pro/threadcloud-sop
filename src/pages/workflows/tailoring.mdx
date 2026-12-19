@@ -10,7 +10,7 @@ Tailoring tracks an alteration from the sale to the day the client collects it. 
 
 <div class="callout callout-info">
 <div class="callout-title">Last verified against the app: 2026-12-19</div>
-Tailoring is on the staging store. It reaches Blazer with the next release that Gregory approves, because its new tables need his yes. The new iPad <strong>Tailoring</strong> tile is built but cannot reach any till yet, because Shopify is rejecting ThreadCloud's app deploy token. Until then, ring alterations on today's alteration tiles. Stats for the admin (hours, productivity, difficulty) are not built. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
+Tailoring ships to Blazer with Bolt 176. The iPad tile is called <strong>TC Tailor</strong>: on the POS home screen tap <strong>Add tile</strong>, then <strong>ThreadCloud</strong>, then <strong>TC Tailor</strong>. Today's alteration tiles keep working and still open a ticket. Stats for the admin (hours, productivity, difficulty) are not built. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 ## Quick path
@@ -18,22 +18,22 @@ Tailoring is on the staging store. It reaches Blazer with the next release that 
 <ol class="steps">
   <li><strong>Ring the sale</strong> with the alterations on it. ThreadCloud opens a ticket and sets its ready-by date.</li>
   <li><strong>Print the receipt twice.</strong> One copy goes to the client, one is pinned to the garment.</li>
-  <li><strong>In the tailor room</strong>, open the <strong>Tailor</strong> tab, tap the tailor's name and scan the receipt. The order is now with that tailor.</li>
+  <li><strong>In the tailor room</strong>, scan the receipt at the station, then tap the tailor's name. The order is now with that tailor.</li>
   <li><strong>When the work is done</strong>, scan the receipt again. The order is ready, and the salesperson's phone lists it.</li>
-  <li><strong>When the client collects</strong>, scan the receipt and tap <strong>Picked up</strong>.</li>
+  <li><strong>When the client collects</strong>, mark the order fulfilled in Shopify as usual. It leaves the ready lists on its own.</li>
 </ol>
 
 ## Ringing a sale with alterations
 
-Nothing changes at the till today. A sale opens a ticket when any line on it is an alteration: a line from the new Tailoring tile, or a line on one of the store's current alteration tiles (the ones whose product is on the alteration menu). A sale with no alteration opens nothing.
+Nothing changes at the till today. A sale opens a ticket when any line on it is an alteration: a line from the <strong>TC Tailor</strong> tile, or a line on one of the store's current alteration tiles (the ones whose product is on the alteration menu). A sale with no alteration opens nothing.
 
 The ticket takes the order number, the client, the garments and alterations, and the salesperson who rang the sale. There is one ticket per order. If the order has one garment, that is the garment altered. If it has two or more and nothing links an alteration to a garment, the ticket lists the alterations without naming a garment, rather than guess.
 
 An alteration is **complimentary** when the sale gives it away. ThreadCloud reads this from the order: a line whose discounts cover its whole price.
 
-### The Tailoring tile on the iPad (built, not on the till yet)
+### The TC Tailor tile on the iPad
 
-The new **Tailoring** tile replaces the separate alteration tiles with one screen:
+The **TC Tailor** tile (grey line underneath: **Add alterations to this sale**) replaces the separate alteration tiles with one screen:
 
 - The garments on the sale are listed down the side with their price. Each carries one word: **Complimentary** or **Charged**.
 - Each garment shows its alterations by the part of the garment they affect: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**.
@@ -67,20 +67,19 @@ At the sale no tailor has been chosen, so the ticket uses the longest usual turn
 
 The **Tailor** tab is on the staff phone (see [Phone app](/workflows/phone-app/)). The same screen works on an iPad at the tailor room station, with a Bluetooth scanner that types the code like a keyboard.
 
-At the top is a row of names under **Where it goes**: the store's in-house tailors first, then any outside tailor. Tap the name you are scanning for. It stays chosen on that device until you tap it again to clear it. Below it the camera is open (**Hold over the receipt**). If the camera is not available, the screen says so and you type the order number in the **Order number** box and tap **Find**. A Bluetooth scanner needs no tap: scan, and the screen reads it.
+Scan first, then the name. The first scan of a job asks **Who's taking it?** and shows a button for each tailor: the store's in-house tailors first, then any outside tailor. Tap the name and the scan finishes. No name stays chosen, so on a shared station each job goes to the tailor who tapped. The camera is open (**Hold over the receipt**). If the camera is not available, the screen says so and you type the order number in the **Order number** box and tap **Find**. A Bluetooth scanner needs no tap: scan, and the screen reads it.
 
 Scan the receipt, or type the order number. One scan does whatever the order needs next:
 
 | Where the order is | What a scan does | The screen says |
 |---|---|---|
-| Just sold | Sends it to the tailor you picked: in the room, or out to an outside tailor | **In to [name]** or **Out to [name]** |
-| With an in-house tailor | Marks it done: ready | **Ready. [Salesperson] told.** (just **Ready** when the sale has no salesperson) |
-| Out at an outside tailor | Marks it back: ready | **Ready. [Salesperson] told.** (just **Ready** when the sale has no salesperson) |
-| Already ready | Changes nothing | **Ready since Dec 20**, with **Picked up** and **Redo** |
-| Already picked up | Changes nothing | **Already picked up** |
+| Just sold | Asks **Who's taking it?**; the name you tap sends it in to the room, or out to an outside tailor | **In to [name]** or **Out to [name]** |
+| With an in-house tailor | Closes the tailoring job: done | **Done. [Salesperson] told.** (just **Done** when the sale has no salesperson) |
+| Out at an outside tailor | Marks it back and closes the job: done | **Done. [Salesperson] told.** (just **Done** when the sale has no salesperson) |
+| Already done | Changes nothing | **Done since Dec 20**, with **Redo** |
 | Cancelled | Changes nothing | **That order was cancelled** |
 
-A scan on a just-sold order with no tailor picked says **Pick a name first**. A code that matches no order says **Not found**. If the order changed under you (someone else scanned it) it says **That order just changed. Scan it again**.
+A code that matches no order says **Not found**. If the order changed under you (someone else scanned it) it says **That order just changed. Scan it again**.
 
 The result keeps the page's own colour. It shows a big order number, the client, the garments and one line. A good scan shows a check and a soft chime. A scan that needs a look shows a mark and a low tone. A button under the screen turns the sound off for that device.
 
@@ -90,12 +89,13 @@ One order is one receipt, so one scan moves every piece on it. An order is never
 
 Scan the same receipt again within 10 seconds to undo a scan. The screen shows a small line, **Scan again within 10 seconds to undo**, after each scan, and says **Undone**. A scanner that reads the same code twice in a second and a half is ignored, so it does not undo itself. Only a move made by a scan can be undone this way.
 
-### Picked up and Redo
+### Redo
 
-When a ready order is scanned, the card shows **Picked up** and **Redo**.
+When a done order is scanned, the card shows **Redo**, for a garment that came back wrong. It goes back to the tailor who had it, and the screen says **Back to [name]**. Only a done order can be redone.
 
-- **Picked up** closes the ticket. The client has collected the garment. Only a ready order can be picked up.
-- **Redo** is for a garment that came back wrong. It goes back to the tailor who had it, and the screen says **Back to [name]**. Only a ready order can be redone.
+### When the client collects
+
+Pickup is not a step in the tailor room. When the client comes in, mark the order (or the altered garment's line) fulfilled in Shopify, as you do today. ThreadCloud follows Shopify: once the altered garments on the order are fulfilled, the order leaves the ready lists. A fulfilment before the job is done changes nothing, because the garment is still with the tailor.
 
 ### An outside tailor that cannot make the date
 
@@ -137,8 +137,8 @@ A second scan of the same receipt inside 10 seconds undoes the first. Wait for t
 </div>
 
 <div class="callout callout-warn">
-<div class="callout-title">Forgetting to pick the tailor first</div>
-A just-sold order needs a name chosen to go to. Tap the tailor's name, then scan. Scanning a ready order or one already with a tailor does not need a name.
+<div class="callout-title">Leave alteration sales unfulfilled until pickup</div>
+The ready lists clear when Shopify shows the altered garment fulfilled. If a sale is marked fulfilled at the till, its done job stays on the list. Leave the garment unfulfilled at the sale and fulfil it when the client collects.
 </div>
 
 ## Next steps
