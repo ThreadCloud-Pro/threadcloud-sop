@@ -9,7 +9,7 @@ description: The Settings welcome page. What needs you, the three groups of sett
 **Settings & Help** in the ThreadCloud menu opens on a welcome page. It greets you, tells you whether ThreadCloud is working, and lists every setting in three groups. Winston's **Help** is on the same page (see [Help and Winston](/help/)).
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-13</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a tile or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -100,6 +100,10 @@ When nothing is wrong it says **Every style with units to come will receive clea
 | **Store reset** | Shown only while a store reset is unfinished | **Resume the reset** |
 
 Recovery buttons say who can press them. The sales history buttons and **Resume the reset** are for the store's account owner (**Store account owner only**); others need owner access (**Owners only**).
+
+### Catalog autopilot
+
+The catalog autopilot is a nightly sweep that settles Clean Catalog exceptions the store's own evidence already answers. It logs each change with an undo. It is per store and **off by default**: it runs only where the store's `catalogAutopilot` feature flag is on, and where it is off the sweep does nothing. There is no switch for it in Settings. ThreadCloud staff turn it on for a store, so ask the team (hello@threadcloud.io) if you want it.
 
 ### Shopify stock
 
