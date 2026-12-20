@@ -231,6 +231,30 @@ The delivery window decides which buying season an order belongs to. Choose it c
 When some units have no cost yet, totals cover only the costed units and say so ("Totals cover N of M units"). The figures that depend on it read **Not known** or show a dash instead of a percentage. Finish costing before trusting the variance.
 </div>
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">The list reads "No buying seasons yet."</div>
+You don't create a season by hand. ThreadCloud creates it the first time you build an order in it, from the order's delivery window and year. Orders made before a delivery calendar existed can be rolled in from <strong>Settings</strong>, <strong>Delivery calendar</strong>, <strong>Buying Order Backfill</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">An order sits in the wrong season</div>
+The delivery window decides the season. Before the PO is sent, change the order's delivery window. After that use <a href="/workflows/correct-season/">Correct season</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A season shows "needs Stock Type" or the total reads "withheld"</div>
+Some styles have no stock type yet, so open budget figures are held back. Set the stock type in Enrich.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Totals cover N of M units"</div>
+Some units have no cost yet, so the totals cover only the costed units. Finish costing before trusting the variance.
+</div>
+
 ## Next steps
 
 - [Budget &amp; OTB](/planning/budget-otb/): set and track the plan

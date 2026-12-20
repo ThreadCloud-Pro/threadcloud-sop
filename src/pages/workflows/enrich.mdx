@@ -361,6 +361,35 @@ If you push to Shopify and then edit the description in Enrich, you need to push
 The product exists in Shopify but a size is not linked. Receiving cannot book that size. Push the product again (or Verify with Shopify when offered) until it reads "Pushed and verified".
 </div>
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">Not sent to Shopify: [product names]</div>
+When automatic sending is on for your store, an approved product that has never been on Shopify goes there by itself, as a hidden draft, a few at a time. One that could not go is listed in a banner at the top of the order's Enrich page, with the reason under it. The banner reads <strong>Not sent to Shopify</strong> and the names (or a count when there are more than three). The most common reason is <strong>No sizes entered, so there is nothing to push. Add sizes in Build Order, then push again.</strong> Click <strong>Add sizes</strong>: it opens Parse &amp; Build. Type the quantities, come back, and push the product with <strong>Push</strong> in its action bar. A product that fails three automatic tries is not tried again on its own.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The main button on an approved product says Accept review</div>
+The product is approved, and Enrich has a newer review of it. <strong>Accept review</strong> takes that review in. Click it. If a line under the button says <strong>Approved. Enrich had not finished its review.</strong> or <strong>Still open:</strong> followed by what is open (for example "seo title: no copy was generated", at most three items and then "and N more"), your approval stands. The line only names what Enrich had not settled, so you can fix it or leave it.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A product won't receive: "Pushed but unverified"</div>
+Shopify has the product but at least one size isn't linked, so receiving can't book it. On the order's Enrich page press <strong>Send to Shopify</strong> once, or <strong>Push update</strong> on that product, until it reads <strong>Pushed and verified</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"N products need Shopify verification"</div>
+An earlier push did not record the product's Shopify identity. Click <strong>Verify product</strong> (or <strong>Review products (N)</strong> for several). It asks Shopify what it has and links it. It never creates a product.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The page still shows an error after a push</div>
+The page may be showing the state from before the push. Reload it. If the error is still there, send a screenshot to the team.
+</div>
+
 ## Next steps
 
 - [Push to Shopify](/workflows/push-to-shopify/)

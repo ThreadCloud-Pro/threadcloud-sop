@@ -324,6 +324,55 @@ A reorder reads **Received** once every unit you expect has arrived against it. 
 - <strong>"Receiving has started. Accept and drop instead."</strong>: a revised PO can't go out once a box is in. Use <strong>Accept</strong> to drop what isn't coming.
 - <strong>Stuck status, or anything else</strong>: see <a href="/runbook/">If something breaks</a>.
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">You need a special order on a product you already carry</div>
+Use a reorder, not a Custom order. <strong>Logistics</strong>, <strong>Reorders</strong>, <strong>New reorder</strong>, and search the product or SKU. On the size grid click <strong>+ customer</strong> under the size, pick or add the customer, and save. The units go on the reorder with their name. If the maker already has the order, click <strong>Receive without sending</strong>; use one reorder per maker. When the box arrives, the Receive page shows "For [name] · [size]" with a <strong>Tell</strong> link. Don't ring a special order up on a placeholder SKU: it can't link the sale to the customer or the supplier order.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to take a deposit and see who is waiting</div>
+Open the <strong>Order Book</strong> (Home's Sales floor, "Every customer order"). A row waiting on a deposit shows <strong>Take deposit</strong>; click it, or open the customer and click <strong>Deposit</strong>. The <strong>Deposit</strong> sheet lets you pick a gift card sold to them in Shopify (<strong>Gift card</strong>) or type an <strong>Amount</strong>, then <strong>Save deposit</strong>. A deposit is per piece.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The customer is not under "Arrived, tell them" yet, though some of their sizes came</div>
+A hold is one customer on one reorder line, across all their sizes. It moves to <strong>Arrived, tell them</strong> only when every unit held for them has been received. With two customers on one size, the units that came go to the first one listed. Receive the rest, and the customer moves up.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Marking a customer told, or picked up, in the Order Book</div>
+Open the customer's row. <strong>Send text</strong> or <strong>Send email</strong> also marks them told; <strong>Mark as told</strong> marks it without sending, and <strong>Mark all as told</strong> does a whole group. <strong>Mark as not told</strong> undoes it. A told reorder clears itself when Shopify fulfils the sale, but only when every size held for that customer is in and handed over on that order: 48 fulfilled while their 50 is still to come leaves the row waiting. If nobody rang it up, click <strong>Picked up</strong> (<strong>All N picked up</strong> for several pieces); <strong>Not picked up</strong> puts it back. Picked up rows stay on the list for 30 days.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Re-issue PO stops, or says a change did not save</div>
+After an amendment, <strong>Re-issue PO</strong> waits for any change still saving (a quantity, a cost, a line discount, the order discount, the cancel date, a customer hold or the supplier order number). If one fails, it stops and tells you which, for example <strong>The cost on [product] did not save, so the PO was not re-issued. Change it again, then re-issue.</strong> Make that change again, then re-issue. Re-issuing supersedes the supplier's old link.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The item code is missing or wrong on the PO</div>
+The PO's <strong>Supplier Ref</strong> column shows the supplier's style reference. Click <strong>Edit product details</strong> on the product, fix <strong>Vendor Ref</strong>, <strong>Article</strong>, <strong>Model code</strong>, <strong>Model name</strong> or <strong>Colour code</strong>, click <strong>Save product details</strong>, then <strong>Back to reorder</strong>. Do it before you issue the PO.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want to change the reorder's PO number, or the company name at the top</div>
+ThreadCloud makes the PO number (brand code, year, running number) and a reorder has no box to change it. The supplier's own number goes in <strong>Supplier order no.</strong> on the settings row. The name and address at the top of the PO come from your Shopify store's name and billing address: change them in Shopify, then reload the PO.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to delete a reorder, or take one product off it</div>
+For one product, open its menu and click <strong>Remove from this reorder</strong>, then <strong>Remove</strong>. For the whole reorder, open the <strong>...</strong> menu in the header and click <strong>Delete reorder</strong>; it names how many products go and says saved earmarks are lost. If boxes were received, reverse the receipt first (see <a href="/workflows/receiving/#common-roadblocks">Receiving</a>).
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A size isn't on the reorder (a 37 waist)</div>
+Click <strong>+ Size</strong> on the product, type it the way its other sizes are spelled, and click <strong>Add</strong>. Add it before the PO goes out, or re-issue the PO so the supplier sees it.
+</div>
+
 ## Next steps
 
 - <a href="/workflows/supplier-confirmations/">Supplier confirmations</a>: logging the supplier's answer.
