@@ -354,6 +354,45 @@ A reorder is its own order, even if the supplier shipped it with the original. R
 Don't unreceive a unit and receive it again on another size. Use <strong>Correct</strong> on the receipt so the record keeps where the units are.
 </div>
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">You received the order under the wrong season and it is locked</div>
+Use <strong>Correct season</strong>, not Reverse. Receipts and stock stay as they are. Then reprint the labels from the shipment. See <a href="/workflows/correct-season/">Correct an order's season</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to unreceive a reorder or a shipment</div>
+Open the receipt (<strong>Paperwork</strong>, or the <strong>Received</strong> tab of the Receiving log) and click <strong>Reverse</strong>, then <strong>Reverse shipment</strong>. A reorder uses the same Receive page and receipts. Right after a receive, <strong>Undo</strong> in the "N units received" panel pulls that box back ("Pull this shipment back?"). To take back one product or size, use <strong>Correct</strong> on the receipt. If some of the stock has sold, talk to the Owner first. After a full reverse of a reorder you can delete it: see <a href="/workflows/reorder/#common-roadblocks">Reorder</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A size on the receipt is wrong</div>
+Trust the garment's label. Open the receipt, click <strong>Correct</strong> on the product and choose <strong>One mis-parsed size</strong> (pick the <strong>Wrong size</strong>, the right one, then <strong>Fix size</strong>), or <strong>Whole size run</strong> if the whole run is shifted. Then reprint the tag.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Only part of a reorder arrived</div>
+Receive what is in the box, and come back to the same page when the rest lands. Count only what is in the new box. If the last units never come, close it with <strong>Nothing more is coming</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Cannot receive 2 units for 52; only 1 remain on the order"</div>
+A size can't be received past what the PO asked for. Enter only what the order still owes and set the extra unit aside.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A product won't receive: it reads "Pushed but unverified"</div>
+Shopify has the product but a size isn't linked, so receiving can't book it. Open the order's Enrich page and press <strong>Send to Shopify</strong> once, or <strong>Push update</strong> on that product, until it reads <strong>Pushed and verified</strong>. Then receive as usual.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need the receiving document</div>
+Open the receipt and click <strong>Print</strong>, or use <strong>Doc only</strong> in the "N units received" window. Reprint it later from <strong>Logistics</strong>, <strong>Reprint Tags</strong>, <strong>Doc</strong>.
+</div>
+
 ## Next steps
 
 - [Print Labels](/workflows/labels/): printing details and fallbacks

@@ -294,6 +294,45 @@ The PO only carries products with quantities. Clear the <strong>to check</strong
 - Tags every product with `tc-order-` and the order number, so you can find a whole order in Shopify admin.
 - Keeps the exchange rate for the order. It locks the first time you receive.
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">Parse read the PDF but there are no pictures</div>
+Parse cuts the photos out of a PDF linesheet and places each on the style whose code is printed beneath it. It finds none when the PDF is a scan or a flattened export (each page one big picture), or when no style code sits under the photo. Then drop the photo files themselves on the table (they land on the <strong>Photos</strong> pile and are placed on products), or add photos on the product in Enrich.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want a thumbnail at the far left of each product</div>
+Open <strong>Order settings</strong> and switch to <strong>Grid</strong>. Each row leads with the product's photo; tap it to enlarge. In <strong>Tiles</strong> the photo fills the top of the tile. A product with no photo holds an empty slot, so the rows still line up.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A size is missing from the scale (a size 37 pant)</div>
+Click the <strong>+</strong> on the product's row, type <strong>37</strong> and click <strong>Add</strong>. A size you type is kept. If a whole group sits on the wrong scale, use that group's size scale control: <strong>Reassign and reset</strong> clears the group's quantities, so re-enter them.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want the SKU to read supplier code, season, article, style, colour, size</div>
+ThreadCloud builds each SKU in one short fixed format: brand code, season, style, colour and size, 11 to 13 characters, no hyphens. The short length keeps labels and barcodes scanning at the till, and there is no setting to change it. The supplier's own style code is kept apart as the <strong>Vendor Ref</strong> and prints on the PO under <strong>Supplier Ref</strong>. SKUs already in Shopify are not changed.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"No brand called ..." on a new order</div>
+The brand is not in your Brand network yet, or it is there under a slightly different name. Click <strong>Add it</strong>: it opens the Network with the name already in the search, so check first that the brand isn't there under another spelling. To add one or change its 3-character code, see <a href="/settings/brands-suppliers/#add-a-brand">Brand network</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"No sizes entered, so there is nothing to push"</div>
+A product with no quantities can't go to Shopify. Type its sizes on Parse &amp; Build, then push again. If the supplier confirmed 0 of every size, there is nothing to send for that product until they send some.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The order was built for the wrong season</div>
+Before the PO is sent and before any product is in Shopify, change it yourself: <strong>Order settings</strong>, <strong>Delivery window</strong>. After that the season is locked. Use <strong>Correct season</strong> (see <a href="/workflows/correct-season/">Correct an order's season</a>).
+</div>
+
 ## Next steps
 
 - [Enrich](/workflows/enrich/): get the products ready for the web

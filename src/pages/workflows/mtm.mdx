@@ -209,6 +209,45 @@ Only the store's account owner has a <strong>More</strong> menu in the list's he
 - **SEND TO SHOPIFY is greyed out**: every garment needs a product type and a price, and the order needs a currency and a delivery date. Hover over the button to see which is missing.
 - **Anything else**: see <a href="/runbook/">If something breaks</a>.
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">SEND TO SHOPIFY is greyed out</div>
+Every garment needs a product type and a price, and the order needs a currency and a delivery date. Hover over the button to see which is missing. The meter beside the heading counts what is left and reads <strong>Ready to send</strong> when all is in.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Couldn't send to Shopify."</div>
+Shopify refused something, and the screen gives the reason. Fix that, then press <strong>SEND TO SHOPIFY</strong> again. If it keeps failing, see <a href="/runbook/">If something breaks</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want to sell a made-to-measure piece on a pre-made SKU</div>
+Don't. When you press <strong>SEND TO SHOPIFY</strong>, ThreadCloud creates each piece with its own code straight away (<strong>MTM</strong> or <strong>CUST</strong> plus the order number), so the customer doesn't wait. Scan that code at the till. A sale rung up on another SKU won't link to the order, so its payment and pickup won't track.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want a special order on a product you already carry</div>
+Use a reorder with <strong>+ customer</strong> instead of a Custom order. See <a href="/workflows/reorder/#common-roadblocks">Reorder</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to delete a draft custom order</div>
+On the review page open the <strong>...</strong> menu and click <strong>Delete order</strong>. It asks "Delete this custom order?" and says the document and everything read from it will be removed. Click <strong>Delete order</strong> to confirm.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You added a product by mistake</div>
+Open that garment's <strong>Maker details</strong> and click <strong>Remove this piece</strong>. It shows only when the order has more than one piece.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to print the receiving document</div>
+On a received order the <strong>...</strong> menu has <strong>Receiving document</strong> (garments, units and cost) and <strong>Print labels on a sheet</strong>. The dark bar has <strong>Print labels</strong> for the Dymo.
+</div>
+
 ## Next steps
 
 - <a href="/settings/brands-suppliers/">Brand network</a>: set up the maker you're ordering from.

@@ -158,6 +158,35 @@ If you change a product's description, tags or price directly in Shopify admin, 
 A failed push may already have created the product. Push again from Enrich. Creating it by hand gives you two products with the same SKU.
 </div>
 
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">"No sizes entered, so there is nothing to push"</div>
+The product has no quantities. Add its sizes on Parse &amp; Build and push again. In Enrich, a product that automatic sending could not send shows under <strong>Not sent to Shopify</strong> with an <strong>Add sizes</strong> button. If the supplier confirmed 0 of every size, nothing is sent until they send some.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The confirmation reads "Nothing to push", "missing price or cost" or "Approve it first."</div>
+A new product with no price or no cost is left out. A product already in Shopify that isn't approved re-syncs only while it is still a draft, otherwise it says <strong>Approve it first.</strong> Skipped and rejected products are never sent. Fix the product in Enrich, then push.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A product "cannot receive" after a push</div>
+It reads <strong>Pushed but unverified</strong>: a size isn't linked in Shopify. Press <strong>Send to Shopify</strong> once more on the order's Enrich page (or <strong>Push update</strong> on the product). After that you can receive it as usual.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"N products need Shopify verification"</div>
+Click <strong>Verify product</strong> (one) or <strong>Review products (N)</strong> (several). <strong>Verify with Shopify</strong> links what is already there and never creates a second product.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The order still shows an error you thought was fixed</div>
+Reload the page: it may still show the state from before your push. A failed push may have created the product anyway, so push again from Enrich and never create it by hand.
+</div>
+
 ## Next steps
 
 - [Receiving](/workflows/receiving/): when the shipment arrives
