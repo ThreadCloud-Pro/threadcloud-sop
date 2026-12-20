@@ -9,7 +9,7 @@ description: Sign a staff phone in from Settings, then shoot appointments and pr
 The phone app is the store's staff app for the phone: **Buy** by shooting photos into an order or a pre-owned lot, **Receive** a box, and **Sell** from the floor. It opens in the phone's browser and signs in as the person who approves it. It shows the design the person chose in **Settings → My preferences** (see [Settings and store health](/settings/store-health/#my-preferences)), so the same screen can look different from one person's phone to the next.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 The phone app is switched on per ThreadCloud. If <strong>Settings</strong> has no <strong>Phones</strong> tile, or the Phones page says <strong>The phone app is not switched on for this ThreadCloud yet.</strong>, it is not on for your store. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -36,10 +36,27 @@ The tab bar follows the person's switches in [Team access](/settings/users-roles
 |---|---|---|
 | **Buy** | Buy | Photos into an order. |
 | **Receive** | Receive | Counting a box in. |
-| **Sell** | Sell | Tags, clients and what has arrived. |
-| **Tailor** | Sell | Scanning alteration receipts through the tailor room. |
+| **Sell** | Sell | Tags, clients, the Order Book and what has arrived. |
+| **Custom** | Sell | Taking a custom order in four questions. |
+| **Tailor** | Sell, and the Tailoring add-on | Scanning alteration receipts through the tailor room. |
 
-The phone opens on the person's own first tab. A screen the person's switches don't cover turns back to their first tab with a line naming the switch. Someone let in with none of Sell, Receive or Buy sees **Nothing here yet**, and **Ask the store owner to turn on Selling or Receiving for you in Settings › Team access.**
+In the new design there is no tab bar. The phone opens on **Home** (see below), and each job's screen leads back to it. In the classic design the phone keeps the tab bar and opens on the person's own first tab.
+
+### Home (new design)
+
+**Home** shows the store's name, when ThreadCloud last heard from Shopify ("Synced 12 min ago"; it turns amber after a day), and one row for each job the person's switches open. A row carries a count only where work is waiting. The rows, in this order:
+
+- **Tailor**: "N ready for clients" or "Nothing ready" (only where the store has the Tailoring add-on).
+- **Receive**: "[Brand] and N more due" or "Nothing due".
+- **Sell**: "Product or client".
+- **Custom**: "New special order".
+- **Buy**: "N open orders" or "No open orders". It opens Buy's own page.
+
+Under the rows, a **Scan** button (with the **Sell** switch) opens the tag scanner. If the scan reads an alteration receipt and the store has the Tailoring add-on, it goes straight on to the **Tailor** screen, which takes the scan once. See [Tailor room](/workflows/tailor-room/).
+
+With no switch on, Home reads "Ask the store owner to turn on Selling, Receiving or Buying for you in Settings › Team access.".
+
+The phone opens on the person's own first tab (classic design). A screen the person's switches don't cover turns back to their first tab with a line naming the switch. Someone let in with none of Sell, Receive or Buy sees **Nothing here yet**, and **Ask the store owner to turn on Selling or Receiving for you in Settings › Team access.**
 
 ## Buy
 
@@ -152,7 +169,7 @@ A care-label shot you took keeps its label mark while it waits to send.
 
 **Nothing more is coming.** Once something has arrived on a buying order, a person with the **Buy** switch also sees a **Nothing more is coming** button on the order's page. It opens a sheet that says what it will do. **Mark N units not coming** closes off what the order still owes (it leaves **To receive** and **Coming up**, and what arrived stays received), and **Keep waiting** leaves it. If a customer had a hold on a unit that will not arrive, the phone names them so you can tell them. Everyone sees the standing close ("N units marked not coming on Nov 9."), and a buyer gets **Undo**. It is the same close as on the desk (see [Receiving](/workflows/receiving/#nothing-more-is-coming)), and it works on a reorder too.
 
-Tags for phone receipts are printed at the desk: use **Print received tags** on the Receiving log. See [Print Labels](/workflows/labels/#print-received-tags).
+Tags for phone receipts are printed at the desk: use **Print tags (N)** on the Receiving page (**Print received tags** in the classic design). See [Print Labels](/workflows/labels/#print-received-tags).
 
 ### Custom orders on the phone
 
@@ -174,14 +191,22 @@ The phone's back links return to where you started, not to the front page:
 **Sell** has:
 
 - **Scan a tag** (sizes on hand, coming and when). Its typed box reads **Or type a name or code**: a product name, style code or barcode, then **Find**. A name that fits several products lists them to pick from.
-- **Find a product or client**: type a name, phone or style code and tap **Find**. Products you find open the product page; clients open the client. It reads **No product or client by that name, number or code.** when nothing fits.
-- **Arrived for clients**: what has arrived for client orders, with a **Text** button to tell the client.
+- **Order Book** ("Every customer order: tell, picked up"): every customer waiting on a reorder or a custom order, in groups. On an **arrived** customer, **Text** opens your messages with the note ready and marks them told (or **Told** when there is no number); on a **told** customer, **Picked up** closes the row. The ordered group is folded. A customer with an account opens their client page. See [Order Book](/workflows/order-book/).
+- **Ready for your clients**: alterations finished in the tailor room, until the order is fulfilled in Shopify.
+- **Find a product or client** ("Product or client"): type a name, phone or style code and tap **Find**. Products you find open the product page; clients open the client. It reads **No product or client by that name, number or code.** when nothing fits.
+- **Arrived for clients**: what has arrived for client orders, with a **Text** button to tell the client (**Texted** once you have), or **Open** where there is no number to text.
+
+A client's page shows their **Sizes**, then **Held** (their pieces on reorders and special orders, each with "Arrived" or "Coming [date]"): on an arrived piece **Text** (or **Told**) marks them told, then **Picked up** closes it. Their **Custom orders** list follows. Unlike the desk, the phone keeps **Text**, because it is outside Shopify's admin.
+
+### Taking a custom order
+
+The **Custom** tab (the **Custom** row on Home) asks the same four questions as the desk: who it is for, which brand, what it is and its price, then **Send to the till**. It ends on the barcodes to scan at the register. See [Custom orders](/workflows/mtm/#the-quick-custom-order).
 
 A product you look up shows its **Details** and its **Measurements**, with **Add measurements** (or **Update measurements** when it has some) to change them from the phone. It lists **On order**: each order bringing it in, with the units coming, when they arrive, the PO and the day it was sent. A client's held pieces and custom orders show their dates too. Each carries an **Open** or **Open in ThreadCloud** link to the order on the desk, only where the person's switches open that desk page.
 
 ## Tailor
 
-**Tailor** is the tab for the tailor room. It shows with the **Sell** switch. Hold the camera over a receipt (or type the order number), then tap the tailor's name to send an alteration to that tailor. Scan it again when it is done. The Sell tab lists **Ready for your clients** for the salesperson; it clears when the order is fulfilled in Shopify. See [Tailoring](/workflows/tailoring/) for each scan, undo and **Redo**.
+**Tailor** is the tab for the tailor room. It shows with the **Sell** switch, where the store has the Tailoring add-on. See [Tailor room](/workflows/tailor-room/) too. Hold the camera over a receipt (or type the order number), then tap the tailor's name to send an alteration to that tailor. Scan it again when it is done. The Sell tab lists **Ready for your clients** for the salesperson; it clears when the order is fulfilled in Shopify. See [Tailoring](/workflows/tailoring/) for each scan, undo and **Redo**.
 
 ## Getting help
 
@@ -208,7 +233,7 @@ The connection dropped. Open it and let it check: the same receipt is never book
 
 <div class="callout callout-warn">
 <div class="callout-title">Boxes received on the phone have no tags</div>
-Tags for phone receipts print at the desk. Use <strong>Print received tags</strong> on the Receiving log.
+Tags for phone receipts print at the desk. Use <strong>Print tags (N)</strong> on the Receiving page (<strong>Print received tags</strong> in the classic design).
 </div>
 
 <div class="callout callout-warn">

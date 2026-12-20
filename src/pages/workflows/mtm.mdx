@@ -1,26 +1,26 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Custom orders
-description: One-off made-to-measure and special orders. Drop in the supplier confirmation, review the customer, garments and price, send the products to Shopify, receive and tag them, and ring them up at the register.
+description: One-off made-to-measure and special orders. Take the order in four questions or from the maker's confirmation, send the products to the till, receive and tag them, and ring them up at the register.
 ---
 
 # Custom orders
 
-Custom orders are one-off special orders: a made-to-measure suit, a special-order jacket, a monogrammed tie, anything you buy for one customer (or a few customers on one maker's order). You start from the maker's confirmation, review the details, send the products to Shopify so they can be scanned at the register, and receive and tag them when they land.
+Custom orders are one-off special orders: a made-to-measure suit, a special-order jacket, a monogrammed tie, anything you buy for one customer (or a few customers on one maker's order). You take the order at the counter in four questions, or start from the maker's confirmation. Either way the products go to Shopify so they can be scanned at the register, and you receive and tag them when they land.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-08</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 This screen is labelled <strong>Custom orders</strong> in the app (it used to be called MTM). If a button name here doesn't match, the app changed and this page is stale. Tell the team.
 </div>
 
 ## Quick path
 
 <ol class="steps">
-  <li><strong>New custom order</strong>: drop in the maker's confirmation, or enter it by hand.</li>
-  <li><strong>Review</strong>: the customer, the garments, the measurements, the price and the delivery date.</li>
-  <li><strong>SEND TO SHOPIFY</strong>: creates the products, ready to scan at the register.</li>
-  <li><strong>Mark received</strong> when the garments arrive, and enter the final cost, and the retail if it changed, once for each piece or suit. You can also do this from the phone's <strong>Receive</strong> tab.</li>
-  <li><strong>Print the labels</strong>, tag the garments, and ring them up on POS by scanning each tag when the customer collects.</li>
+  <li><strong>New custom order</strong>: answer four questions (who it is for, which brand, what it is, what it costs), then click <strong>Send to the till</strong>. The products are on the till at once.</li>
+  <li>When the maker's confirmation comes, open the order and drop it in. It fills the size, the cloth, the model and the ready date.</li>
+  <li><strong>Update Shopify</strong> puts those details on the products.</li>
+  <li><strong>Receive</strong> the pieces when they arrive, then set the final cost and the retail with <strong>Edit receipt</strong>. You can also receive from the phone's <strong>Receive</strong> tab.</li>
+  <li><strong>Print labels</strong>, tag the garments, and ring them up on POS by scanning each tag when the customer collects.</li>
   <li>The order closes itself, piece by piece, as Shopify shows the garments handed over. If a piece never went through a sale, mark it <strong>picked up</strong> by hand.</li>
 </ol>
 
@@ -28,74 +28,101 @@ On every custom order, in any step, **Custom orders** in the breadcrumb at the t
 
 ## Start a custom order
 
-On the home screen, switch to the **Sales floor** desk and click the <strong>Custom order</strong> card ("Made to measure, special order"). It opens the **Custom orders** list. You can also reach it from Home's <strong>Receive custom orders</strong>, or from **Logistics**, <strong>MTM Orders</strong>.
+On the home screen, switch to the **Sales floor** desk and click the <strong>Custom order</strong> card ("Made to measure, special order"). It opens the **Custom orders** list. You can also reach it from Home's <strong>Receive custom orders</strong>, or from **Logistics**, **Custom orders** (called **MTM Orders** in the classic design).
 
 The list has a search box ("Customer, maker or garment") and tabs: **All open**, **Draft**, **Ordered**, **Received**, **Fitted** and **Cancelled**. Each row shows the **Customer**, **Maker**, **Garment**, when it was **Ordered**, when it is **Expected** (late ones say so) and a status chip. Click a row to open the order.
 
-Click <strong>New custom order</strong>. Two ways in:
+There are two ways to start one. Both are on the list, and both are also on the **Special orders** view of the [Order Book](/workflows/order-book/) (Logistics, **Customer orders**, then the **Special order** filter).
 
-- **Drop the supplier confirmation**: a PDF, an image or a text file. ThreadCloud reads it and pulls out the customer, the maker and reference, the garments and options, the price, and any measurements it can see. This is the fast path when the maker sent you a confirmation.
-- <strong>Enter the order manually</strong> ("No confirmation to upload?"): for a phoned-in order. It skips the upload and opens a blank order.
+- **New custom order** (**New special order** on the Order Book): the quick order, below. Use it when the customer is at the till and you do not have the maker's confirmation yet.
+- **From a confirmation**: for when the maker has already sent a confirmation. You drop in a PDF, an image or a text file, and ThreadCloud reads it and pulls out the customer, the maker and reference, the garments and options, the price, and any measurements it can see. A phoned-in order with nothing to upload can be entered by hand from the same page (**Enter the order manually**).
 
-Either way you land on the review screen with whatever was found filled in.
+Either way you end on the review screen with what was found filled in. An order that still lacks its size or its cloth carries a **Needs details** marker on the Special orders view and on the order page, until the maker's details are in.
 
 <div class="callout callout-tip">
 <div class="callout-title">One order, several confirmations</div>
 If an order came as more than one confirmation (say a jacket from one maker and trousers from another), drop all the files in at once. ThreadCloud reads each one and builds a single order from them. If one file can't be read, the rest still go through; fill that garment in by hand.
 </div>
 
+## The quick custom order
+
+**New custom order** opens one question per screen, with a row of dots showing where you are. Nothing else is asked at the counter. Size, cloth and the ready date wait for the maker's confirmation.
+
+<ol class="steps">
+  <li><strong>Who is it for?</strong> Search Shopify by name, email or phone, or pick someone under <strong>Recent</strong>. If they are not there, click <strong>New customer</strong>: first name, last name, phone and email, then <strong>Add customer</strong>. If Shopify already has someone with that email or phone it lists them under <strong>Already in Shopify</strong>; pick one, or click <strong>Add as a new customer anyway</strong>. A customer is required.</li>
+  <li><strong>Which brand?</strong> Pick from <strong>Recent</strong>, or click <strong>Another brand</strong> and search. A brand that is not in the list can be added from the search box (<strong>Add</strong> and the name you typed).</li>
+  <li><strong>What is it?</strong> Pick <strong>Suit</strong>, <strong>Jacket</strong>, <strong>Trousers</strong>, <strong>Waistcoat</strong>, <strong>Shirt</strong>, <strong>Coat</strong> or <strong>Other</strong>. A suit is one piece with one price.</li>
+  <li><strong>What is the price?</strong> Type the price on the keypad (in your store currency) and press <strong>Add</strong>. Once another piece carries a price, a piece that comes with it can be <strong>Included, no charge</strong>.</li>
+  <li>The list, titled <strong>The order</strong>, shows the customer, the brand and each piece with its price. <strong>Add another piece</strong> goes back to <strong>What is it?</strong>, and <strong>Remove</strong> takes a piece off. The <strong>Change</strong> link beside the customer or the brand reopens that question. <strong>Back</strong> steps back one question.</li>
+  <li>Click <strong>Send to the till</strong>. It reads <strong>Sending to the till</strong> while it works. Until a customer, a brand, a piece and a price are in, the bar says what is missing ("Needs customer, brand, a piece").</li>
+</ol>
+
+The next screen, **Ready to ring up**, shows each piece's barcode large under **Scan or search at the till**, with its name to search for if a scanner misses. Scan it off the screen at the register. Click **Done** when you have finished; it opens the order. If the codes cannot be shown, the screen says so ("The codes could not be shown here") and you search the customer's name or the brand at the till.
+
+What happened behind it: the order was saved and sent in one go. Each piece, or each suit, became a Shopify product that sells only at the register, with its own code (see **On the sales floor (POS)** below). The merchandiser gets an email saying who took the order, for whom, the brand and each piece's price. The order sits in **Ordered**, and the order page shows an attention line, **Needs a size for the maker** (or the cloth, or both), with **Add details** to fill them in on the review screen once the confirmation arrives.
+
+If the send fails, the screen says why ("It did not reach the till. Send again.", "No connection. Send again.") and keeps your answers. Click **Send to the till** again: the order is only ever made once. When the order was saved but Shopify did not take it, **Open the order** appears.
+
+A store with no plan gets one free special order. The next one says "This store's free special order is used. Choose a plan in ThreadCloud to take another." and opens the plan page.
+
+The same four questions run on the phone: see [Phone app](/workflows/phone-app/).
+
 ## Review
 
-Everything on the review screen **saves on its own** as you go. Watch for **Saving…** then **Saved**. Work top to bottom:
+The review screen is where a confirmation-led order is checked, and where a quick order is finished once the maker's confirmation arrives (open the order, then **Open the order form** in the **...** menu, or **Add details**). Everything on it **saves on its own** as you go.
 
-### A · Customer
+At the top, **Add the maker's confirmation** takes a PDF or photo ("Drop a PDF or photo here. Fills the cloth, model, size, cost and ready date."). **Choose file** opens the picker. It reads for about half a minute, then **From the confirmation** lists what it found for each piece. A line reads **Differs** where the confirmation disagrees with what is on the order, **Not on the confirmation** for something it never mentioned, **Couldn't read** for a file it could not read, and **Not on this order** for a garment the confirmation lists that the order does not have. Filled details are kept on the order; **Update Shopify** puts them on the products.
 
-Type a name, or search your Shopify customers and tap the right one ("Is this them? Tap to confirm."). When the maker's document names a customer, ThreadCloud says whether the customer on the order matches it: **Matches the document**, **Likely match** or **Different name**. With no customer chosen yet, it looks the document's name up in your Shopify customers. One exact match is chosen for you. A close one (a short form of the first name, an initial, a different middle name) is offered with the reason and a **Use** button, never chosen silently. If they're new, use <strong>+ CREATE</strong> to make them in Shopify. A customer isn't required to send the order: an unnamed order can be attached to the customer at the register.
+If the order has no brand yet, the page first asks **Which brand is this?** and shows what the document printed. Choose the label it sells under.
 
-For a trunk show or a split order, click <strong>DIFFERENT CLIENTS PER ITEM</strong> to give each garment its own client. <strong>BACK TO ONE CLIENT</strong> undoes it.
+### The pieces
 
-### B · Garments
+One card per product or suit. On each card:
 
-One card per garment or product. For each one:
+- The photo tile (**Add photo**) opens your camera or library on a phone, or the file picker on a computer. A pill says what is still missing, **Price needed** or **Size needed**, or **In Shopify** once it is there.
+- **Price** (what the customer pays). When the maker's confirmation printed no amount, the box shows "No amount printed" or a suggested price from your markup.
+- **Quantity**, for a single piece. A suit's pieces keep their quantities under **Maker details**.
+- **Cost** (what you pay the maker, in the maker's currency), with the margin beside it once both are in. People who do not see costs do not see this box.
+- **Category** (only on a piece that could file under more than one), **Colour**, and **Size** (**Sizes** on a suit). A new piece has a **Product type** box (**Choose a type**) that must be filled. **Size scale** sets the scale the size is read on and printed under; change it if the size reads wrong.
+- **Maker details** opens the spec: **Product type**, **As the maker wrote it**, **Quantity**, **Spec** (**Add a field** for another detail), **Cloth** (**Name**, **Code**, **Mill**, **Photo link**), **Alterations to the size tried on**, **Notes**, and **Detail photos** (**Add a detail photo**). When the product is created in Shopify the fabric photo goes with it. A photo that cannot be read or sent is left out and the send carries on without it. **Remove this piece** shows only when the order has more than one piece.
 
-- **Choose product type**. Every garment needs one before you can send.
-- **Size ordered**. It prints on the tag ("Add the size · prints on the tag"). **Size scale** sets the scale the size is read on and printed under; change it if the size reads wrong.
-- **Fabric**, with an optional fabric photo, and details such as lapel, lining and buttons. <strong>+ ADD FIELD</strong> adds another detail.
-- **Adjustments**, **Qty**, notes for the item, detail photos and a spec sheet.
-- **Photos.** The garment's photo tile (**Add photo**) opens your camera or library on a phone, or the file picker on a computer. **Replace** swaps it and **Remove** clears it. Under **Maker details**, **Detail photos** takes as many as you like with **Add a detail photo**. On an Android phone the picker offers the camera and your files. A link you pasted earlier still shows. When the product is created in Shopify, an uploaded photo goes with it. If a photo cannot be read or sent, it is left out and the push carries on without it.
-- **Quantity** sits beside the price and cost for a single piece. The header and the group label count pieces, so a line ordered twice reads as two. The closed **Maker details** row says what it holds (model, cloth, alterations) instead of counts.
-- **COST** (what you pay the maker) and **RETAIL** (what the customer pays). When the maker's confirmation printed no amount for a piece, the price shows a quiet "No amount printed" and you type it in.
+Under the cards, **Add a piece** adds another one. Custom orders aren't limited to tailoring: ties, scarves and accessories work too.
 
-Click <strong>ADD GARMENT</strong> for more. Custom orders aren't limited to tailoring: ties, scarves and accessories work too.
+#### Make it a suit
 
-#### Bill several pieces as one
+On a jacket's card, **Make it a suit** joins it with a pair of trousers on the order. With more than one pair it asks **With which trousers?**. A suit has one cost and one retail price and goes to Shopify as one product. On a suit's card, **Add waistcoat** adds a third piece and **Split into separates** gives each piece its own price back. Any other mix that is sold together (a shirt and a tie) is priced piece by piece.
 
-Pieces sold together don't have to be priced one by one. Tick two or more garment cards and click <strong>Combine N · bill as one</strong>, or click <strong>All one item</strong> to group the whole order. A jacket with trousers becomes a **Suit**; any other mix (a shirt and tie, two shirts) becomes a **Set**. A group has one cost and one retail price, and goes to Shopify as one product. <strong>Ungroup</strong> gives each piece its own price back. An order can hold several groups alongside single pieces.
+### Customer, currency and delivery
 
-### C · Fit profile
+Beside the cards:
 
-The customer's measurements. Toggle **IN** or **CM**. Only the measurements that matter for the garment type show. When the customer is linked in Shopify, their measurements are saved to their profile; only the fields you fill in update it, blanks leave what's there alone.
+- **Customer**: the person on the order, with a pill saying whether it matches the maker's document (**Matches the document**, **Likely match**, **Different name** or **In Shopify**). **Change** picks someone else. With no customer chosen yet, ThreadCloud looks the document's name up in your Shopify customers. One exact match is chosen for you; a close one is offered as **Suggested match** with the reason and a **Use** button, never chosen silently, and **Someone else** lets you search. If they are new, **New customer** creates them in Shopify. For a customer already on file you also see what you last made for them (**Last made**), what they **Prefer** and when they were **Measured**.
+- **Different customers per item** (a button under the cards, and in the **...** menu) gives each piece its own customer, for a trunk show or a split order. **One customer for the order** undoes it.
+- **Maker currency**: what the maker bills in. When the document did not print it, pick one (the common ones appear as chips, **Other** has the full list). It says where it came from. ThreadCloud never assumes your store currency for a cost the maker bills.
+- **Order SKU**: says what new codes start with and why. To change it, pick **MTM** or **CUST** (**Work it out** goes back to ThreadCloud's own answer). See **On the sales floor (POS)** below.
+- **Delivery and deposit**: **Ready by** (the date the maker promised), **Deposit** (what the customer paid up front, in your store currency) and **Customer total**, the sum of the prices.
+- **Measurements**: a line says what the maker was sent ("Alteration form", "tried on 42R", "7 alterations sent"). **Add measurements** (**Body measurements** when some are in) opens the body fields. Toggle **Inches** or **cm**. Tick **Keep measurements on file** to save them to the customer's profile in Shopify; only the fields you fill in update it.
+- **Event**: if the store has events, an **Event** row on the order page puts the order under one (**Change** picks it, **None** clears it).
 
-### D · Pricing & delivery
-
-- **Customer total**: the sum of the garment prices. It fills in once every garment has a price.
-- **Maker currency**: what you pay the maker in.
-- **Deposit** (optional): what the customer paid up front, in your store currency.
-- **Estimated delivery**: required.
-
-The meter beside the heading counts down what's left ("2 of 4 to send") and reads **Ready to send** when the product type, the garment prices, the currency and the delivery date are all in.
-
-### E · Supplier confirmation
-
-The **Brand / maker** and the maker's **Reference number**.
+The **...** menu in the header has **Brand, reference and rep** (a sheet with **Brand**, **Reference**, **Maker as printed** and **Maker rep**), **Different customers per item**, and **Delete order**.
 
 ## Send to Shopify
 
-The bar with the button stays in view at the bottom of the review page as you scroll. When everything is filled in it leads with **Ready to send** (or **Ready to update** for an order already in Shopify), then the pieces and the total. While something is missing it names each missing item and jumps to it.
+The bar at the bottom stays in view as you scroll. While something is missing it says **Needs** and names each missing item. When everything is in it leads with **Ready to send** (or **Ready to update** for an order already in Shopify), then the pieces and the total.
 
-When the meter reads **Ready to send**, click <strong>SEND TO SHOPIFY</strong>. It reads **CREATING PRODUCTS…** while it works. ThreadCloud creates a product in Shopify for each garment (or each group), with a barcode, ready to scan at the register. The order moves to **Ordered** on the step bar and waits for delivery.
+To send, an order needs:
 
-If the button is greyed out, hover over it to see what's missing. If Shopify refuses, the screen says "Couldn't send to Shopify." with the reason.
+- a **customer** (on a multi-customer order, a customer for every item),
+- a **brand**,
+- a **product type** on every piece,
+- a **price** on every piece or suit (**Included, no charge** counts as a price, but at least one piece must be charged),
+- and a confirmed **maker currency**.
+
+Size and the ready date do not hold the send: they are settled with the maker afterwards. The products are created in Shopify as drafts and made active once they are priced, so nothing half-made reaches the till.
+
+When the bar reads **Ready to send**, click <strong>Send to Shopify</strong> (written <strong>SEND TO SHOPIFY</strong> in the classic design). ThreadCloud creates a product in Shopify for each garment (or each suit), with a barcode, ready to scan at the register. The order moves to **Ordered** on the step bar and waits for delivery. On an order already in Shopify the same button reads <strong>Update Shopify</strong> and pushes your corrections to the products.
+
+If the button is greyed out, the bar names what is missing. If Shopify refuses, the screen says "Couldn't send to Shopify." with the reason.
 
 <div class="callout callout-warn">
 <div class="callout-title">Walk the customer through the spec first</div>
@@ -104,28 +131,35 @@ Custom orders are non-returnable. Go over the spec with the customer, and take a
 
 ## Receive and tag
 
-An Ordered order opens on its summary: a headline such as "Arriving tomorrow.", or "Expected Oct 2." with "3 days late" beside it, the customer, garment, measurements, maker, supplier reference, expected date, price and notes.
+An Ordered order opens on its summary: a sentence such as "Ordered Oct 2, due Oct 30." with how many days are left ("3 days late", "Due today", "5 days to go") and the deposit taken, then the **Event**, **Garments**, **Documents** and **Maker's confirmation** (the file you dropped in). Each garment row shows its price, its cost and a **View in Shopify** link; a garment that never reached Shopify says **Not in Shopify**.
 
-When the garments land, work through **Check each tag** ("Match each tag's code, size and price to its row. Anything off, fix it in Review first."). For each garment, find its row by the **Tag** code, then check the **Size** and the **Price** match the tag.
+When the garments land, click <strong>Receive 3 pieces</strong> (the number is the order's), in the bar at the bottom. It reads **Receiving** while it works. ThreadCloud books the stock into Shopify and tells you if it couldn't. The order moves to **Received**, and the sentence reads "Received Oct 28, 3 of 3 pieces in." In the classic design the bar's button reads **Received**.
 
-Then enter the final **Cost**, the **Retail** if the price the customer pays has changed, and any **Notes** (for example "fabric upgrade billed extra"), and click <strong>Mark received</strong> in the dark bar at the bottom. ThreadCloud books the stock into Shopify and tells you if it couldn't.
+Receiving takes no cost. Set the money next, with <strong>Edit receipt</strong> (in the **...** menu, or the **Set final cost** and **Set customer total** links in the figures):
 
-**Enter a suit's cost once.** The maker bills a suit as one amount, so the receipt has one field for the whole suit, labelled with the suit, its pieces and the customer (for example **Suit cost**), on the suit's first row. The other pieces of that suit read **In suit** and take no cost of their own. That one figure settles the suit and goes to its one Shopify product. A single piece, such as a shirt or a tie, still has its own **Cost**. If a suit was earlier costed piece by piece and not completely, the receipt says so and asks for the suit's cost once.
+- **Maker cost in [currency]**: the final cost. **Enter a suit's cost once.** The maker bills a suit as one amount, so there is one field for the whole suit ("Suit (Jacket, Trousers) · customer name"). A single piece, such as a shirt or a tie, has its own. If a suit was earlier costed piece by piece and not completely, it says so and asks for the suit's cost once.
+- **Retail in [currency]**: one box for each piece and one for each suit, with the price quoted on the order as the placeholder. Leave it alone and nothing changes. Type a new retail and ThreadCloud uses it as the price on the order, on the tag and in the Shopify product: it sets that product's price in Shopify, only for a retail you changed (a suit's price goes on its one product). The price update is best effort, like the cost update.
+- **Notes** (for example "fabric upgrade billed extra").
 
-**Retail** has one field for each piece and one for each suit, and the price quoted on the order sits in it as a placeholder. Leave it alone and nothing changes. Type a new retail and ThreadCloud uses it as the price on the order, on the tag and in the Shopify product: it sets that product's price in Shopify, only for a retail you changed (a suit's price goes on its one product). The price update is best effort, like the cost update. The order's total then adds up the retail now in force, and the receiving document shows it. There is no separate **Customer total** field at receiving.
+Click **Save changes**. Retail must be above 0 and a cost must be 0 or more.
 
-Once received, **What came in** shows the **Final cost**, the **Retail price** and the **Margin**. The figure is labelled **Retail price** because it is the price, not a claim that it was paid: a **Paid**, **Partly paid**, **Unpaid** or **Refunded** mark appears beside it only when the order is linked to a Shopify sale that says so. With no linked sale it reads **No Shopify order linked**. The dark bar offers <strong>Print labels</strong>: one label per tag on the Dymo. The **…** menu in the header has:
+Once received, the figures strip shows the **Final cost**, the **Retail price** and the **Margin** (people who do not see costs see only the retail). It is labelled **Retail price** because it is the price, not a claim that it was paid: a **Paid**, **Partly paid**, **Unpaid** or **Refunded** mark appears beside it only when the order is linked to a Shopify sale that says so, with "Paid ... · Balance ..." for a part payment and a link to the sale. With no linked sale it reads **No Shopify order linked**.
 
-- <strong>Print labels on a sheet</strong>: a sheet of labels for a regular office printer.
+To print, use the buttons in the bar and the **Documents** list:
+
+- <strong>Print labels</strong>: one label per tag on the Dymo.
 - <strong>Receiving document</strong>: garments, units and cost.
-- <strong>Undo receipt</strong>: sends the order back to Ordered. A confirm asks first ("Undo this receipt?") and says that costs, retail you confirmed and receipt notes are cleared. Undo also puts the quoted price back on Shopify, only for pieces whose retail you had changed. Click <strong>Undo receipt</strong> to go ahead, or <strong>Keep it</strong>. It's offered only until the order has sold.
-- <strong>Delete order</strong>.
+- <strong>Labels on a sheet</strong>: a sheet of labels for a regular office printer (**Print labels on a sheet** in the classic **...** menu).
 
-<strong>Edit receipt</strong>, under What came in, lets you correct the cost, total or notes later (<strong>Save changes</strong>).
+The **...** menu in the header also has:
+
+- <strong>Open the order form</strong>: back to the review screen.
+- <strong>Undo receipt</strong>: sends the order back to Ordered. A confirm asks first ("Undo this receipt?") and says that costs, retail you confirmed and receipt notes are cleared. Undo also puts the quoted price back on Shopify, only for pieces whose retail you had changed. Click <strong>Undo receipt</strong> to go ahead, or <strong>Keep it</strong>. It's offered only until the order has sold.
+- <strong>Cancel order</strong> and <strong>Delete order</strong>, covered below.
 
 ## On the sales floor (POS)
 
-There is no special tile or cart for custom orders. When **SEND TO SHOPIFY** runs, each piece (or each suit, which is one product) becomes a Shopify product that sells only at the register, never online. Its SKU is the order's code and the piece's number, the same code printed on its label. The code starts **MTM** when any garment has try-on adjustments (a true made-to-measure order) and **CUST** otherwise, for example a special-order jacket. A measurement on file, or a test size tried, does not make an order MTM.
+There is no special tile or cart for custom orders. When the order is sent, each piece (or each suit, which is one product) becomes a Shopify product that sells only at the register, never online. Its SKU is the order's code and the piece's number, the same code printed on its label. The code starts **MTM** when any garment has try-on adjustments (a true made-to-measure order) and **CUST** otherwise, for example a special-order jacket. A measurement on file, or a test size tried, does not make an order MTM.
 
 On the order's review page, the **Order SKU** group says which it will be (**SKU starts CUST, not made to measure**). To change it, for example a made-to-measure order that has body measurements only, pick **MTM** or **CUST** under it (**Work it out** goes back to ThreadCloud's own answer). The choice saves with the page. Once any garment has a code, or has been sent to Shopify, the SKU is fixed (**The SKU is fixed: it is in Shopify and on labels.**) and a code that exists is never renamed. Scanning, sales and receiving all accept both prefixes.
 
@@ -149,7 +183,7 @@ The phone's **Receive** tab also receives custom orders, so the garments can be 
   <li>Tap <strong>Mark received</strong>. It is the same receipt the desk makes. There is no whole-order shortcut for photos: shoot the pieces you want first.</li>
 </ol>
 
-The phone takes no cost. After **Mark received**, anyone who sees costs gets a row, **Final cost: finish on desktop**, while the final cost is not set. It opens the order on the desk, where **Edit receipt** takes the suit or piece cost (see above). An order holds at most a set number of photos, and the phone says **This order already holds as many photos as it can.** when it is full. If Shopify cannot be reached from the phone, it says so and asks you to finish on the desktop.
+The phone takes no cost. After **Mark received**, anyone who sees costs gets a row, **Final cost: finish on desktop**, while the final cost is not set. It opens the order on the desk, where **Edit receipt** takes the suit or piece cost (see Receive and tag above). An order holds at most a set number of photos, and the phone says **This order already holds as many photos as it can.** when it is full. If Shopify cannot be reached from the phone, it says so and asks you to finish on the desktop.
 
 ## A piece that didn't arrive
 
@@ -205,8 +239,8 @@ Only the store's account owner has a <strong>More</strong> menu in the list's he
 
 ## If it goes wrong
 
-- **The upload didn't read the confirmation well**: fix the fields on review, or start over with <strong>Enter the order manually</strong>.
-- **SEND TO SHOPIFY is greyed out**: every garment needs a product type and a price, and the order needs a currency and a delivery date. Hover over the button to see which is missing.
+- **The upload didn't read the confirmation well**: fix the fields on review, or start a fresh order with <strong>Enter the order manually</strong> (on **From a confirmation**).
+- **Send to Shopify is greyed out**: the bar beside it says **Needs** and names what is missing (see Send to Shopify above).
 - **Anything else**: see <a href="/runbook/">If something breaks</a>.
 
 ## Common roadblocks
@@ -214,18 +248,18 @@ Only the store's account owner has a <strong>More</strong> menu in the list's he
 These come up again and again on real stores. Each one says what you see and what to do.
 
 <div class="callout callout-warn">
-<div class="callout-title">SEND TO SHOPIFY is greyed out</div>
-Every garment needs a product type and a price, and the order needs a currency and a delivery date. Hover over the button to see which is missing. The meter beside the heading counts what is left and reads <strong>Ready to send</strong> when all is in.
+<div class="callout-title">Send to Shopify is greyed out</div>
+The bar beside the button says <strong>Needs</strong> and names what is missing: a customer, a brand, a product type on every piece, a price on every piece (at least one charged), or the maker currency. Fill those in. Size and the ready date do not hold it. It reads <strong>Ready to send</strong> when all is in.
 </div>
 
 <div class="callout callout-warn">
 <div class="callout-title">"Couldn't send to Shopify."</div>
-Shopify refused something, and the screen gives the reason. Fix that, then press <strong>SEND TO SHOPIFY</strong> again. If it keeps failing, see <a href="/runbook/">If something breaks</a>.
+Shopify refused something, and the screen gives the reason. Fix that, then press <strong>Send to Shopify</strong> again. If it keeps failing, see <a href="/runbook/">If something breaks</a>.
 </div>
 
 <div class="callout callout-warn">
 <div class="callout-title">You want to sell a made-to-measure piece on a pre-made SKU</div>
-Don't. When you press <strong>SEND TO SHOPIFY</strong>, ThreadCloud creates each piece with its own code straight away (<strong>MTM</strong> or <strong>CUST</strong> plus the order number), so the customer doesn't wait. Scan that code at the till. A sale rung up on another SKU won't link to the order, so its payment and pickup won't track.
+Don't. When you press <strong>Send to Shopify</strong> (or <strong>Send to the till</strong> on a quick order), ThreadCloud creates each piece with its own code straight away (<strong>MTM</strong> or <strong>CUST</strong> plus the order number), so the customer doesn't wait. Scan that code at the till. A sale rung up on another SKU won't link to the order, so its payment and pickup won't track.
 </div>
 
 <div class="callout callout-warn">
@@ -235,7 +269,7 @@ Use a reorder with <strong>+ customer</strong> instead of a Custom order. See <a
 
 <div class="callout callout-warn">
 <div class="callout-title">You need to delete a draft custom order</div>
-On the review page open the <strong>...</strong> menu and click <strong>Delete order</strong>. It asks "Delete this custom order?" and says the document and everything read from it will be removed. Click <strong>Delete order</strong> to confirm.
+On the review page or the order page, open the <strong>...</strong> menu and click <strong>Delete order</strong>. It asks "Delete this custom order?" and says the document and everything read from it will be removed. Click <strong>Delete order</strong> to confirm.
 </div>
 
 <div class="callout callout-warn">
@@ -245,10 +279,11 @@ Open that garment's <strong>Maker details</strong> and click <strong>Remove this
 
 <div class="callout callout-warn">
 <div class="callout-title">You need to print the receiving document</div>
-On a received order the <strong>...</strong> menu has <strong>Receiving document</strong> (garments, units and cost) and <strong>Print labels on a sheet</strong>. The dark bar has <strong>Print labels</strong> for the Dymo.
+On a received order, the <strong>Documents</strong> list has <strong>Receiving document</strong> (garments, units and cost) and <strong>Labels on a sheet</strong>, and the bar has <strong>Print labels</strong> for the Dymo. In the classic design the same two are in the <strong>...</strong> menu as <strong>Receiving document</strong> and <strong>Print labels on a sheet</strong>.
 </div>
 
 ## Next steps
 
+- <a href="/workflows/order-book/">Order Book</a>: who is waiting, deposits, told and picked up.
 - <a href="/settings/brands-suppliers/">Brand network</a>: set up the maker you're ordering from.
 - <a href="/workflows/receiving/">Receiving</a>: the regular receiving flow for buying orders.

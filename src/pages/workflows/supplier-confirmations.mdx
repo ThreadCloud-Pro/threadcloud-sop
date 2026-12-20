@@ -14,7 +14,7 @@ Every time a confirmation comes back on a sent PO. Do it before the goods ship, 
 </div>
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -31,12 +31,12 @@ The link you copy or email is short, like `/r/7KQ2M9XA`, so a chat app doesn't b
 
 ### What the supplier sees on the link
 
-The supplier's page reads as two numbered steps.
+The supplier's page opens on a header with the **PDF** and **CSV** downloads and a strip of figures: **Order total**, **Units**, **Styles** and the **Delivery** the supplier is planning (earliest to latest style date). Downloads never wait on confirming.
 
-1. **Confirm the order.** One <strong>Confirm all as ordered</strong> button covers the case where nothing changes. For anything else they use the pills: <strong>Delivery dates</strong>, <strong>Order number &amp; shipping</strong>, <strong>Contacts</strong>, and <strong>PDF</strong> (the order as a PDF). Each style is marked <strong>Confirmed</strong>, <strong>Partial</strong> or <strong>Unavailable</strong>.
-2. **Product details.** Confirming the order moves the supplier straight into step 2. Each detail they have not answered says **Needs an answer**. The step reads, for example, "2 styles need an answer", and "All answered" when done. For each detail they confirm it, correct it or mark **Don't know**.
+1. **Confirm the order.** A strip reads "Everything as ordered?" ("Downloaded · checked it?" after a download) with one <strong>Confirm all</strong> button for the case where nothing changes. For anything else they answer each style: <strong>Confirmed</strong>, <strong>Partial</strong> or <strong>Unavailable</strong>. The row of buttons above the styles is <strong>Delivery</strong> (delivery dates), <strong>Shipping</strong> (their order number, **Shipped complete**, carrier and tracking number), <strong>Details</strong> and a **...** menu with **Contacts** and **Add a note** (for the buyer). Each button shows a small badge of how much is done, and each style card gets a firm border that turns green once confirmed.
+2. **Product details.** In **Details** the supplier gives the country of origin, the fabric composition, the colour group and the item weight, and the article, model and colour codes. Each detail they have not answered says **Needs an answer**. For each they confirm it, correct it or mark **Don't know**.
 
-<strong>Submit</strong> stays off until every style is answered in step 1 and every detail is answered or marked **Don't know** in step 2. A hint beside the button says which step is still open. ThreadCloud refuses an answer that skips step 2, so you always get a reply on every detail, even if it is "Don't know".
+<strong>Submit</strong> stays off until every style is answered and every detail is answered or marked **Don't know**. A count beside the button says how many styles are answered, with a hint for what is still open. ThreadCloud refuses an answer that skips step 2, so you always get a reply on every detail, even if it is "Don't know".
 
 ## Where to find the purchase order
 
@@ -77,7 +77,7 @@ You can still work line by line below the summary if you want to take only some 
 ## Knowing an answer came back
 
 - On the home screen's **Merchandising** desk, **Needs you** shows a **Supplier answers** card with a count and a <strong>Review</strong> button. One answer opens that order's Purchase order tab. More than one opens the list of answers waiting.
-- On the **Sales floor** desk, **From your suppliers** lists what suppliers have said that the floor should know: shortages, unavailable products and boxes that arrived short first, then dates, substitutes, shipping news and notes. Each row has <strong>Open</strong> and <strong>Seen</strong>. See <a href="/home/#from-your-suppliers">Home</a>.
+- Supplier news (shortages, unavailable products, boxes that arrived short, dates, substitutes, shipping notes) shows on the **Supplier answers** page, on the row of the order it is about. Each such row has a <strong>Seen</strong> button that clears it once you have read it. Home has no "From your suppliers" list and no **Mark all seen** any more. A proposal from a brand shows at the top of the page under **From brands**.
 - On the list of supplier answers, a short size reads as what they can send, for example "52R: 0 of 1 confirmed", not "52R short".
 - In the new design, answers waiting on you are listed once, on the **Supplier answers** page (its **Seasonal orders** and **Reorders** tabs), and the Reorders list and the Logistics register send you there. In the classic design, the **Reorders** list has an **Answer waiting** tab for reorders whose answer needs you. A reorder the supplier answered short sits on the **Short** tab.
 - In the classic design's **Logistics**, the **Purchase orders** list at the bottom has an **Answer waiting** filter beside **Unsent** and **Sent**. In the new design **Logistics** has a **Supplier answers** row under **Do** instead. It lists buying orders and reorders together. When none need you it reads "No supplier answers waiting on you."
@@ -92,7 +92,7 @@ Open the order's purchase order (see above). Once the PO has been issued, a card
   <li>When it finishes, you land on the answer. If it could not read the file, the card says "Could not read the confirmation. Try a PDF or paste the text."</li>
 </ol>
 
-After that, the purchase order shows a <strong>Supplier answer</strong> card: a "Received" date, the document name (or "Answered on the supplier answer link", or "Pasted from the confirmation email"), a match line ("N of N lines matched", "N lines need a decision", or "Not yet reviewed line by line"), confirmed delivery and payment terms if stated, and two buttons: <strong>Open document</strong> and <strong>Open the answer</strong>. Before anything has come back, the card reads "No supplier answer yet" with an <strong>Attach the confirmation</strong> button.
+After that, the answer sits at the top of the order's **Purchase order** step, above the document, in one of three states (the same as on a reorder): one line, "Waiting on [brand] · Sent Oct 9", before they answer; one line, "Confirmed with no changes · Answered Oct 9", when the answer needs nothing (the full answer is one toggle away); or the full answer. The full answer shows the supplier's document (a "Received" date, the file name, or "Answered on the supplier answer link" or "Pasted from the confirmation email"), a match line for an uploaded confirmation, confirmed delivery and payment terms if stated, the **Supplier order number**, and <strong>Open document</strong> to see what they sent. **Re-check matches** re-runs the line match on an older confirmation. Before anything has come back, the **Supplier confirmation** card offers **Attach the confirmation**.
 
 ## What's on the answer
 
@@ -115,7 +115,7 @@ Inside **Their confirmation**:
 | <strong>Payment terms</strong> | The brand's terms on file beside the confirmed terms. |
 | <strong>Their contact</strong> | The supplier's office contact from the document. Display only. |
 
-Once they have answered and nothing is waiting to be applied, you can click <strong>Mark as handled</strong>. It then reads "Handled [date]", and the tab reads **Handled**. If they confirmed every style with no changes, the foot says "They confirmed every style with no changes."
+Once they have answered and nothing is waiting to be applied, you can click <strong>Mark as handled</strong> (it reads **Seen** in the new design, and a clean confirmation no longer counts as waiting). It then reads "Handled [date]", and the tab reads **Handled**. If they confirmed every style with no changes, the foot says "They confirmed every style with no changes."
 
 ### Dates
 
@@ -188,7 +188,7 @@ Products the supplier marked unavailable appear under **They can't send** with t
 
 ## The supplier's history on an order
 
-Every answer a supplier gives is kept on the order: on the link, from a document, or from a pasted email, and each box received short. The latest answer drives the Supplier answer page; the history feeds **From your suppliers** on the Sales floor and the reorder's **Supplier answer** tab, including any other order number the supplier quoted.
+Every answer a supplier gives is kept on the order: on the link, from a document, or from a pasted email, and each box received short. The latest answer drives the Supplier answer page; the history feeds the **Supplier answers** page and the reorder's **Purchase order** step, including any other order number the supplier quoted.
 
 ## Superseded confirmations
 
@@ -236,5 +236,5 @@ The confirmation you uploaded shows fewer units on that line, so the PO is not r
 ## Next steps
 
 - <a href="/workflows/build-order/">Parse & Build</a>: the Issue PO choices, and Amend PO after the PO is sent.
-- <a href="/workflows/reorder/">Reorder</a>: the reorder's Supplier answer tab, and Accept N, drop M.
+- <a href="/workflows/reorder/">Reorder</a>: the supplier answer on a reorder's Purchase order step, and Accept N, drop M.
 - <a href="/workflows/receiving/">Receiving</a>: receiving reads the confirmed quantities as its defaults.
