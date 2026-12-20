@@ -9,7 +9,7 @@ description: Start a buying order, drop the order and the appointment photos on 
 Parse & Build is the first tab of every buying order. You drop the supplier's order and everything from the appointment onto one table, press **Parse**, and ThreadCloud reads it into products with sizes, quantities, costs and prices. You check what it built, then send the purchase order and move on to Enrich.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 This screen used to be called Build Order. If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -30,7 +30,7 @@ Every time you place a new buying order with a supplier. To restock something yo
 <ol class="steps">
   <li><strong>New buying order</strong> on the home screen: answer one question per screen (brand, season, when it arrives), then <strong>Create order</strong>.</li>
   <li><strong>Drop the files</strong> on the table and check each one is marked Order or Context.</li>
-  <li><strong>Parse</strong>: ThreadCloud reads the order and the photos into products.</li>
+  <li><strong>Read the order</strong>: ThreadCloud reads the order and the photos into products.</li>
   <li><strong>Check the order</strong>: clear the <strong>to check</strong> notes and place any leftover photos.</li>
   <li><strong>Send PO</strong> to the supplier, then <strong>Enrich for web</strong> to get the products ready for Shopify.</li>
 </ol>
@@ -70,24 +70,22 @@ Every tab of an order (**Parse & Build**, **Enrich**, **Receive** and **Plan**, 
 
 ## Stage 2: Drop the files
 
-An empty order shows a table that reads "Nothing woven yet. Drop the order and everything from the appointment." You can:
+An empty order opens on **Add the order** ("PDFs, photos from this device, or Excel order sheets (NuORDER, JOOR)"). If the order came from an appointment on the TC Retail phone app, a card above it says so and shows the appointment's photos. You can:
 
-- drag files onto the table,
-- drop a whole folder (see below),
-- click <strong>Add files</strong>,
-- click <strong>Take photos</strong> on a phone or tablet to use the camera, or
-- click <strong>Start with one product</strong> to type a product in by hand.
+- click <strong>Add files</strong>, or drop files anywhere on the page ("or drop them anywhere on this page"),
+- drop a whole folder (see below), or
+- click <strong>Start from scratch</strong> ("No files?") to type a product in by hand.
 
-Each file lands on the table as a card, and the table sorts it for you:
+Each file lands as a card, and ThreadCloud sorts it for you:
 
-- **Order** files become products. A linesheet or an order form goes here.
-- **Context** files inform the order but add no products of their own: a fit guide, a price list, a care sheet. They sit on their own **Context** shelf.
+- **Order** files become products. A linesheet or an order form goes here, under **The order**.
+- **Context** files are read alongside the order but add no products of their own: a fit guide, a price list, a care sheet. They sit under **Read alongside the order**.
 
-Check every card. If a file is in the wrong place, click **Order** or **Context** on its card to flip it. Click the x to remove a file. A file ThreadCloud can't take shows **Not added** with the reason, for example an unsupported file type or an iPhone HEIC photo ("Export as JPEG and add again").
+Check every card. If a file is in the wrong place, click **Not the order?** on its card to move it to context, or **Use as the order** on a context file to flip it back. **Remove** takes a file away; **+ Add more** adds more. A file ThreadCloud can't take shows **Not added** with the reason, for example an unsupported file type or an iPhone HEIC photo ("Export as JPEG and add again").
 
-Photos go on the **Photos** pile on the right. Type anything worth knowing in the **Notes** line under the table, for example "Made in Italy. Blue stickers mark the colours ordered."
+Photos go to the **Photos** pile, shown as a count under the files. Type anything worth knowing under **Notes on the buy**, for example "Made in Italy. Blue stickers mark the colours ordered." The starter buttons (**+ What we liked**, **+ Made in**, **+ Delivery**, **+ Fit**, **+ Fabric**) add a line to finish. Your notes are given to the reader as yours, and the order's own text as context.
 
-**Dropping a folder.** You can drag a folder of order files and photos onto the table. ThreadCloud opens it, up to three folders deep and 500 files, sorts what is inside as above, and skips system files such as `.DS_Store` and `Thumbs.db`. If a browser can't open the folder it says **That is a folder. Open it and drop the files inside.**, and you drop the files instead.
+**Dropping a folder.** You can drag a folder of order files and photos onto the page. ThreadCloud opens it, up to three folders deep and 500 files, sorts what is inside as above, and skips system files such as `.DS_Store` and `Thumbs.db`. If a browser can't open the folder it says **That is a folder. Open it and drop the files inside.**, and you drop the files instead.
 
 <div class="callout callout-tip">
 <div class="callout-title">Drop everything at once</div>
@@ -96,13 +94,15 @@ A linesheet, a few swatch cards and twenty rail photos can all go in one drop. T
 
 ## Stage 3: Parse
 
-Press the big <strong>Parse</strong> bar under the table.
+Press the big <strong>Read the order</strong> button at the bottom (<strong>Read these files</strong> when no file is marked as the order).
 
-While it reads, each sheet shows as a card that fills as it goes (**Waiting**, **Reading**, then the number of styles it found). Beside them runs a count of **Styles**, **Units**, cost and **IMU**, and a live line names the sheet it is on. A time estimate appears once two sheets have finished. You can leave the page; the parse keeps running.
+While it reads, the page shows the real pages of the sheet as they are read, with the styles as they are written and a live line saying what the reader is doing. A time estimate appears once two sheets have finished. You can leave the page; the page says "You can leave this page. The read keeps going, and the order shows it when you come back."
 
 To abandon a parse, press <strong>Stop</strong> on the live line. That discards this parse and keeps whatever was already on the order.
 
-Once Parse runs, the notes you typed show as plain text labelled **Sent with this order**. When it finishes, the table shrinks to one band, for example "24 styles woven." with the time, sheets, units, cost and IMU under it, and your products show underneath. Use **+ Add files** on the band to add more later, and **Context** to see the files and notes again. Once the order holds photos, **Download N photos** sits beside **Add photos** in the Context row and saves the whole roll as one ZIP (the same files the phone gives, named by brand, piece and role). It reads **Preparing...** while the ZIP builds, and is left off when the order has no photos.
+Once the read starts, the notes you typed show as plain text labelled **Sent with this order**. When it finishes, the table shrinks to one band whose title reads, for example, "41 styles woven in 3:12.", with the units, cost and IMU under it. If you wrote a note, the band quotes it ("Read with your note: ..."). Your products show underneath. The band's **Context** button shows the files and notes again, **Photos** shows the photos still to place, and a **to check** pill points at anything to look at. Once the order holds photos, **Download N photos** saves the whole roll as one ZIP (the same files the phone gives, named by brand, piece and role). It reads **Preparing...** while the ZIP builds, and is left off when the order has no photos.
+
+Parse also cuts the photos out of a PDF linesheet and places each on the product whose style code is printed under it (see the roadblock below).
 
 Spreadsheets are read in English, French, Italian, Japanese, German and Spanish, including a header that mixes languages, and cover and terms rows are skipped rather than turned into styles. A maker's workbook with a cover sheet first is read from every sheet.
 
@@ -155,7 +155,7 @@ When nothing is left, the screen reads **Photos matched** and **Every photo home
 
 ### The products
 
-Each product shows its article, title, colour, sizes and quantities, cost, MSRP and margin. Switch between **Tiles** (one tile per product) and **Grid** (one spreadsheet-style table per size scale) in <strong>Order settings</strong>. Click a product to open it and fix anything:
+The products are listed in the order's sections, the same as on the PO and in Enrich: category first, then size scale, with the PO's headings (for example **Shirts · Shirt (cm)**), so collar-cm shirts and S/M/L shirts never mix. Each product shows its article, title, colour, sizes and quantities, cost, MSRP and margin. Switch between **Tiles** (one tile per product) and **Grid** (one spreadsheet-style table per size scale) in <strong>Order settings</strong>. Click a product to open it and fix anything:
 
 | Field | When to fix |
 |---|---|
@@ -274,7 +274,7 @@ In **Amend a line**, pick the line under **Line**, then change its cost, <strong
 
 <div class="callout callout-warn">
 <div class="callout-title">A context file marked as Order</div>
-A fit guide or price list marked Order turns into products of its own. Check each card shows the right role before you press Parse.
+A fit guide or price list marked Order turns into products of its own. Check each card shows the right role before you press **Read the order**.
 </div>
 
 <div class="callout callout-warn">

@@ -9,7 +9,7 @@ description: Print hang tags when you receive, reprint them later for a shipment
 ThreadCloud prints a **hang tag** for every unit you receive. You print from the Receive page right after you receive a box, and you can reprint any time: for a whole shipment, for one product on an order, or for any product in the store from **Logistics**.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-10</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 Which fields print is set by the Owner under <strong>Settings</strong>, so your tag may differ from the description below.
 </div>
 
@@ -46,23 +46,23 @@ When you receive a box, a window titled "N units received" opens. Choose <strong
 
 ## Print received tags
 
-Boxes received on the phone are counted there, but their tags print at the desk. On <strong>Logistics → Receiving Log</strong>, the <strong>Print received tags</strong> button (top right) shows a count of receipts from the last two weeks whose tags have not printed. Phone receipts are included.
+Boxes received on the phone are counted there, but their tags print at the desk. On <strong>Logistics → Receiving</strong> (<strong>Receiving Log</strong> in the classic design), the <strong>Print tags (N)</strong> button (top right; <strong>Print received tags</strong> in the classic design) shows a count of receipts from the last two weeks whose tags have not printed. Phone receipts are included.
 
 <ol class="steps">
-  <li>Click <strong>Print received tags</strong>. The window lists each receipt with its brand, delivery note and date, and its tag count. Tick the ones to print.</li>
-  <li>Click <strong>Print N tags</strong> (up to 50 receipts per print). The tags open in a new tab.</li>
+  <li>Click <strong>Print tags (N)</strong>. The window lists each receipt with its brand, delivery note and date, and its tag count. Tick the ones to print.</li>
+  <li>Click <strong>Print N tags</strong> (up to 50 receipts per print; the new design's window says how many receipts wait and whether more appear after these). The tags open in a new tab.</li>
   <li>Back on the page, <strong>Did the tags print?</strong> asks. Click <strong>Yes, mark printed</strong> and those receipts leave the list. Click <strong>Not yet</strong> and they stay, so a cancelled print is not lost.</li>
 </ol>
 
-<strong>Mark printed</strong> in the first window clears the ticked receipts without printing, for tags you printed another way. A receipt's own full print of tags (<strong>Tags</strong> on the Received tab, or <strong>Reprint Labels</strong> on the receipt) also takes it off the list. The button is greyed out when nothing is waiting.
+<strong>Mark printed</strong> in the first window clears the ticked receipts without printing, for tags you printed another way. A receipt's own full print of tags (<strong>Tags</strong> on the Received tab, the printer icon then **Reprint the tags** in the new design, or <strong>Reprint Labels</strong> on the receipt) also takes it off the list. The button is greyed out when nothing is waiting.
 
 ## Reprint later
 
 | You need | Where |
 |---|---|
-| All the tags from one shipment | **Logistics**, <strong>Reprint Tags</strong>. It opens the Receiving log on its <strong>Received</strong> tab. Find the shipment by brand, order or doc ref and click <strong>Tags</strong> (or <strong>Doc</strong> for the receiving document). Or open the receipt and click <strong>Reprint Labels</strong>. |
+| All the tags from one shipment | **Logistics**, <strong>Reprint Tags</strong>. It opens the Receiving log on its <strong>Received</strong> tab. Find the shipment by brand, order or doc ref and click <strong>Tags</strong> (or <strong>Doc</strong> for the receiving document). In the new design the tile reads <strong>Reprint tags</strong> and each row has a printer icon that offers **Reprint the tags** and **Reprint the receiving document**. Or open the receipt and click <strong>Reprint Labels</strong>. |
 | The tags for one product on an order | The order's **Receive** page: click <strong>Reprint tags</strong> on that product's card. |
-| One tag for any product in the store | **Logistics**, <strong>Reprint a product label</strong>. See below. |
+| One tag for any product in the store | **Logistics**, <strong>Print a label</strong> (<strong>Reprint a product label</strong> in the classic design). See below. |
 
 ### Reprint a product label
 
@@ -70,14 +70,14 @@ Use this when a tag falls off, gets damaged, or a product was never tagged, incl
 
 <ol class="steps">
   <li>Open <strong>Logistics</strong> from the menu.</li>
-  <li>In <strong>Reprint a product label</strong>, scan the barcode or type a name, SKU, brand or supplier reference ("Scan the barcode or search products").</li>
-  <li>Use the arrow keys to pick the right result, or click it. A scanner's Enter searches without printing.</li>
-  <li>Set <strong>Qty</strong> (1 to 100) and click <strong>PRINT</strong>.</li>
+  <li>In <strong>Print a label</strong> (<strong>Reprint a product label</strong> in the classic design), scan the barcode or type a name, SKU, brand, colour or supplier reference ("Scan a barcode or search").</li>
+  <li>Each result is one product, with its stock. Open it to see every size with its own stock count. Use the arrow keys to pick a size, or click it. A scanner's Enter searches without printing.</li>
+  <li>Set the count (1 to 100) with <strong>One fewer</strong> and <strong>One more</strong> (the <strong>Qty</strong> box in the classic design) and click <strong>Print</strong> (<strong>PRINT</strong> in the classic design).</li>
 </ol>
 
-To tag everything on the shelf for one style, click <strong>Print all in stock</strong> beside that style in the results. It prints one tag for every unit Shopify says is on hand, in every size, in one print. A size at zero or below prints nothing, and a size with more than 100 in stock prints 100.
+To tag everything on the shelf for one style, click <strong>Print all in stock</strong> on that product's row in the results. It prints one tag for every unit Shopify says is on hand, in every size, in one print. A size at zero or below prints nothing, and a size with more than 100 in stock prints 100.
 
-A product ThreadCloud bought prints exactly like its original tag, with season, stock badge and supplier reference. A product from before ThreadCloud prints what Shopify knows about it. If the browser blocks the print window, click <strong>OPEN LABEL</strong>.
+A product ThreadCloud bought prints exactly like its original tag, with season, stock badge and supplier reference. A product from before ThreadCloud prints what Shopify knows about it. If the browser blocks the print window, click <strong>Open label</strong>.
 
 ## If the Dymo isn't available
 
@@ -85,7 +85,7 @@ A product ThreadCloud bought prints exactly like its original tag, with season, 
 2. **Shopify's barcode labels.** ThreadCloud writes each size's SKU into its Shopify barcode, so Shopify's own barcode labels scan to the same product. In Shopify admin, search Products for `tag:tc-order-` followed by the order number, select the products and print barcode labels from there. You lose brand and colour but keep the size, SKU, barcode and price.
 3. **Hand-write the SKU** on a tag. Last resort.
 
-Custom orders have their own label buttons, including <strong>PRINT ON SHEET</strong> for a regular office printer. See <a href="/workflows/mtm/">Custom orders</a>.
+Custom orders have their own label buttons, including <strong>Labels on a sheet</strong> (<strong>Print labels on a sheet</strong> in the classic design) for a regular office printer. See <a href="/workflows/mtm/">Custom orders</a>.
 
 ## If it goes wrong
 
@@ -110,12 +110,12 @@ These come up again and again on real stores. Each one says what you see and wha
 
 <div class="callout callout-warn">
 <div class="callout-title">You need the tags again and the box is already received</div>
-Reprint, don't receive again. A whole shipment: <strong>Logistics</strong>, <strong>Reprint Tags</strong>, then <strong>Tags</strong> on the shipment. One product on an order or a reorder: the <strong>Receive</strong> tab, <strong>Reprint tags</strong> on its card. Any product in the store: <strong>Logistics</strong>, <strong>Reprint a product label</strong>.
+Reprint, don't receive again. A whole shipment: <strong>Logistics</strong>, <strong>Reprint Tags</strong> (<strong>Reprint tags</strong> in the new design), then <strong>Tags</strong> on the shipment. One product on an order or a reorder: the <strong>Receive</strong> tab, <strong>Reprint tags</strong> on its card. Any product in the store: <strong>Logistics</strong>, <strong>Print a label</strong>.
 </div>
 
 <div class="callout callout-warn">
 <div class="callout-title">You need the receiving document printed</div>
-In <strong>Logistics</strong>, <strong>Reprint Tags</strong>, find the shipment and click <strong>Doc</strong>. Or open the receipt and click <strong>Print</strong>. Right after receiving, the window offers <strong>Print both</strong>, <strong>Tags only</strong>, <strong>Doc only</strong> or <strong>Skip for now</strong>. For a custom order, the <strong>...</strong> menu has <strong>Receiving document</strong>.
+In <strong>Logistics</strong>, <strong>Reprint Tags</strong>, find the shipment and click <strong>Doc</strong>. Or open the receipt and click <strong>Print</strong>. Right after receiving, the window offers <strong>Print both</strong>, <strong>Tags only</strong>, <strong>Doc only</strong> or <strong>Skip for now</strong>. For a custom order, the <strong>Documents</strong> list on a received order has <strong>Receiving document</strong>.
 </div>
 
 <div class="callout callout-warn">
@@ -124,8 +124,8 @@ The order was filed under the wrong season. Fix it with <strong>Correct season</
 </div>
 
 <div class="callout callout-warn">
-<div class="callout-title">Print received tags is greyed out</div>
-Nothing is waiting: no receipt from the last two weeks has tags still to print. Use <strong>Reprint Tags</strong> for an older shipment.
+<div class="callout-title">Print tags (N) is missing or greyed out</div>
+Nothing is waiting: no receipt from the last two weeks has tags still to print. The new design hides the button then. Use <strong>Reprint Tags</strong> for an older shipment.
 </div>
 
 ## Next steps
