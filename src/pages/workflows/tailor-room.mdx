@@ -1,0 +1,107 @@
+---
+layout: ../../layouts/Doc.astro
+title: Tailor room
+description: How the tailor room moves an alteration order with a scan, on the phone's Tailor screen or on the full-screen station page on an iPad. Who is taking it, Done, Undo and Redo.
+---
+
+# Tailor room
+
+The tailor room moves an alteration order by scanning its receipt. One order is one receipt, so one scan moves every garment on it: an order is never split across tailors. There are two screens for it, and they work a little differently.
+
+<div class="callout callout-info">
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
+Tailoring is an add-on module. If a store has it off, neither screen exists for that store. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team. How an alteration is sold, the schedule and the board are on [Tailoring](/workflows/tailoring/).
+</div>
+
+| | The Tailor screen (phone) | The station (iPad) |
+|---|---|---|
+| Address | **Tailor** on the phone | The phone app's address with **/m/tailor/station** on the end |
+| A scan | Moves the order | Only looks at it. You tap to move it |
+| Who it is for | Anyone with **Sell**, on a phone or an iPad | The shared iPad on a stand in the tailor room |
+| Camera | The back camera, or a Bluetooth scanner that types | The front camera, always on |
+
+Both need the **Sell** switch (see [Team access](/settings/users-roles/#tailoring)).
+
+## The Tailor screen (phone)
+
+In the new phone design, **Home** has a **Tailor** row that reads **N ready for clients** or **Nothing ready**. On the classic phone it is the **Tailor** tab. On Home, **Scan** also sends an alteration receipt here: a code that can only be a receipt (an order written with its #, like #1043, or an order id) goes to the Tailor screen and is scanned once.
+
+The screen shows the camera (**Hold over the receipt**), an **Order number** box with **Find**, the **Alteration schedule** (see [Tailoring](/workflows/tailoring/#the-alteration-schedule)), and **Sound on** / **Sound off**, which is kept on this device. If the camera isn't available it says **The camera is not available. Type the order number.** A Bluetooth scanner that types the code needs no tap.
+
+Before anything is scanned it says **Scan a receipt to move its order**.
+
+**Scan first, then the name.** The first scan of a job asks **Who's taking it?** with a button for each tailor: in-house tailors first, then outside tailors. Tap the name and the scan finishes. No name stays chosen, so each job goes to the tailor who tapped. With no tailors set up it says **Add your tailors in Settings, Tailoring.**
+
+| Where the order is | What a scan does | The screen says |
+|---|---|---|
+| Just sold | Asks **Who's taking it?**; the name you tap sends it in, or out to an outside tailor | **In to [name]** or **Out to [name]** |
+| With an in-house tailor | Closes the job | **Done. [Salesperson] told.** (just **Done** when the sale has no salesperson) |
+| Out at an outside tailor | Marks it back and closes the job | **Done. [Salesperson] told.** |
+| Already done | Changes nothing | **Done since Dec 20**, with **Redo** |
+| Already picked up | Changes nothing | **Already picked up** |
+| Cancelled | Changes nothing | **That order was cancelled** |
+| No order matches | Changes nothing | **Not found** |
+
+The card shows the order number large, the client, and the garments. A good move has a soft chime; a scan that needs a look has a low tone.
+
+- **Sending out late.** If an outside tailor's usual turnaround lands after the promised day, the move still happens and a line appears: "#1043 jacket, due Dec 21, Marco needs 5 days". Only the outside tailors with a turnaround in [Tailoring settings](/settings/services/#tailoring-settings) can trigger it.
+- **Undo:** scan the same receipt again within 10 seconds. The screen says **Undone**, and under a move it reads **Scan again within 10 seconds to undo**. A repeat read in the first 1.5 seconds is the scanner reading twice and is ignored.
+- **Redo:** scan a done order and tap **Redo** for a garment that came back wrong. It goes back to the same tailor: **Back to [name]**.
+- **Done names the salesperson.** They find the garment under **Ready for your clients** on the phone's **Sell** tab. ThreadCloud does not message the client: the salesperson calls as usual.
+
+## The station (iPad)
+
+The station is a full-screen page with no menus, for a used iPad on a stand in the tailor room. Open the phone app's address with **/m/tailor/station** on the end, signed in as a person with **Sell**. The iPad stays awake while it is open, and each scan counts as activity, so the phone app's idle sign-out does not fire during the working day.
+
+The front camera is always on: **Hold the receipt here**. The **Alteration schedule** and a **Sound on** / **Sound off** button sit with it. A receipt held up is only looked at; nothing moves until someone taps.
+
+A receipt opens a review screen with large type:
+
+- The order number, the client, and **Ready by** with the date.
+- A band counting the garments by type, for example **3 shirts | 2 pants**.
+- The alterations, grouped by garment: **Shirts × 3** with "Shorten sleeves, 1 in × 3", **Pants × 2**, and so on. A complimentary alteration reads ", complimentary".
+
+What the tailor taps depends on where the order is:
+
+| The order is | The screen offers |
+|---|---|
+| Just sold | **Who's taking it?** with a button for each tailor, in-house first, then outside ones marked **(outside)**. And **Not this one**. |
+| With a tailor or out | A line such as **With Grace since Tue**, then **Done** and **Not done, close**. |
+| Done, picked up, or cancelled | A note for a few seconds: **Done since Dec 20**, **Picked up Dec 22**, or **That order was cancelled**. Nothing to tap. |
+| Not an alteration receipt | **Not an alteration receipt**, for a moment. |
+
+After a tap the screen says what happened (**In to Grace**, **Out to Marco**, **Done. [Salesperson] told.**) with a large **Undo**. **Undo** is there for about 8 seconds. Tap it late and it says **Too late to undo** and changes nothing. A second scan never undoes anything on the station: use **Undo**. Then the screen goes back to the camera on its own. A review left alone for 20 seconds goes back too. **Redo** is not on the station: use the phone's Tailor screen for that.
+
+## Common roadblocks
+
+<div class="callout callout-warn">
+<div class="callout-title">Scanning says "Not found" (phone) or "Not an alteration receipt" (station)</div>
+The code didn't match an order, or ThreadCloud couldn't reach Shopify to find it. See <a href="/workflows/tailoring/#when-something-sticks">When something sticks</a>. Never ring the alterations again: that charges the client twice.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The station does nothing when I scan a second time</div>
+By design. On the station a scan only looks. Tap the tailor's name or <strong>Done</strong>. A scan while a review or <strong>Undo</strong> is up is ignored.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Add your tailors in Settings, Tailoring."</div>
+There is no active tailor to choose. Someone with <strong>Store settings</strong> adds them in <strong>Settings → Tailoring</strong>, or on the <strong>Settings</strong> tab of the <strong>Tailoring</strong> page. See <a href="/settings/services/#tailoring-settings">Tailoring settings</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"That order just changed. Scan it again"</div>
+Another screen moved the order while you were looking at it. Scan once more to read where it is now.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The camera won't open</div>
+On the phone's Tailor screen it says <strong>The camera is not available. Type the order number.</strong>: type it into <strong>Order number</strong> and tap <strong>Find</strong>. The station says <strong>The camera is not available</strong> and has no typing box, so use the Tailor screen on a phone.
+</div>
+
+## Next steps
+
+- [Tailoring](/workflows/tailoring/): selling alterations, the schedule and the board
+- [Phone app](/workflows/phone-app/)
+- [Tailoring settings](/settings/services/#tailoring-settings)
+- [Team access](/settings/users-roles/#tailoring)
