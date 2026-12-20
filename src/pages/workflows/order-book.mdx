@@ -1,0 +1,193 @@
+---
+layout: ../../layouts/Doc.astro
+title: Order Book
+description: Every piece ordered for a customer, in one list. Tell them it arrived, take a deposit, mark it picked up. On the desk and on the phone, with the rule for when a hold is ready.
+---
+
+# Order Book
+
+The Order Book is one list of every piece the store has ordered for a customer: reorders with a customer's name on a size, special orders, and made to measure. It groups them by what the floor owes next: tell them it arrived, wait for pickup, wait for the order. Told, picked up and deposits are recorded here, so nobody has to remember.
+
+<div class="callout callout-info">
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
+If a button or word here doesn't match the app, it changed and this page is stale. Tell the team.
+</div>
+
+## Quick path
+
+<ol class="steps">
+  <li><strong>Open it.</strong> Home, <strong>Sales floor</strong>, the <strong>Order Book</strong> tile ("Every customer order"). On the phone: <strong>Sell</strong>, <strong>Order Book</strong>.</li>
+  <li><strong>Tell the customer.</strong> Under <strong>Arrived, tell them</strong>, open the customer and send the email (or call). It marks them told.</li>
+  <li><strong>Hand it over.</strong> A customer in <strong>Told, waiting for pickup</strong> clears itself when the sale is fulfilled in Shopify. If nobody rang it up, click <strong>Picked up</strong>.</li>
+  <li><strong>Take a deposit</strong> on anything still under <strong>Ordered</strong>: <strong>Take deposit</strong>.</li>
+</ol>
+
+## Where to find it
+
+- **Desk:** Home, **Sales floor**, the **Order Book** tile. It shows how many are ready (for example **12 ready**). The **Special order** tile opens the same list already filtered to special orders. Logistics also has a **Customer orders** tile that opens it.
+- **Phone (TC Retail):** **Sell**, then **Order Book** ("Every customer order: tell, picked up"). See [The phone Order Book](#the-phone-order-book).
+
+Anyone with the **Sell** or **Receive** switch can open it (see [Team access](/settings/users-roles/)).
+
+## What is on the page
+
+The title is **Order Book**. Under the search box (**Customer, piece, brand or PO**) are chips:
+
+| Chip | What it does |
+|---|---|
+| **All 24** | Every order. The number after each chip is how many. |
+| **Reorder 9**, **Special order 12**, **MTM 3** | Shows one type. The **Special order** chip, or the Home **Special order** tile, retitles the page **Special orders**. |
+| **Placed by: Anyone** | Opens a **Placed by** list of the people who placed orders. Pick a name to show only theirs. On a reorder it is the staff member who put the customer on the size; on a special order, whoever took it. |
+| **Waiting longest** | The sort: **Waiting longest**, **Newest arrival** or **Customer A to Z**. |
+
+On a narrow window the last two become one **Sort and filter** chip.
+
+### The four groups
+
+There is one row per customer in each group, however many pieces they have.
+
+| Group | Means |
+|---|---|
+| **Arrived, tell them** | Everything held for the customer on that order is in, and they have not been told. |
+| **Told, waiting for pickup** | They have been told. |
+| **Ordered** | Not all here yet. A reorder with some sizes in reads "1 of 2 in" on the customer's sheet. A special order still being reviewed counts as ordered. |
+| **Picked up** | Handed over. It folds shut, shows the count, and keeps each row for 30 days. |
+
+A cancelled special order is not on the list.
+
+Each row shows the customer, their pieces (for example "2 pieces: Navy blazer 48, Grey trouser 32"), a type pill (**Reorder**, **Special order** or **MTM**) and, when a special order is missing something for the maker, a **Needs details** pill. The sheet says what: **Needs a size**, **Needs the cloth**, or **Needs a size and the cloth**.
+
+### The date column
+
+One date per row, headed by what it is:
+
+| Group | Column | The date is |
+|---|---|---|
+| **Arrived, tell them**, **Told, waiting for pickup** | **Arrived** | The oldest arrival among their pieces, the one they have waited on longest. It turns to the late colour when they have waited more than 14 days. |
+| **Ordered** | **Ordered** | The earliest order date. |
+| **Picked up** | **Picked up** | The latest pickup. |
+
+On a phone-size window the date moves under the name.
+
+### The verb at the end of the row
+
+| Verb | When |
+|---|---|
+| **Tell** | In **Arrived, tell them**. |
+| **Open** | In **Told, waiting for pickup** (a reorder linked to a Shopify customer clears itself, so you only open it), and in **Picked up**. |
+| **Picked up** | In **Told, waiting for pickup**, on a reorder that is a note with no Shopify customer behind it. Nothing can fulfil it, so you mark it. |
+| **Take deposit** | In **Ordered**, when no deposit is on the piece yet. |
+
+## A hold is ready only when every unit is in
+
+A reorder hold is one customer on one reorder line, across all their sizes. It moves to **Arrived, tell them** only when every unit held for them has been received. With two customers on one size, the units that came go to the first one listed.
+
+So a customer who is holding sizes 48 and 50 stays under **Ordered** while only the 48 is in. Receive the rest and they move up. The phone follows the same rule: **Told** and **Picked up** are offered only once the whole hold is in.
+
+A special order is ready when it is received and no piece was left out of the box.
+
+## Tell the customer
+
+Click a customer's row under **Arrived, tell them** (or **Told, waiting for pickup** to tell again). The sheet has their name, "2 pieces arrived Jun 15", and the pieces.
+
+1. Under **How to tell them** choose **Email** or **Call**. Only the ways ThreadCloud has on file are offered. With neither it says **No phone or email on file** and opens the customer in Shopify, if they are linked, so you can add one.
+2. **Email:** the **Tell them** box holds a message you can edit: "Hi Bruce, your Navy blazer in 48 is in. Come by when it suits you." Click **Send email**. Gmail opens with the message ready and the customer is marked told.
+3. **Call:** the number shows, grouped to read aloud. Tap it to dial, then click **Mark as told**.
+4. Told already? The button reads **Tell again**.
+
+There is no **Text** on the desk. Shopify blocks text-message links inside its admin. The phone app has **Text** (below).
+
+### Told another way
+
+If you have already told them (they walked in, you called from your own phone), click **Mark as told**. For a whole group, click **Mark all as told** next to **Arrived, tell them**. It asks **Mark N customers as told?** ("Use this when you have already told them another way.") and **Mark N as told** does it. Afterwards **Undo** appears beside **Told, waiting for pickup** and puts them back. To undo one customer, open them and click **Mark as not told**.
+
+## Picked up
+
+A reorder piece clears itself when Shopify fulfils the customer's own sale for it, but only when that sale carries the exact size and the full quantity held, and every unit held for them is in. 48 fulfilled while their 50 is still coming leaves the row waiting.
+
+When the customer took it and nobody rang it up (or it was a special order, which does not clear from here), open the customer and click **Picked up**, or **All 2 picked up** for several pieces. It works from any group, as long as it is not already picked up.
+
+- For a reorder it records the pickup.
+- For a special order it takes the row off this list only. The order itself still closes on its own page or at the till, and nothing changes in Shopify.
+- A pickup you mark by hand claims its own Shopify handover: when that same sale is fulfilled afterwards, ThreadCloud does not count it again against the customer's next waiting piece.
+- Wrong click? Open the row under **Picked up** and click **Not picked up**. A special order that closed on its own page or at the till can't be put back from here; one you took off the list by hand can.
+
+## Take a deposit
+
+Click **Take deposit** on a row under **Ordered**, or open the customer and click **Deposit**. A deposit is per piece, so a customer with several pieces first sees **Which piece?** ("The deposit is taken per piece.").
+
+The **Deposit** sheet has two kinds:
+
+- **Gift card:** a list headed **Gift cards sold to them**, from their recent Shopify orders, each with its amount, order number and date. Pick the one they paid with. A gift card that was refunded is never offered. While it reads, it says **Looking in Shopify**; with none it says **None in their recent Shopify orders**. This kind needs the customer linked to Shopify.
+- **Amount:** type it as **Amount (CAD)**, in your store's currency, for example 200.
+
+Click **Save deposit**. If saving fails, the reason shows under **Deposit** at the top of the sheet. To change a deposit, open the customer and click **Change** on the **Deposit** row. Once a piece is picked up its deposit is closed.
+
+A special order's own deposit, read from its sale at the till (when the customer paid all or part there and the sale holds only that order's pieces), shows here too. Taking a deposit on a special order needs the **Sell** or **Buy** switch; a viewer sees "A viewer can read this order, not change it."
+
+## Start a special order
+
+Open the **Special order** tile (or click **Special order** under the chips). The page is titled **Special orders** and shows two buttons:
+
+- **New special order** takes the order in a few questions. See [Custom orders](/workflows/mtm/).
+- **From a confirmation** starts from the maker's confirmation instead.
+- **Show every order** takes the filter off.
+
+## The phone Order Book
+
+On the phone (TC Retail) **Sell** has an **Order Book** row. It shows the same customers, grouped the same way, with the short name ("Sarah M.") on the left, their pieces, and "Arrived Jun 15" under it. A name that has waited more than 14 days is flagged.
+
+| Group | The button | What it does |
+|---|---|---|
+| **Arrived, tell them** | **Text** | Opens your messages to them with the note already written, and marks them told. Without a phone number the button reads **Told** and only marks it. |
+| **Told, waiting for pickup** | **Picked up** | Marks the whole hold picked up. |
+| **Ordered** | none | A folded group with the count. Tap a customer linked to Shopify to open their page. |
+
+The phone does not show **Picked up** orders and does not take deposits: do those on the desk. Told and picked up are one record, so what you mark on the phone shows on the desk straight away, and the other way round.
+
+A customer's page on the phone (from **Sell**, a client search) lists what is held for them under **Held**, with the same **Text**, **Told** and **Picked up** buttons, shown only once every size of the hold is in.
+
+## Common roadblocks
+
+<div class="callout callout-warn">
+<div class="callout-title">A customer is not under "Arrived, tell them" though some of their sizes came</div>
+A hold moves up only when every unit held for the customer on that line has been received. Receive the rest and they move up. On the phone, the buttons wait for the same thing.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You can't find a text button on the desk</div>
+There isn't one. Shopify blocks text-message links from its admin, and on a computer it can crash the app. Use <strong>Email</strong> or <strong>Call</strong> and then <strong>Mark as told</strong>, or use <strong>Text</strong> on the phone.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A special order on a product we already carry</div>
+Use a reorder, not a custom order. <strong>Logistics</strong>, <strong>Reorders</strong>, <strong>New reorder</strong>, search the product, and on the size grid click <strong>+ customer</strong> under the size. The customer then shows here. Don't ring a special order up on a placeholder SKU: it can't link the sale to the customer or the supplier order. See [Reorder](/workflows/reorder/).
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A told reorder is still on the list after the customer took it</div>
+It clears itself only when their own Shopify sale is fulfilled with the full quantity held. If it was rung up another way, click <strong>Picked up</strong>. Rows you take off stay under <strong>Picked up</strong> for 30 days.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Deposit says "This customer is not linked to Shopify" or "None in their recent Shopify orders"</div>
+Gift cards are read from the customer's recent Shopify orders, so the customer must be linked in Shopify and the gift card sold to them. Otherwise switch to <strong>Amount</strong> and type what they paid. If Shopify can't be read it says "Shopify could not be read. Try again, or type the amount."
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"These orders are no longer on the list. Reload the page."</div>
+Someone else picked them up or the order changed while you had it open. Reload the page.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A special order shows "Needs a size" or "Needs the cloth"</div>
+The maker needs something only the person who took the order can give. Click a piece on the customer's sheet to open the order, and add the size (or the customer's measurements) and the cloth on every piece. The marker goes once both are in.
+</div>
+
+## Next steps
+
+- [Reorder](/workflows/reorder/): put a customer on a size
+- [Custom orders](/workflows/mtm/): special and made-to-measure orders
+- [Receiving](/workflows/receiving/): the receipt that moves a hold to **Arrived, tell them**
+- [Phone app](/workflows/phone-app/)
+- [Home](/home/)

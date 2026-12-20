@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Tailoring
-description: Track alterations from the sale to pickup. TC Tailor puts the alterations on the sale, the receipt goes on the garment, the tailor room scans it in and scans it done, and Shopify fulfilment closes it at pickup. Includes what to do when something sticks.
+description: Track alterations from the sale to pickup. TC Tailor puts the alterations on the sale, the receipt goes on the garment, the tailor room scans it in and scans it done, and Shopify fulfilment closes it at pickup. Includes the alteration schedule, the Tailoring board and what to do when something sticks.
 ---
 
 # Tailoring
@@ -9,8 +9,8 @@ description: Track alterations from the sale to pickup. TC Tailor puts the alter
 Tailoring tracks an alteration from the sale to the day the client collects it. The salesperson adds the alterations with **TC Tailor** on the iPad. The receipt goes on the garment. The tailor room scans it in, then scans it done. When the client collects, the order is fulfilled in Shopify as usual.
 
 <div class="callout callout-info">
-<div class="callout-title">Last checked against the app: 2026-12-19</div>
-Tailoring is an add-on, like Photography: it is on for Blazer. The ticket panel on the board and the alteration schedule arrive with the release after Bolt 180. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
+Tailoring is an add-on, like Photography. It is switched on or off for the whole store, and a store with it off has no Tailoring menu, tab, tile or tickets. Turning it off never deletes a ticket. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 ## Quick path
@@ -18,34 +18,38 @@ Tailoring is an add-on, like Photography: it is on for Blazer. The ticket panel 
 <ol class="steps">
   <li><strong>At the till</strong>, ring the garment, tap <strong>TC Tailor</strong>, tap the alterations, then <strong>Review</strong> and <strong>Add to sale</strong>. Take payment.</li>
   <li><strong>Print the receipt twice.</strong> One for the client, one pinned to the garment.</li>
-  <li><strong>In the tailor room</strong>, scan the receipt, then tap the tailor's name.</li>
-  <li><strong>When the work is done</strong>, scan the receipt again. The screen says <strong>Done</strong>.</li>
+  <li><strong>In the tailor room</strong>, scan the receipt, then tap the tailor's name. See <a href="/workflows/tailor-room/">Tailor room</a>.</li>
+  <li><strong>When the work is done</strong>, scan the receipt again (or tap <strong>Done</strong> on the station). The screen says <strong>Done</strong>.</li>
   <li><strong>When the client collects</strong>, mark the order fulfilled in Shopify as usual.</li>
 </ol>
 
-The **alteration schedule** date at the top of the Tailoring board is the date every new sale is promised. Keep it matching the calendar at the till.
+The **alteration schedule** date at the top of the **Tailoring** board is the date every new sale is promised. Keep it matching the calendar at the till.
 
 ## At the till: TC Tailor
 
 **TC Tailor** is a tile on the POS home screen (grey line underneath: **Add alterations to this sale**). To add it: on the POS home screen tap **Add tile**, then **ThreadCloud**, then **TC Tailor**.
 
 1. **Ring the garment first.** TC Tailor works on what is already on the sale.
-2. **Tap TC Tailor.** The screen is **Alterations**, in three columns:
-   - **Left:** the garments on the sale, each as its own card with its price and **Complimentary** or **Charged**. A green check appears on a garment once it has alterations, with **1 added**, **2 added** and so on. Under them, **+ Own garment**.
-   - **Middle:** for the garment you tapped, choose **Trousers**, **Jacket** or **Shirt**, then the alterations, grouped by part: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**. Tap an alteration to add it; tap it again to take it off.
-   - **Right:** each chosen alteration with its price and **Add details** (the measure, for example "1 5/8 in", with quick taps for eighths). Under them, **Ready by**, **Change**, **Add an event date**, the **Charged** total and **Review n alterations**.
-3. **Review**, then **Add to sale**. TC Tailor adds one line per alteration, with the quantity when two garments get the same alteration, and a 100% discount on the complimentary ones. The toast says **Alterations added to the sale**.
-4. Take payment and **print the receipt twice**.
+2. **Tap TC Tailor.** The screen is **Alterations**, with the client's name under it, in three columns:
+   - **Left:** the garments on the sale, each as its own card: the photo, the brand, the garment's name and its size, and **Complimentary** or **Charged**. A garment you have added alterations to turns green with a check and **1 altered**, **2 altered** and so on; the garment you are working on says **Selected**. Under them, **+ Own garment**.
+   - **Middle:** for the garment you tapped, choose **Trousers**, **Jacket** or **Shirt**, then the alterations, grouped by part: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**. Anything not placed in a part sits under **Other**. Tap an alteration to add it; tap it again to take it off.
+   - **Right:** each chosen alteration with its price (or **Complimentary**) and **Add details** (the measure, for example "1 5/8 in", with quick taps for eighths). Under them, **Ready by**, **Change**, **Add an event date**, the **Charged** total.
+3. **Tap Review** (the button reads **Review 3 alterations**, or **Review 1 alteration**). It lists each alteration with its garment, its details and its price, the **Charged** total and **Ready by** with the date (tap it to go back and change it). Then **Add to sale**. TC Tailor adds one line per alteration, with the quantity when two garments get the same alteration, and a line discount titled **Complimentary tailoring** on the complimentary ones. The toast says **Alterations added to the sale**.
+4. Take payment and **print the receipt twice**. The review says **Print two receipts: one for the client, one for the garments.**
+
+The two action buttons, **Review** and **Add to sale**, sit in the page bar at the top, so they are always on screen.
 
 The receipt shows each alteration as a plain line with **Ready by** and the date. The measures and which garment each alteration belongs to are kept with the order in ThreadCloud, not printed.
+
+When two identical garments are on one line with a quantity of 2, TC Tailor lists them as "(1 of 2)" and "(2 of 2)" so each can be hemmed and measured on its own.
 
 ### The client's own garment
 
 For a garment the client brought in (not bought today):
 
-1. **Add the client to the sale first.** Their own garment is kept under their name, so TC Tailor needs one.
+1. **Add the client to the sale first.** Their own garment is kept under their name, so TC Tailor needs one. Without one it says **Add the customer to the sale first. Their own garment is kept under their name.**
 2. Tap **+ Own garment** (or, on an empty sale, **Customer's own garment**).
-3. Choose **Trousers**, **Jacket** or **Shirt**, type what it is in **Describe the garment** (for example "Navy Boss blazer"), and tap **Start**.
+3. Choose **Trousers**, **Jacket** or **Shirt**, type what it is in **Describe the garment** (for example "Navy Boss blazer"), and tap **Start**. **Back** returns without adding it.
 4. Choose the alterations as above. Every alteration on a client's own garment is charged.
 
 ### Complimentary or charged
@@ -54,83 +58,67 @@ A garment bought here at its regular price gets complimentary tailoring. A garme
 
 - **On sale** means the product's compare-at price is above its price, as Shopify shows a sale.
 - A discount code typed at the till does not make a garment "on sale".
-- A complimentary alteration goes on the sale at its menu price with a 100% line discount titled **Complimentary tailoring**, never as a $0 line, so the value given is recorded.
+- A complimentary alteration goes on the sale at its menu price with a line discount titled **Complimentary tailoring** (100% when every garment getting it is complimentary), never as a $0 line, so the value given is recorded.
 
 ### Ready by and the event date
 
 **Ready by** is filled in for you from the alteration schedule (below). You only touch it if this sale needs a different date:
 
 - **Change** opens the iPad's date picker. The date you pick is the one promised for this sale.
-- **Add an event date** opens the date picker for the client's event (a wedding, say). If the event is close, ready by moves earlier so the garment is ready a week before it (the buffer is set in [Settings → Tailoring](/settings/services/#tailoring-settings)). That makes it a **rush**.
+- **Add an event date** opens the date picker for the client's event (a wedding, say). The button then reads **Event** and the date. If the event is close, ready by moves earlier so the garment is ready a week before it (the buffer is set in [Settings → Tailoring](/settings/services/#tailoring-settings)). That makes it a **rush**, and **Ready by** reads "Thu, Jan 14, rush".
 
 ## The alteration schedule
 
 The alteration schedule is one date for the whole store: the date the tailor room can promise new work for. It matches the brass **Alteration schedule** calendar at the till.
 
-- It sits at the top of the **Tailoring** board and on the phone's **Tailor** tab: **Alteration schedule**, the date, and **One day earlier** / **One day later**.
-- Each tap moves it one open day. Closed days are skipped.
-- Under it: who set it and when (**Set by Sam, 2:46 pm**), and how much is already promised (**14 garments due by Thu, Jan 14**).
+- It sits at the top of the **Tailoring** board, on the phone's **Tailor** screen and on the station: **Alteration schedule**, the date, and a **−** and a **+** button to turn it **One day earlier** or **One day later**.
+- Each tap moves it one open day. Closed days are skipped, and it never goes earlier than the next open day after today.
+- Under it: who set it and when (**Set by Sam, 2:46 pm**, or **Set by Sam, Dec 18** after the day), and how much is already promised (**14 garments due by Thu, Jan 14**).
 - **Every new sale** takes this date as its ready by. An event that comes sooner pulls it earlier. A date changed on one ticket stays as set.
 - Changing the schedule **never moves a ticket already sold**.
-- If nobody moves it and the date passes, new sales get the next open day and the board says **Set the alteration schedule**. It never promises today, a past day or a closed day.
+- If nobody moves it and the date passes, new sales get the next open day and the board says **Set the alteration schedule**. It never promises today, a past day or a closed day. The first tap on **+** or **−** then sets the date the board was showing.
 
-When the room gets busier or freer, turn the brass calendar and tap the date to match. Same moment, same date.
+When the room gets busier or freer, turn the brass calendar and tap **+** or **−** to match. Same moment, same date.
 
 ## The tailor room
 
-The **Tailor** tab is on the staff phone (see [Phone app](/workflows/phone-app/)). The same screen runs on the iPad at the tailor room station, with a Bluetooth scanner that types the code like a keyboard.
-
-**Scan first, then the name.** The first scan of a job asks **Who's taking it?** with a button for each tailor: in-house tailors first, then outside tailors. Tap the name and the scan finishes. No name stays chosen, so each job goes to the tailor who tapped.
-
-The camera is open (**Hold over the receipt**). If the camera is not available, type the order number in the **Order number** box and tap **Find**. A Bluetooth scanner needs no tap.
-
-| Where the order is | What a scan does | The screen says |
-|---|---|---|
-| Just sold | Asks **Who's taking it?**; the name you tap sends it in, or out to an outside tailor | **In to [name]** or **Out to [name]** |
-| With an in-house tailor | Closes the job | **Done. [Salesperson] told.** (just **Done** when the sale has no salesperson) |
-| Out at an outside tailor | Marks it back and closes the job | **Done. [Salesperson] told.** |
-| Already done | Changes nothing | **Done since Dec 20**, with **Redo** |
-| Cancelled | Changes nothing | **That order was cancelled** |
-
-One order is one receipt, so one scan moves every garment on it. An order is never split across tailors.
-
-- **Undo:** scan the same receipt again within 10 seconds. The screen says **Undone**.
-- **Redo:** scan a done order and tap **Redo** for a garment that came back wrong. It goes back to the same tailor: **Back to [name]**.
+The tailor room moves an order with a scan of the receipt: **Who's taking it?**, then the tailor's name, then a second scan (or **Done**) when the work is finished. It runs on the phone's **Tailor** screen, or on the full-screen **station** on an iPad. Both are on [Tailor room](/workflows/tailor-room/), with every message, **Undo** and **Redo**.
 
 ## When the client collects
 
 Pickup is not a tailor room step. Mark the order (or the altered garment's line) fulfilled in Shopify, as you do today. Once the altered garments are fulfilled, the order leaves the ready lists. Tailoring never messages the client: the salesperson sees it ready and calls as usual.
 
 - **Phone:** the **Sell** tab shows **Ready for your clients**, that salesperson's own orders, oldest first.
-- **Desk:** Home's Sales floor desk shows **Ready for pickup**, such as **4 ready for pickup, oldest 3 days**.
+- **Desk:** Home's Sales floor shows **Ready for pickup**, such as **4 ready for pickup, oldest 3 days**. See [Home](/home/#ready-for-pickup).
 
 ## The Tailoring board
 
-**Tailoring** is in the left menu, under **Photography**. It has two tabs: **Board** and **Settings**.
+**Tailoring** is in the left menu, under **Photography**. Logistics also has a **Tailoring** tile. It has two tabs, **Board** and **Settings** (the **Settings** tab only for people who can open Settings → Tailoring).
 
-**Board** shows every open alteration order in four columns: **Sold**, **With a tailor**, **Out** and **Ready**, each with its count.
+**Board** starts with the **Alteration schedule** (above), then shows every open alteration order in four columns: **Sold**, **With a tailor**, **Out** and **Ready**, each headed with its count (**Sold · 3**). An empty column says so: **Nothing waiting for a tailor**, **Nothing with a tailor**, **Nothing at an outside tailor**, **Nothing ready for a client**.
 
-- Each card: the client, then the order number and how many garments (and **with [tailor]** once a tailor has it), then **Ready by** and the date. A late order shows a pill such as **1 day late**, and a card at the top lists the late ones.
+- Each card: the client (or the order number when there is no client), then the order number and how many garments (and **with [tailor]** once a tailor has it), then **Ready by** and the date, or **Ready today** / **Ready 2 days** on a ready order. A late order shows a pill such as **1 day late**.
+- **Late.** When anything is late, a card at the top is headed **2 late** and lists each one, for example "#1043 Client is 1 day late", with a button that fits where it is: **Send to a tailor**, **Check with Marco** or **Chase Marco**. The button filters the board to that order.
 - **All tailors** and **Outside tailors** filter the board. **Find by receipt or client** takes an order number or part of a name.
 - **Click a card** to open the ticket:
   - The client and where the order is (**Sold**, **With a tailor**, **Out**, **Ready**, **Picked up**).
-  - The order number, which opens the sale in Shopify, and who sold it and when.
-  - **Ready by**, large, with **Change**. A date set by hand shows **Set by hand** and **Reset to calculated**. A date after the event buffer shows a plain warning and still saves.
-  - **Being tailored**: each garment and its alterations with the measures. A complimentary one says so in grey.
-  - **Where it is**: each scan with its time, and any ready-by change with who made it. Steps not reached yet are grey.
+  - The order number, which opens the sale in Shopify, and who sold it and when ("Sold Mon, Dec 28 by Sam").
+  - **Ready by**, large, with **Change**. **Change** opens a date box with **Save** and **Cancel**. A date set by hand shows **Set by hand** and **Reset to calculated**. A date after the event buffer shows "After the event buffer: the event is Sat, Jan 2." and still saves. The event date shows as "Event, Sat Jan 2".
+  - **Being tailored**: each garment and its alterations with the measures ("Shorten sleeves, 1 5/8 in"). A complimentary one says so in grey.
+  - **Where it is**: each step with its time and the tailor, and any ready-by change with who made it ("Ready by changed to Mon, Dec 28 by Sam, Sat Dec 19"). Steps not reached yet are grey.
 
-Moves are made by scanning, never on the board. **Settings** holds the tailors and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
+Moves are made by scanning, never on the board; on the board only the ready by date and the schedule change. The **Settings** tab holds the tailors and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
 
 ## Who can use it
 
 | What | Needs |
 |---|---|
 | **TC Tailor** on the iPad | POS access |
-| The phone's **Tailor** tab and the tailor room station, including **Redo** and the schedule | **Sell** |
+| The phone's **Tailor** screen and the station, including **Redo** | **Sell** |
 | The **Tailoring** board, the ticket, **Change** ready by, the schedule | **Sell** or **Receive** |
 | Saving tailors and the calendar | **Store settings** |
 
-Tailoring is an add-on module. A store without it sees no Tailoring menu, tab, tile menu or tickets. Turning it off never deletes a ticket. See [Team access](/settings/users-roles/#tailoring).
+Tailoring is an add-on module. A store with it off sees no Tailoring menu, tab, tile menu or tickets, and TC Tailor says **Tailoring isn't set up for this store.** Turning it off never deletes a ticket. See [Team access](/settings/users-roles/#tailoring).
 
 ## When something sticks
 
@@ -142,6 +130,21 @@ The sale has no client. Add the client to the sale, reopen <strong>TC Tailor</st
 <div class="callout callout-warn">
 <div class="callout-title">TC Tailor says "Nothing on the sale yet"</div>
 Ring the garment first, then open <strong>TC Tailor</strong>. For a garment the client brought in, tap <strong>Customer's own garment</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"This sale can't be changed right now."</div>
+POS reports the sale as not editable. Close TC Tailor, make sure the sale is still open on the till, and try again.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Checking the garments' prices. Try again in a moment." or "The garments' prices could not be checked"</div>
+TC Tailor reads each garment's price and compare-at price from Shopify to decide complimentary or charged. The first says wait a moment and tap <strong>Add to sale</strong> again. The second means nothing was added: close TC Tailor and open it again.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"The alteration menu could not be loaded. Check the connection and open Tailoring again."</div>
+The iPad couldn't reach ThreadCloud. Check the connection, then close TC Tailor and open it again.
 </div>
 
 <div class="callout callout-warn">
@@ -166,11 +169,11 @@ Check the alteration schedule on the <strong>Tailoring</strong> board: it sets e
 
 <div class="callout callout-warn">
 <div class="callout-title">The board says "Set the alteration schedule"</div>
-Nobody moved the date and it passed. Tap <strong>One day later</strong> until it matches the brass calendar.
+Nobody moved the date and it passed. Tap <strong>+</strong> until it matches the brass calendar (the first tap sets the date the board was showing).
 </div>
 
 <div class="callout callout-warn">
-<div class="callout-title">Scanning says "Not found"</div>
+<div class="callout-title">Scanning says "Not found" (the station says "Not an alteration receipt")</div>
 The code didn't match an order, or ThreadCloud couldn't reach Shopify to find it. The station reads the QR on the POS receipt, the receipt number printed on the slip (for example <strong>#6-22047</strong>) or the order number. A sale with no ticket yet, or a ticket opened before the station could read receipts, is found by asking Shopify, and when two sales match the answer is <strong>Not found</strong>, never a guess. A typed receipt number looks only through recent POS sales, so for an older one type the order number into <strong>Order number</strong> and tap <strong>Find</strong>. If it is still not found, open the sale in Shopify: if the alterations are on it, wait a minute and scan again, then ask the owner. Never ring the alterations again, which charges the client twice.
 </div>
 
@@ -181,7 +184,7 @@ A second scan within 10 seconds undoes the first (<strong>Undone</strong>). Scan
 
 <div class="callout callout-warn">
 <div class="callout-title">Tapped the wrong tailor</div>
-Scan the receipt again within 10 seconds to undo, then scan once more and tap the right name. After 10 seconds, finish the job as it stands, or ask the owner.
+On the phone, scan the receipt again within 10 seconds to undo, then scan once more and tap the right name. On the station, tap <strong>Undo</strong> within about 8 seconds, then scan again. After that, finish the job as it stands, or ask the owner.
 </div>
 
 <div class="callout callout-warn">
@@ -201,7 +204,9 @@ Tailoring is an add-on and is off for this store, or your account doesn't have <
 
 ## Next steps
 
+- [Tailor room](/workflows/tailor-room/): scanning, the station, Undo and Redo
 - [Tailoring settings](/settings/services/#tailoring-settings): tailors, closed days and the event buffer
 - [Alterations and services](/settings/services/): the alteration products at the till
 - [Phone app](/workflows/phone-app/)
+- [Home](/home/): Ready for pickup
 - [Team access](/settings/users-roles/#tailoring)
