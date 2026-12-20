@@ -9,7 +9,7 @@ description: Set a season's open-to-buy, split it by category and brand, see wha
 Open to buy is the season budget you haven't spent yet. In ThreadCloud you set it on the season page in **[Buying Plan](/planning/buying-seasons/)**, plan each brand on its own page, and check each order against it on the order's **Plan** tab.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-11</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a column or button here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -100,18 +100,19 @@ If any style has no stock type, the By brand tab says <strong>Brand rollups are 
 
 ## The Plan tab on an order
 
-In the new design every order has a **Plan** tab, after **Parse &amp; Build**, **PO**, **Enrich** and **Receive**. It replaced the **Budget** dollar icon in the order's header, and on a phone it is one of the four options (**Build**, **PO**, **Plan**, **More**, with Enrich and Receive under More). It is for people who see costs. It shows what this one order does to the brand's season plan, in four parts, top to bottom:
+In the new design every order has a **Plan** tab, after **Parse &amp; Build**, **PO**, **Enrich** and **Receive**. It replaced the **Budget** dollar icon in the order's header, and on a phone it is one of the four options (**Build**, **PO**, **Plan**, **More**, with Enrich and Receive under More). It is for people who see costs. It shows what this one order does to the brand's season plan, and answers one question first: what the plan still has room for, against every order of the season (drafts included, cancelled ones out). Top to bottom:
 
 | Part | What it shows |
 |---|---|
-| **[Brand], [season]** | The brand's four figures: **Plan**, **Budget left**, **Booked** and **Will sell** (see [Buying Plan](/planning/buying-seasons/#the-brands-buying-plan)) |
-| **This order** | Quiet rows: **On this PO** (pieces and styles), **Cost** (with the share of the PO cap if you set one, and an **Over cap** chip), **Retail** with margin, and **Season open to buy**. **Set cap** or **Change cap** gives this one order its own ceiling. |
-| **Needs you** | What stops the figures being whole: units with no cost, styles with no stock type, custom styles outside open to buy, an estimated exchange rate. Each has a button to fix it. It reads **Nothing needs you on this order** when clear. |
-| **[Brand], full season** | **Allocation** and **Deliveries**. **Allocation** opens a sheet to set the brand's allocation (**Brand allocation**) and the STOCK reserve, and shows the reserves as one record: **NOS reserve**, **STOCK reserve**, **CUSTOMER orders** (never deducted) and **Open after reserves** (or **Over budget after reserves**). **Deliveries** lists the brand's deliveries in the season with each one's cost. |
-| **By category** | The brand's category list, as on the brand page, with an extra column, **On this order**: the pieces and cost this order books in the category against the plan. A category the order books that the plan does not hold is listed under **Also on this order, outside the brand plan**. Click a category for its [category page](/planning/buying-seasons/#a-category-page). |
+| **Needs you** | Only when something has a fix: units with no cost, styles with no stock type, custom styles outside open to buy, an estimated exchange rate. Each row has a button. It is left off when nothing needs you. |
+| **[Brand], [season] season** | The season card, at cost. **Left to buy** is the figure, in pieces and dollars, with a bar of **Booked on N other orders**, **This order**, **Left to buy** and the season's plan. Under it, **Budget left** (or **Over budget**), which opens the brand's budget sheet with the allocation, and **Season open to buy**. |
+| **This order** | Quiet rows: **On this PO** (pieces and styles), **Cost** (with the share of the PO cap if you set one, and an **Over cap** chip) and **Retail** with margin. **Set cap** or **Change cap** gives this one order its own ceiling. |
+| **By category** | The brand's category list with **Booked** and **Left to buy** per category and subcategory, this order's share marked. A category over its plan reads as over and is not taken off the others. Click a category for its [category page](/planning/buying-seasons/#a-category-page). |
 | **Sizes on this order** | For each category, this order's share of units by size beside what the category sold |
+| **The brand's orders in the season** | Every order of the brand in this buying season, with **Deliveries** at its head, which opens the brand's deliveries and each one's cost |
+| **How this adds up** | Folded. Says what **Booked** counts (every Booking line on every order of the buy season that is not cancelled, drafts included; NOS and STOCK sit in the budget), what **Left to buy** is (the plan less booked, per category and subcategory, at cost) and that **Budget left** is the budget less booked and the NOS and STOCK reserves, with Customer orders beside it. |
 
-While a BOOKING, NOS or STOCK line has no cost yet, **Open after reserves** reads **Not known** and says how many pieces have no cost.
+While a BOOKING line has no cost yet, the plan page says how many booked pieces have no cost and counts them as 0.
 
 Saving a cap, an allocation or a reserve uses the same saves as the Budget tab, so the figures agree everywhere.
 
