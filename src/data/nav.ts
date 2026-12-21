@@ -34,6 +34,7 @@ export const navigation: NavSection[] = [
       { href: "/workflows/reorder/", title: "Reorder" },
       { href: "/workflows/supplier-confirmations/", title: "Supplier confirmations" },
       { href: "/workflows/mtm/", title: "Custom orders" },
+      { href: "/workflows/special-order/", title: "New special order: picture guide" },
       { href: "/workflows/order-book/", title: "Order Book" },
       { href: "/workflows/tailoring/", title: "Tailoring" },
       { href: "/workflows/tailor-room/", title: "Tailor room" },
