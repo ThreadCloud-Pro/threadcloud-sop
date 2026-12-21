@@ -14,7 +14,7 @@ On every order after parse, before push. The background pass usually runs on its
 </div>
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-04</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -56,11 +56,11 @@ For every style on the order, AI fills in:
 Open the order and click the <strong>Enrich</strong> tab. Top to bottom:
 
 1. **The order header**, shared with every tab of the order (see <a href="/workflows/build-order/#the-order-header">Parse & Build</a>). On Enrich it also carries the **Enrich settings** control: **Product title guidance**, **Brand voice**, **Description order** and **Never use** (words the copy must never use). These govern every generate and regenerate on the store.
-2. **Product details** heading with four buttons: <strong>Context</strong> (opens the context panel), a Shopify button (<strong>Send to Shopify (N)</strong>, or a status such as **Shopify up to date**), <strong>Rewrite titles</strong> and <strong>Update All</strong>.
-3. **A one-line status** that only appears when something needs you. It names the most urgent item and gives one button for it. It reads, in priority order: a product detail error, then "N products need Shopify verification", then a review item, then "Sending changes to Shopify" while a push runs, then "Shopify sync needs attention. Changes saved here have not updated Shopify." if a push did not land.
-4. **The filter bar**: <strong>All products</strong> / <strong>To review</strong> switch on the left, a search box ("Search name, style or colour"), a <strong>Filters</strong> button, and the <strong>Tiles</strong> / <strong>List</strong> view switch.
+2. **The actions bar.** In the new design it opens with one line of figures ("12 products", "9 to review", "3 in Shopify", "5 changes to send"), then <strong>Update all descriptions</strong> (the one filled button), a Shopify button (<strong>Send to Shopify (N)</strong>, or a status such as **Shopify up to date**), <strong>Context</strong> (opens the context panel), <strong>Rewrite titles</strong> and a **More** menu that holds **Import barcodes** once a product is in Shopify. The **Enrich settings** control sits in the header's menu. In the classic design a **Product details** heading carries four buttons instead: <strong>Context</strong>, the Shopify button, <strong>Rewrite titles</strong> and <strong>Update All</strong>.
+3. **Banners and a one-line status** that only appear when something needs you. A banner reading **Not sent to Shopify** lists approved products automatic sending could not send (see [Automatic sending](#automatic-sending)). The status line names the most urgent item and gives one button for it. It reads, in priority order: a product detail error, then "N products need Shopify verification", then a review item, then "Sending changes to Shopify" while a push runs, then "Shopify sync needs attention. Changes saved here have not updated Shopify." if a push did not land.
+4. **The filter bar**: <strong>All products</strong> / <strong>To review</strong> switch on the left, a search box ("Search name, style or colour"), a <strong>Filters</strong> button, and the <strong>Tiles</strong> / <strong>List</strong> view switch (two small icons in the new design).
 5. **Select all** checkbox and the bulk action bar (appears once something is selected).
-6. **The worklist**: every pending and approved product in one list, pending first.
+6. **The worklist**: every pending and approved product, grouped in the order's sections, the same as the PO and Parse & Build: category first, then size scale, with the PO's headings (for example **Ties · One Size** or **Shirts · Shirt (cm)**). Review status shows on each product, not in the order. Drag a product to reorder it within its section.
 7. **Skipped**: a collapsed section at the bottom for products you skipped. Click <strong>Show</strong> to open it.
 
 If the order was re-submitted from Build and some products fell off it, a line under the list says "N products no longer included in this order" with a <strong>Review in Parse &amp; Build</strong> button.
@@ -83,11 +83,11 @@ The button is greyed out while a push is running.
 - <strong>All products</strong> shows every pending and approved product.
 - <strong>To review</strong> narrows to the products that still need a decision: every pending product, plus any product the engine flagged after its last run. The count on the switch is that number.
 
-An approved product with a fresh engine flag shows an <strong>Accept review</strong> button in its footer. Click it to accept the current result and clear the flag.
+An approved product that Enrich has reviewed again shows <strong>Accept review</strong> as the main button in its action bar, in place of **Next**. Click it to accept the current result and clear the flag. If a line under the button says "Approved. Enrich had not finished its review." or "Still open: ..." followed by what is open, your approval stands: the line only names what Enrich had not settled, so you can fix it or leave it. See [Accept review](#accept-review).
 
 ## Filters
 
-Click <strong>Filters</strong>. The button shows a count, e.g. "Filters (2)", when any are active. Three dropdowns:
+Click <strong>Filters</strong>. The button shows a count, e.g. "Filters (2)", when any are active. In the new design it opens a sheet with three groups of chips (**Done** closes it); in the classic design they are three dropdowns:
 
 | Filter | Choices |
 |---|---|
@@ -194,6 +194,27 @@ The same applies to <strong>Approve all ready</strong>: the products are approve
 <div class="callout-title">Approval and push are separate gates</div>
 Approving a product does not push it. A product approved over an advisory still has to clear the push gate before it reaches Shopify. See <a href="/workflows/push-to-shopify/">Push to Shopify</a>.
 </div>
+
+## Automatic sending
+
+An approved product that has never been on Shopify goes there by itself, as a **hidden draft**, so it is already in Shopify when the box arrives. Review still comes first: nothing unapproved is ever sent, and neither is a skipped product, a product on an archived order or a legacy one.
+
+- It sends a few products at a time, up to five every ten minutes, using the same push as **Send to Shopify**. A product stays a draft even when stock was received first.
+- The first time it runs for a store it sweeps every approved, never-sent product that is already waiting.
+- If a first push stopped halfway, the same run picks it up and finishes it. You do not need to do anything.
+- A product that fails three automatic tries is not tried again on its own.
+- You can still push by hand at any time (<strong>Send to Shopify (N)</strong>, <strong>Push selected</strong> or the product's own **Push**). Later edits are never sent automatically: they show as **Changes to send** until you push.
+
+A product it could not send is listed in a banner at the top of the order's Enrich page: **Not sent to Shopify: [names]** (a count when there are more than three), with the reason under it. Products with the same reason share one banner. When the reason is "No sizes entered, so there is nothing to push. Add sizes in Build Order, then push again.", the banner has an **Add sizes** button that opens Parse &amp; Build for the order. Type the quantities, come back, and the product is sent on the next run (or push it at once). A supplier that confirmed 0 of every size also leaves nothing to send. See also [Push to Shopify](/workflows/push-to-shopify/).
+
+### Accept review
+
+An approved product can be reviewed again after you approved it, for example when a later Enrich run raises a question. Its main button then reads **Accept review**. Click it to take that review in. The product stays approved either way.
+
+If a line appears under the button, it is telling you what Enrich had not finished, not asking you to reload:
+
+- "Approved. Enrich had not finished its review." means Enrich was still working on it when the approval went in.
+- "Approved. Still open: seo title: no copy was generated." names what is still open, at most three items and then "and N more". Fix them in the product, or leave them.
 
 ## Bulk actions
 
@@ -359,6 +380,35 @@ If you push to Shopify and then edit the description in Enrich, you need to push
 <div class="callout callout-warn">
 <div class="callout-title">Treating "Pushed but unverified" as done</div>
 The product exists in Shopify but a size is not linked. Receiving cannot book that size. Push the product again (or Verify with Shopify when offered) until it reads "Pushed and verified".
+</div>
+
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">Not sent to Shopify: [product names]</div>
+When automatic sending is on for your store, an approved product that has never been on Shopify goes there by itself, as a hidden draft, a few at a time. One that could not go is listed in a banner at the top of the order's Enrich page, with the reason under it. The banner reads <strong>Not sent to Shopify</strong> and the names (or a count when there are more than three). The most common reason is <strong>No sizes entered, so there is nothing to push. Add sizes in Build Order, then push again.</strong> Click <strong>Add sizes</strong>: it opens Parse &amp; Build. Type the quantities, come back, and push the product with <strong>Push</strong> in its action bar. A product that fails three automatic tries is not tried again on its own.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The main button on an approved product says Accept review</div>
+The product is approved, and Enrich has a newer review of it. <strong>Accept review</strong> takes that review in. Click it. If a line under the button says <strong>Approved. Enrich had not finished its review.</strong> or <strong>Still open:</strong> followed by what is open (for example "seo title: no copy was generated", at most three items and then "and N more"), your approval stands. The line only names what Enrich had not settled, so you can fix it or leave it.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A product won't receive: "Pushed but unverified"</div>
+Shopify has the product but at least one size isn't linked, so receiving can't book it. On the order's Enrich page press <strong>Send to Shopify</strong> once, or <strong>Push update</strong> on that product, until it reads <strong>Pushed and verified</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"N products need Shopify verification"</div>
+An earlier push did not record the product's Shopify identity. Click <strong>Verify product</strong> (or <strong>Review products (N)</strong> for several). It asks Shopify what it has and links it. It never creates a product.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The page still shows an error after a push</div>
+The page may be showing the state from before the push. Reload it. If the error is still there, send a screenshot to the team.
 </div>
 
 ## Next steps

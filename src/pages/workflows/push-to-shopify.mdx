@@ -6,10 +6,10 @@ description: Send approved products from Enrich to Shopify as drafts, send later
 
 # Push to Shopify
 
-Pushing is how a product gets into your Shopify store. You push from the **Enrich** tab. The first push creates the product in Shopify as a **draft**, with its sizes, SKUs, cost, price, photos and product details. Later pushes send your edits to the product that is already there.
+Pushing is how a product gets into your Shopify store. An approved product is sent for you automatically as a hidden draft (see [Automatic sending](#automatic-sending)), and you can push by hand from the **Enrich** tab at any time. The first push creates the product in Shopify as a **draft**, with its sizes, SKUs, cost, price, photos and product details. Later pushes send your edits to the product that is already there.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-08</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -28,13 +28,25 @@ Once products on an order are approved in <a href="/workflows/enrich/">Enrich</a
 
 A product with no ordered sizes is not pushed. Add its sizes in Parse & Build first.
 
+## Automatic sending
+
+You do not have to press anything for a new product. Once a product is **Approved** in Enrich and has never been on Shopify, ThreadCloud sends it for you as a hidden draft, so it is already in Shopify when the box arrives. Nothing unapproved is ever sent, and a product stays a draft even if its stock was received first.
+
+- It sends a few products at a time (up to five every ten minutes), with the same push as **Send to Shopify**.
+- The first time it runs for your store it sends every approved product that was already waiting.
+- A first push that stopped halfway is picked up again and finished on its own.
+- A product that fails three automatic tries is not tried again on its own.
+- Later edits are not sent automatically. They show as **Changes to send** until you push them.
+
+A product it could not send shows on the order's Enrich page under **Not sent to Shopify: [names]**, with the reason. For **No sizes entered, so there is nothing to push. Add sizes in Build Order, then push again.** the banner has an **Add sizes** button that opens Parse &amp; Build. Type the quantities, then push the product (or wait for the next run). A supplier that confirmed 0 of every size also leaves nothing to send.
+
 ## Three ways to push
 
 | Where | Button | What it does |
 |---|---|---|
-| The **Product details** heading on Enrich | <strong>Send to Shopify (N)</strong> | Opens the push confirmation for every product that has something Shopify hasn't received yet. |
+| The top of the Enrich page (the actions bar, or the **Product details** heading in the classic design) | <strong>Send to Shopify (N)</strong> | Opens the push confirmation for every product that has something Shopify hasn't received yet. |
 | The bulk action bar, after ticking products | <strong>Push selected</strong> | Pushes only the ticked products: creates the new ones and re-syncs the ones already in Shopify. |
-| A single approved product's footer | <strong>Push to Shopify</strong> or <strong>Push update</strong> | Creates just this product as a draft, or sends your edits to the product that already exists. |
+| A single approved product's action bar | <strong>Push</strong> or <strong>Push update</strong> | Creates just this product as a draft, or sends your edits to the product that already exists. |
 
 <ol class="steps">
   <li>Open the order and click the <strong>Enrich</strong> tab.</li>
@@ -79,7 +91,7 @@ A first push creates the product as a **draft**. Shoppers can't see it yet. A la
 
 A product goes onto your **Point of Sale** when you <a href="/workflows/receiving/">receive</a> it. You decide when it goes live on the online store.
 
-If a product was received before its first push, that first push makes it active and puts it on Point of Sale, because the stock is already in the store. This happens only when Shopify confirmed every size. If it couldn't, the product stays a draft and the result says "Received before push but kept as a draft: Shopify could not confirm every size. Once a push confirms it, use Make POS-ready on the Receiving tab." Later pushes never change a product's status, and a store with no Point of Sale channel is left as it is.
+If a product was received before its first push and you push it by hand, that first push makes it active and puts it on Point of Sale, because the stock is already in the store. This happens only when Shopify confirmed every size. If it couldn't, the product stays a draft and the result says "Received before push but kept as a draft: Shopify could not confirm every size. Once a push confirms it, use Make POS-ready on the Receiving tab." Later pushes never change a product's status, and a store with no Point of Sale channel is left as it is. Automatic sending never does this: it always leaves a draft.
 
 Missing product details don't stop a draft being created. A product that is already **active** in Shopify still needs approved copy before its changes go out.
 
@@ -98,7 +110,7 @@ A piece made from a pre-owned lot on the phone (see [Phone app](/workflows/phone
 
 ## Reading the result
 
-Each product's footer shows one line for what happened:
+Under each product's action bar, one line says what happened:
 
 - **Pushed to Shopify**: the push created the product.
 - **Updated on Shopify**: the push updated a product that already existed.
@@ -127,7 +139,7 @@ Receiving can only book sizes that are linked. Clear "Pushed but unverified" bef
 
 ## Sending later edits
 
-Edit a product in Enrich after it's been pushed and the heading button reads <strong>Send to Shopify (N)</strong> again, and the product's footer offers <strong>Push update</strong>. Nothing changes on the storefront until you push.
+Edit a product in Enrich after it's been pushed and the Shopify button reads <strong>Send to Shopify (N)</strong> again, and the product's action bar offers <strong>Push update</strong>. Nothing changes on the storefront until you push.
 
 <div class="callout callout-info">
 <div class="callout-title">What a push overwrites</div>
@@ -156,6 +168,35 @@ If you change a product's description, tags or price directly in Shopify admin, 
 <div class="callout callout-warn">
 <div class="callout-title">Creating the product by hand after a failed push</div>
 A failed push may already have created the product. Push again from Enrich. Creating it by hand gives you two products with the same SKU.
+</div>
+
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">"No sizes entered, so there is nothing to push"</div>
+The product has no quantities. Add its sizes on Parse &amp; Build and push again. In Enrich, a product that automatic sending could not send shows under <strong>Not sent to Shopify</strong> with an <strong>Add sizes</strong> button. If the supplier confirmed 0 of every size, nothing is sent until they send some.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The confirmation reads "Nothing to push", "missing price or cost" or "Approve it first."</div>
+A new product with no price or no cost is left out. A product already in Shopify that isn't approved re-syncs only while it is still a draft, otherwise it says <strong>Approve it first.</strong> Skipped and rejected products are never sent. Fix the product in Enrich, then push.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A product "cannot receive" after a push</div>
+It reads <strong>Pushed but unverified</strong>: a size isn't linked in Shopify. Press <strong>Send to Shopify</strong> once more on the order's Enrich page (or <strong>Push update</strong> on the product). After that you can receive it as usual.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"N products need Shopify verification"</div>
+Click <strong>Verify product</strong> (one) or <strong>Review products (N)</strong> (several). <strong>Verify with Shopify</strong> links what is already there and never creates a second product.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The order still shows an error you thought was fixed</div>
+Reload the page: it may still show the state from before your push. A failed push may have created the product anyway, so push again from Enrich and never create it by hand.
 </div>
 
 ## Next steps

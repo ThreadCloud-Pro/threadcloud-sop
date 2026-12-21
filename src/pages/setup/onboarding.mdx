@@ -9,7 +9,7 @@ description: Install ThreadCloud and walk the setup as the store owner sees it. 
 Everything from installing ThreadCloud to a store that is ready to use. Setup is one guided walk in five parts. Each part is proven from your own store before ThreadCloud calls it done.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a screen or button name here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -22,7 +22,6 @@ The store's <strong>account owner</strong> (the person who owns the Shopify stor
 
 - Owner access to your Shopify store.
 - Your install link from ThreadCloud. ThreadCloud arranges the install with you directly.
-- Optional: an Anthropic API key, so ThreadCloud can read linesheets and write product copy. You can add it during setup or later.
 - Optional: your store logo.
 
 ## Install
@@ -40,10 +39,10 @@ The left side of every setup screen is a rail with the five parts and a one-word
 | Part | What it covers |
 |---|---|
 | **01 Connect** | ThreadCloud reads your store and catalog |
-| **02 Brand** | Your logo, your description voice, your AI key |
+| **02 Brand** | Your logo and your description voice |
 | **03 Catalog** | ThreadCloud labels your existing catalog |
 | **04 First workflow** | One real order, start to finish |
-| **05 Wiring** | Sales history, stock, and storefront filters |
+| **05 Wiring** | Storefront filters |
 
 | Status | Meaning |
 |---|---|
@@ -60,11 +59,10 @@ Under the rail: **Your progress is saved. You can close this tab and come back.*
 ### Welcome
 
 <ol class="steps">
-  <li>The first screen shows three things ThreadCloud unlocks: <strong>Smart filters</strong>, <strong>Buy analytics</strong>, <strong>58 data points</strong>.</li>
-  <li>Click <strong>Begin setup</strong>. It reads <strong>Warming the loom</strong> while it works.</li>
+  <li>The first screen is a welcome with one button, <strong>Begin setup</strong>. Under it: "Adds ThreadCloud's product fields to your Shopify store. Your products are not changed."</li>
 </ol>
 
-**What Begin setup does:** installs ThreadCloud's product fact definitions in your Shopify store. No product data is touched.
+**What Begin setup does:** adds ThreadCloud's product fields to your Shopify store. Your products are not changed.
 
 ### Catalog read
 
@@ -79,25 +77,20 @@ ThreadCloud reads your active Shopify catalog. A **Catalog read** panel shows pr
   <li>Click <strong>Continue to brand setup</strong>.</li>
 </ol>
 
-## 02 Brand: "Make it sound and look like your store."
+## 02 Brand: "How your store looks and sounds"
 
-One screen, three blocks. **Choose a voice and confirm your mark. Skip if you like; you can return.**
+The brand screen is titled **How your store looks and sounds**: "Your logo goes on every purchase order, your voice into every description." The account owner chooses; staff read it only.
 
 <ol class="steps">
-  <li><strong>01 Your mark</strong>: add the logo your team already uses. ThreadCloud prepares it for purchase orders without changing the original. When saved it reads <strong>MARK CONFIRMED</strong>.</li>
-  <li><strong>02 Your voice</strong>: pick one of the prepared description voices. Click <strong>Preview on one of your products</strong> to see how it reads. Optional: <strong>Your website</strong> and up to three <strong>Inspiration</strong> sites. If you already have written guidance, click <strong>I already have detailed guidance</strong> to go to <a href="/settings/ai-models/">AI &amp; Pipeline</a>.</li>
-  <li><strong>03 Your engine key</strong>: paste your Anthropic API key and click <strong>Save the key</strong>. The screen has a short <strong>How to get a key</strong> guide.</li>
-  <li>Click <strong>Confirm brand</strong>, or <strong>Skip for now</strong>.</li>
+  <li><strong>Your logo</strong>: add the logo your team already uses. It goes on every purchase order as it is. When saved it reads <strong>LOGO IN USE</strong>.</li>
+  <li><strong>Your voice</strong>: pick one of the prepared description voices. Under <strong>How it reads</strong>, click <strong>Preview on one of your products</strong> to see a sample on one of your own products. Optional: <strong>Your website</strong> (where your store already lives online), and <strong>Your own guidance</strong>. When your own guidance is saved the card reads <strong>YOUR OWN GUIDANCE IS SAVED</strong>.</li>
+  <li>A card tells you about the AI: <strong>AI is included</strong>. "ThreadCloud reads your linesheets and writes the product copy. Nothing to set up." There is no key to enter.</li>
+  <li>Click <strong>Use this logo and voice</strong>, or <strong>Skip for now</strong>. A skipped brand step is <strong>Held</strong>; you can return.</li>
 </ol>
 
 <div class="callout callout-info">
-<div class="callout-title">AI billing</div>
-AI is billed to your own Anthropic account. ThreadCloud never marks it up. The store sets up without a key; you just won't get linesheet reading or product copy until one is saved. Add or change it any time in <a href="/settings/ai-models/">AI &amp; Pipeline</a>.
-</div>
-
-<div class="callout callout-warn">
-<div class="callout-title">A wrong key</div>
-ThreadCloud saves the key without calling Anthropic, so a wrong key shows up the first time ThreadCloud writes copy, not on this screen. Anthropic keys start with <code>sk-ant-</code>.
+<div class="callout-title">AI is included</div>
+All AI runs on ThreadCloud's own accounts, so you never enter a key. Your plan includes AI with a fair-use limit (see <a href="/settings/ai-models/">AI &amp; Pipeline</a>).
 </div>
 
 <div class="callout callout-info">
@@ -114,6 +107,17 @@ ThreadCloud fills in what it can prove from your own store: what each product is
   <li>Click <strong>Continue</strong>. That is your whole part of this step.</li>
   <li>Labelling runs in the background. The screen says <strong>Labelling your catalog. Nothing needs your eye.</strong> You can leave the page.</li>
 </ol>
+
+### Questions the Catalog part asks
+
+Around the labelling, setup may ask a few short questions. Only the account owner answers them; staff see **The account owner chooses this step.** Some open by themselves once ThreadCloud has finished reading your catalog.
+
+| Question | What you do |
+|---|---|
+| **Which season does each tag mean?** | ThreadCloud reads your season tags. Change a season if it is wrong, writing it in full (for example FW-26 or SS-27). Leave a box empty if the tag is not a season. If none of your tags read as a season, seasons will come from your orders. |
+| **Special orders and placeholders** | Answer **How do you record special orders?** ThreadCloud lists **Placeholders** and **Real special orders**. Tick the ones to set aside, or use **Move to Real special orders** and **Move to Placeholders**, **Select all** and **Select none**. Set aside means ThreadCloud leaves these products out of Clean Catalog and its product checks. It changes nothing in Shopify, and you can bring a product back from the list until you give ThreadCloud permission for your catalog. |
+| **Who looks after your catalog?** | Pick the person who can set up and fix your products in ThreadCloud, or click **I do it myself**. Nothing else about their access changes. A person you do not see has to open ThreadCloud from your Shopify admin once (they need a Shopify staff account). **Team access** opens the team list. You can come back with **Change who looks after your catalog**. |
+| **Keep ThreadCloud in step with Shopify** | Today, changes your staff make in Shopify reach ThreadCloud overnight. Live sync brings them as they are made. Click **Ask for live sync**, or **Not now** (you can ask any time from this step). We switch it on one store at a time and watch its first day. It reads **Live sync is on.** once it is on. |
 
 If labelling finishes with some details that didn't go through, or stops, the screen says so and offers **Refine catalog** (and **Try again** where that will help). The full review lives in [Catalog setup](/settings/legacy-enrichment/).
 
@@ -132,9 +136,9 @@ One real order, parsed, ordered, enriched, pushed and received. The panel **Your
 
 Each step opens once the step above it is done. A finished step reads **Witnessed**. You can set a step aside for later. The workflow pages cover each step: [Parse & Build](/workflows/build-order/), [Enrich](/workflows/enrich/), [Push to Shopify](/workflows/push-to-shopify/), [Receiving](/workflows/receiving/).
 
-## 05 Wiring: "Connect the numbers and the storefront."
+## 05 Wiring: "Let shoppers filter by size, colour and brand"
 
-Sales, stock and shopper filters, each proven from your store or named as waiting.
+"Shoppers narrow the rack with these. Shopify has you add them by hand, so I'll check your work." The sales and stock baseline captures overnight on its own and shows on the desk.
 
 ### Store readiness
 
@@ -184,14 +188,18 @@ If a store reset was started, **Settings → Connections & sync** shows a **Stor
 - The storefront shows filter facets with real values.
 - <a href="/settings/store-health/">Settings store health</a> shows <strong>Current</strong> on Storefront filters, Catalog and Shopify sync.
 - <a href="/settings/legacy-enrichment/">Catalog setup</a> shows your catalog as published.
-- (If you saved an API key) a new order's linesheet reads in Parse &amp; Build.
+- A new order's linesheet reads in Parse &amp; Build.
 </div>
+
+## A store without a plan
+
+A store with no plan can set up and try ThreadCloud before it chooses one. It gets one free order of each kind: a buying order, a reorder, a special order, a pre-owned lot, and one order from a rep. Starting a second of the same kind is refused: **You have used your free order. Starting another order needs a plan.** (a reorder, special order and the others read the same with their own name). Setup AI is limited to one run of each feature. Importing open orders needs a plan. An order a rep sends to a store with no plan that has used its free order is held, and the store's Home says **Orders waiting for a plan** until it chooses one. The plan page reads **Your first order was free. Choose a plan to start another.** These limits apply only once billing applies to the store.
 
 ## Common issues
 
 <div class="callout callout-warn">
-<div class="callout-title">Descriptions or linesheet reading do nothing</div>
-No Anthropic key saved. Add it in <a href="/settings/ai-models/">AI &amp; Pipeline</a>.
+<div class="callout-title">Descriptions or linesheet reading stop with a fair-use message</div>
+The store has reached this month's fair-use limit, so photo, description and research help are paused until it resets. See <a href="/settings/ai-models/">AI &amp; Pipeline</a>.
 </div>
 
 <div class="callout callout-warn">

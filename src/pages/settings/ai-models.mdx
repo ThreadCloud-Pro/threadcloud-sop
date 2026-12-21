@@ -1,49 +1,42 @@
 ---
 layout: ../../layouts/Doc.astro
 title: AI & Pipeline
-description: The AI key, the engines ThreadCloud runs, how product descriptions are written, and pricing, purchase order and receiving defaults.
+description: The AI connection, the engines ThreadCloud runs, how product descriptions are written, and pricing, purchase order and receiving defaults.
 ---
 
 # AI &amp; Pipeline
 
 The separate **AI &amp; Pipeline** page is gone from the app (its old address now opens **Product pages**). What it held now lives in these places:
 
-- **AI key and AI engines**: **Settings → Connections & sync → AI connection** tab.
+- **AI connection and AI engines**: **Settings → Connections & sync → AI connection** tab.
 - **Brand voice, product description appendix and Showroom looks**: **Settings → Product pages** (tabs **Voice**, **Page details**, **Showroom looks**, **Advanced**).
 - **Occasions, Categories and Always in stock**: **Settings → Catalog → Product facts** tab.
 - **MSRP pricing, purchase order defaults**: **Settings → Buying** (tabs **Pricing**, **Purchase orders**).
 - **FX rate lock**: **Settings → Receiving → Checks** tab, under **Exchange rates**.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-25</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a section or field here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 <div class="callout callout-danger">
 <div class="callout-title">Owner territory</div>
-Changes here affect every product ThreadCloud writes. Only the store owner should change them. Only the Shopify account owner can test, replace or clear the AI key.
+Changes here affect every product ThreadCloud writes. Only the store owner should change them. Only the Shopify account owner can test or clear a saved AI key.
 </div>
 
 ## Technical controls
 
-### The API key
+### The AI connection
 
-The store's own AI key. It is stored encrypted and never shown again after saving. It reads **Key configured** once saved.
+All AI runs on ThreadCloud's own accounts, so a store no longer enters a key. Where the key fields were, the **AI** group reads **AI is included in your plan, with a fair-use limit.** with a **See your plan** link. When the month's fair-use limit is reached, photo, description and research help pause until the limit resets, and the page says so.
 
-<ol class="steps">
-  <li>Get a key from your AI provider. For Anthropic, keys start with <code>sk-ant-</code>.</li>
-  <li>Paste the new key in the <strong>Replace API key</strong> field. Leaving the field blank keeps the key you have.</li>
-  <li>Save.</li>
-</ol>
+A key a store saved before this change keeps working and is not deleted. A store with one sees a **Key** row with **Key configured** and its provider. The account owner can click **Test connection** (it then reads **Connected** or **Failed**), or tick **Clear the configured API key** and **Save**. A saved key cannot be replaced from here.
 
-<div class="callout callout-info">
-<div class="callout-title">Which provider</div>
-Anthropic is required for reading photos and images. Description writing also works with OpenAI or Google keys. AI usage is billed to your own account; ThreadCloud does not mark it up.
-</div>
+The **Image builder** group holds the **Image model** picker and, for a store that saved its own Gemini key before, **Test Gemini**. Click **Save** to keep a change.
 
 ### AI Engines
 
-A panel lists the engines and the model each one runs. The status at the top reads **Operational**, or **No API key**.
+A panel lists the engines and the model each one runs. The status at the top reads **Operational**, or **No API key** where the store has neither a saved key nor ThreadCloud's included AI.
 
 | Engine | What it does |
 |---|---|
@@ -131,14 +124,9 @@ The store owner can also save a look straight from the Enrich window with **Save
 
 ### When the AI is down or slow
 
-If your provider's status page shows an incident, don't change the key. Parse and Enrich wait and retry on their own. If it lasts more than 30 minutes, see [If something breaks](/runbook/).
+Parse and Enrich wait and retry on their own. If it lasts more than 30 minutes, see [If something breaks](/runbook/).
 
 ## Common mistakes
-
-<div class="callout callout-warn">
-<div class="callout-title">A wrong key</div>
-ThreadCloud doesn't call your provider when you save, so a wrong key only shows the next time ThreadCloud reads a linesheet or writes copy. After changing the key, read one small linesheet to check it. The <strong>AI engines</strong> tile in <a href="/settings/store-health/">Settings</a> shows if runs are failing.
-</div>
 
 <div class="callout callout-warn">
 <div class="callout-title">Changing the voice without testing</div>

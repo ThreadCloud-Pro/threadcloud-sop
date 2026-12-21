@@ -1,71 +1,76 @@
 ---
 layout: ../layouts/Doc.astro
 title: Home
-description: The two desks you land on when you open ThreadCloud. Merchandising for buying work, Sales floor for receiving, reorders, custom orders and what suppliers have said.
+description: The two desks you land on when you open ThreadCloud. Merchandising for buying work, Sales floor for receiving, reorders, special orders, the Order Book and what is ready for pickup.
 ---
 
 # Home
 
-Home is the first screen when you open ThreadCloud from your Shopify admin. It greets you by name and has two desks, each with clear paths for its work. Switch between them with the **Merchandising | Sales floor** toggle at the top right, next to **Settings**.
+Home is the first screen when you open ThreadCloud from your Shopify admin. It greets you by name and has two desks. Switch between them with the **Merchandising | Sales floor** toggle in the top band. **Settings** is the gear under Winston, at the top right.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-23</div>
-If a card or label here doesn't match the app, it changed and this page is stale. Tell the team.
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
+This page describes the new design. Anyone who chose **Classic** in [My preferences](/settings/store-health/#my-preferences) sees the older layout, described near the end. If a card or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 <div class="callout callout-tip">
 <div class="callout-title">Which desk opens first</div>
-ThreadCloud remembers the desk you last chose, on this device. The first time, people who can create buying orders land on <strong>Merchandising</strong>, and everyone else lands on <strong>Sales floor</strong>.
+ThreadCloud remembers the desk you last chose, on this device. Only people who can create buying orders have the toggle, and they land on <strong>Merchandising</strong> the first time. Everyone else has the <strong>Sales floor</strong> alone.
 </div>
 
-## Search
+## At the top
 
-The search bar under the title reads **Search orders, POs, styles, customers, brands**. Click it, or press <kbd>⌘</kbd>+<kbd>K</kbd> (<kbd>Ctrl</kbd>+<kbd>K</kbd> on Windows). Results are grouped: **Needs you**, **Orders**, **Styles**, **Customers**, **Brands** and **Go to** (pages and Settings destinations).
+- **Search** reads **Search orders, POs, styles, customers, brands**. See below.
+- **Winston** sits at the top right, with the **Settings** gear under him. See [Help and Winston](/help/).
+- **A customer asked for their data.** If a customer has asked the store for their data, the account owner sees **A customer asked for their data. Export it by Dec 22, 2026.** With several, it reads **3 customers asked for their data. The first is due Dec 22, 2026.** The date is in the store's time zone. **Review** opens **Settings → Privacy requests**. Only the account owner sees it, and it names no customer.
+- **Orders waiting for a plan.** When orders from reps are held because the store has no plan yet, the account owner sees **1 order from a rep is waiting. Choose a plan to bring it in.** (or **3 orders from reps are waiting. Choose a plan to bring them in.**), a line for each saying who it is from and since when, and **Choose a plan**.
+- **Catalog enrichment.** If your existing catalog has products waiting for a decision, a **Catalog enrichment** banner sits at the top of both desks. Click it to open [Catalog setup](/settings/legacy-enrichment/).
+
+### Search
+
+Click the search bar, or press <kbd>⌘</kbd>+<kbd>K</kbd> (<kbd>Ctrl</kbd>+<kbd>K</kbd> on Windows). Results are grouped: **Top hit** first when one result clearly stands out, then **Needs you**, **Orders**, **Styles**, **Customers**, **Brands** and **Go to** (pages and Settings destinations). A group with more than a few results ends in **Show all N**.
 
 - Use the arrow keys to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close.
-- With nothing typed, it shows what needs you and your recent orders.
+- With nothing typed, it shows what needs you, then recent orders.
 - Try a brand, a PO number, an article code, or a customer name. A purchase order is also found by its order number, and a custom order by its code (MTM-0113) or just its number (113).
+- With no match it says **Nothing by that name.** and suggests a brand, a season, a PO number or a customer.
 - From any other page in the new design, press <kbd>/</kbd> or <kbd>⌘</kbd>+<kbd>K</kbd> (not while typing in a field), or click the **Search** icon in the page header. It opens this search, and **Cancel** (or <kbd>Esc</kbd>) takes you straight back to the page you were on. Picking a result opens it in place of the search, so Back doesn't return to the search. On a narrow screen the search shows a **Cancel** button.
 
-## Ask Winston
+### Ask Winston
 
-In the new design, Winston sits beside the greeting on Home. On the Merchandising pages he is also the **Ask Winston about your merchandising** field in the header, which answers questions about sales, stock and seasons from the same figures the pages show. See [Merchandising](/planning/trading/#ask-winston).
+On the Merchandising pages Winston is also the **Ask Winston about your merchandising** field in the header, which answers questions about sales, stock and seasons from the same figures the pages show. See [Merchandising](/planning/trading/#ask-winston).
 
 ## The Merchandising desk
 
-For buyers.
+For buyers. The first row is four tiles, then lists.
 
-### Start here
+### Tiles
 
-| Card | What it opens |
+| Tile | What it opens |
 |---|---|
-| **New buying order** | "Drop a linesheet, build the order." See [Parse & Build](/workflows/build-order/). Shown only to people who can create orders. |
-| **Receive** | "Pick the order, count what came in." The Receiving log, with a count of orders in their delivery window. See [Receiving](/workflows/receiving/). |
-| **Merchandising board** or **Money** | Merchandising. It reads **Money** until your first buying season exists. Shown only with Merchandising access. |
-| **Logistics** | "POs, labels, transfers", with a count of POs not sent. See [Logistics](/workflows/logistics/). |
+| **New order** | A new buying order. See [Parse & Build](/workflows/build-order/). Shown only to people who can create orders. |
+| **Merchandising board** or **Money** | Merchandising. It reads **Money** until your first buying season exists. It shows how many orders are open (for example **12 open**). Shown only with Merchandising access. |
+| **Receiving** | The Receiving log, with how many orders are in their window (**3 in window**). See [Receiving](/workflows/receiving/). |
+| **Brands & suppliers** | [Brand network](/settings/brands-suppliers/), with how many brands are on orders. |
 
-While a new store is still finishing setup, the account owner also sees setup tiles here, such as **Confirm delivery calendar**, **Finish storefront** and **Refine catalog**. See [First-time setup](/setup/onboarding/). They go once the store is ready; after that, setup lives in Settings.
+While a new store is still finishing setup, the account owner also sees a **Finish setting up** list, such as **Confirm delivery calendar** and **Finish storefront**. See [First-time setup](/setup/onboarding/). It goes once the store is ready; after that, setup lives in Settings.
 
-### A customer asked for their data
+### Up next
 
-If a customer has asked the store for their data, the account owner sees a line on Home: **A customer asked for their data. Export it by Dec 22, 2026.** With several, it reads **3 customers asked for their data. The first is due Dec 22, 2026.** The date is in the store's time zone. **Review** opens **Settings → Privacy requests**. Only the account owner sees this line. It names no customer.
-
-### Needs you
-
-What's waiting on a person, grouped into cards. Each card counts its items, names the first few, and has one button. A card with a single item opens that item; otherwise it opens the list.
+What's waiting on a person: at most three cards, supplier answers first. Each names the first few items and has one button. A card with a single item opens that item; otherwise it opens the list.
 
 | Card | Button | Where it goes |
 |---|---|---|
-| **Supplier answers** | **Review** | The order's Supplier answer, or the Answer waiting list when more than one is waiting. See [Supplier confirmations](/workflows/supplier-confirmations/). |
+| **Supplier answers** | **Review** | The order's Supplier answer, or the **Supplier answers** page when more than one is waiting. See [Supplier confirmations](/workflows/supplier-confirmations/). |
 | **POs not sent** | **Send** | The purchase order, or Logistics' unsent POs. The card names the oldest and how many days it has waited. |
 | **Ready to push** | **Push** | The order's Enrich tab, nearest delivery window first |
 | **Catalog enrichment** | **Review** | [Catalog setup](/settings/legacy-enrichment/) |
 
-When nothing is waiting it reads **Nothing waiting on you.**
+When more than three are waiting, the rest are under **Also waiting**, each with its count (**2 waiting**) and button. When nothing is waiting it reads **Nothing is waiting on you.**
 
-### Open orders
+### Seasons
 
-Your orders, grouped by buying season. Each season shows how many orders and their cost, and a bar: **Received**, **In delivery window** and **Still out**. Click a season to open or close it.
+Your orders, grouped by buying season, as folding rows. The newest two seasons show; the rest are under **Earlier seasons** with a count. Each season shows how many orders and their cost (**4 orders · $38,200**) and a woven bar: dark for **landed**, amber for **in window**, bare cloth for what's still out. Click a season to open or close it.
 
 Each order row shows the brand, the season code and PO number, one line on where it stands, and one button:
 
@@ -77,71 +82,72 @@ Each order row shows the brand, the season code and PO number, one line on where
 | 40 of 120 units received | **Receive** |
 | 12 pushed · 120 units received in full | **View** |
 
+### This week
+
+The first three orders in their delivery window, each with its window dates and status, opening its Receive page. **See all N** opens the Receiving log. A last row, such as **2 deliveries past their window**, opens the close-out list (see [Past their window](#past-their-window)).
+
 ## The Sales floor desk
 
 For the floor team.
 
-### From your suppliers
+### Tiles
 
-When a supplier has told you something new, it shows at the top of the Sales floor. Shortages, unavailable items and boxes that arrived short come first. Each row has a chip, one plain sentence, the order's PO number and when it came in, for example "**Short** The brand can send 4 of 6 units of the navy jacket."
-
-| Chip | Means |
+| Tile | What it opens |
 |---|---|
-| **Short** | The supplier can send fewer than you ordered |
-| **Unavailable** | The supplier can't send a product |
-| **Arrived short** | A box arrived with less than the supplier said |
-| **Backordered** or **New date** | A later date for a product or the order |
-| **Substitute offered** | The supplier offered something else |
-| **Shipped**, **Confirmed** | Good news |
-| **Box in** | A box was received and units are still to come. It goes away on its own once the order has nothing left to receive. |
-| **Note** | Anything else the supplier wrote, such as their order number |
+| **Receive** (BOOKING) | The Receiving log. It shows how many orders are due this week (**4 this week**). See [Receiving](/workflows/receiving/). |
+| **Reorder** (STOCK, NOS) | The Reorders list, with how many are waiting (**2 waiting**). See [Reorder](/workflows/reorder/). |
+| **Special order** (CUSTOMER) | The Order Book filtered to special orders, with **New special order** on it. It reads **Start or find one**. See [Order Book](/workflows/order-book/). |
+| **Order Book** | **Every customer order.** It leads with how many pieces are ready for the customer (**12 ready**): arrived or told, not yet picked up. See [Order Book](/workflows/order-book/). |
 
-- <strong>Open</strong> takes you to the order: a reorder's page, the receiving page for a box, or the purchase order.
-- <strong>Seen</strong> clears the row once you've dealt with it. <strong>Mark all seen</strong> clears every row. If it fails, the list says "Couldn't mark that seen. Try again." and the rows come back.
+A person who can't open the Order Book sees **Custom orders** (CUSTOMER) in that slot instead. It leads with how many are **ready** for the customer (received and not yet picked up), or **N open** when none are ready, and opens the [Custom orders](/workflows/mtm/) list.
 
-Marking updates seen is a per-person permission. It is on for every staff member unless the account owner turns it off in [Team access](/settings/users-roles/); the account owner always can. Without it, you see the updates but no Seen buttons.
+### Up next
 
-The section is hidden when there is nothing new.
+The first few things to do, at most three, one of each kind before a second of any: the customer waiting longest for a garment that is here, the oldest draft to review (**Draft to review**), the oldest reorder due for receiving, and the delivery in its window that closes first. Each row shows what it is, one line of why, and one date on the right (the day a ready order was received, the day a draft came in, the PO day for a reorder, or the day a delivery window closes). The whole row opens the record.
 
-### On the floor
+### Ready for pickup
 
-| Card | What it opens |
-|---|---|
-| **Receive** | "Pick the order, count what came in." The Receiving log, with a count of orders in their delivery window. See [Receiving](/workflows/receiving/). |
-| **Reorder** | "One style or a full store restock." The Reorders list. See [Reorder](/workflows/reorder/). |
-| **Custom orders** | "Made to measure, special order". In the new design the tile leads with how many are **ready** for the customer (received and not yet picked up), or **N open** when none are ready. See [Custom orders](/workflows/mtm/). |
-| **Staff playbook** | ThreadCloud basics for the team. |
+Shown only when the tailor room has finished garments nobody has collected: one row such as **4 ready for pickup, oldest 3 days**. Click it to open the list in place: the client and order, the garments, and **Ready today**, **Ready 1 day**, **Ready 2 days**, oldest first. The owner and anyone with **Store settings** see the whole store; everyone else sees the orders they sold. See [Tailoring](/workflows/tailoring/).
 
-### Customer orders
+### Ready for the customer
 
-"Not yet received in store." Two cards, each with a count and how long the oldest has waited, for example "Oldest ordered 41 days ago":
+The special orders that have arrived and not been picked up, one row per customer, the one waiting longest first. A customer with several orders reads once (**2 orders**) and opens the oldest. An order with no customer yet is named by its garment. A customer appears once on the page, so those already in **Up next** are not listed again. **All open custom orders** at the foot shows the same count as the list's **All open** tab. See [Custom orders](/workflows/mtm/#picked-up-and-closed).
 
-- **Custom orders**: <strong>Receive custom orders</strong> opens the custom orders list on its **Ordered** tab.
-- **Reorders**: <strong>Receive reorders</strong> opens a list of reorders waiting to be received, each with a **Receive** button. "No reorders waiting to be received." when there are none.
+### To receive
 
-### Delivery windows open now
+What's coming, so late shipments stay in view:
 
-Orders in their delivery window with units still to come, each with its window dates, a bar for how much is received, and a line such as "25% received, 8 days left". Click one to open its Receive page. A long list ends with **All N orders in their window**, which opens the Receiving log. When there are none it reads **No delivery windows open.**
+- **Reorders by brand.** One row per brand with reorders due, biggest brand first, up to four. A brand with one reorder opens its receiving page; a brand with several opens in place to list them. **N more brands with reorders** shows the rest.
+- **Delivery windows.** Orders in their window with units still to come, at most three, each with its window dates, a bar for how much is received, and a line such as "25% received". Click one to open its Receive page.
+- **Past their window.** One row, such as **2 deliveries past their window**, or **3 orders marked received with nothing in** when none is late. It opens the **Past their window** list.
+- **Custom orders on order** and **Reorders on order.** Each shows a count and how long the oldest has waited ("Oldest ordered 41 days ago"). **Custom orders on order** opens the custom orders list at **Ordered**. **Reorders on order** opens the reorders in place, each with its progress ("4 of 12 units received"). A reorder already listed by brand isn't listed again.
 
-**Past their window** lists orders whose window has closed with units still out, so late shipments stay in view. In the new design the row opens one close-out list, with each order's percent received and what to do about it:
+When there is nothing at all, it reads **The floor is set. Nothing is waiting.**
 
-- An order with units in gets <strong>Nothing more is coming</strong>, the same close as on its Receive page, with the same confirmation.
-- An order marked received with nothing actually in gets <strong>Archive</strong>.
-- A late order with nothing in yet may still come, so it only gets <strong>Look first</strong>, which opens the order.
+### Past their window
 
-There is no close-all: each close is the buyer's decision, and only people who can buy see the buttons. After a close the row leaves the list and Home's count drops.
+The **Past their window** list has two groups. **Most received first** holds orders whose window closed with units still out, each with its percent received. **Marked received, nothing in** holds orders marked received with nothing actually in. Every row has **Look first**, which opens the order. Beside it, for people who can buy:
 
-Custom orders that have been picked up leave Home. In the new design the Sales floor lists **Up next** and **Ready for the customer** as one kind of row: the whole row opens the order, and each row shows one short date (the day a ready order was received, the day a draft came in, the PO day for a reorder, or the day a delivery window closes). **All open custom orders** at the foot of **Ready for the customer** shows the same count as the list's **All open** tab. A customer appears once on the page, and an order with no customer is named by its garment. See [Custom orders](/workflows/mtm/#picked-up-and-closed).
+- An order with units in gets **Nothing more is coming**, the same close as on its Receive page, with the same confirmation (**Keep waiting**, or the close itself). Holds on units that won't arrive are released, so you can tell those customers.
+- An order marked received with nothing in gets **Archive**.
+- A late order with nothing in yet may still come, so it only gets **Look first**.
 
-## Catalog enrichment banner
+There is no close-all: each close is the buyer's decision. After a close the row leaves the list and Home's count drops. When nothing is late it reads **Nothing is past its window.**
 
-If your existing catalog has products waiting for a decision, a **Catalog enrichment** banner appears at the top of both desks. Click it to open [Catalog setup](/settings/legacy-enrichment/).
+## The classic design
+
+Anyone on **Classic** in [My preferences](/settings/store-health/#my-preferences) sees the older Home. It has the same two desks and search, laid out as cards:
+
+- **Merchandising** desk: **Start here** (**New buying order** "Drop a linesheet, build the order", **Receive** "Pick the order, count what came in", **Merchandising board** or **Money**, **Logistics** "POs, labels, transfers"), then **Needs you** (the same four cards as **Up next** above), then **Open orders** by season with the same row lines and buttons.
+- **Sales floor** desk: **On the floor** (**Receive**, **Reorder** "One style or a full store restock", **Custom order** "Made to measure, special order", **Staff playbook**), then **Customer orders** "Not yet received in store" with two cards, **Custom orders** (**Receive custom orders**, which opens the list at **Ordered**) and **Reorders** (**Receive reorders**, which lists the reorders waiting to be received, each with **Receive**, or says **No reorders waiting to be received.**), then **Delivery windows open now** (**No delivery windows open.** when empty, **All N orders in their window** after a long list) and **Past their window**.
+
+The classic Sales floor has no **Order Book** tile and no **Ready for pickup** row. People on classic open the Order Book from Logistics, **Customer orders**.
 
 ## Common questions
 
 <div class="callout callout-warn">
-<div class="callout-title">I can't see New buying order</div>
-Creating buying orders needs the store's buying access. If the card is missing and you should have it, ask the store's account owner, then ThreadCloud.
+<div class="callout-title">I can't see New order</div>
+Creating buying orders needs the store's buying access. If the tile is missing and you should have it, ask the store's account owner, then ThreadCloud.
 </div>
 
 <div class="callout callout-warn">
@@ -149,8 +155,24 @@ Creating buying orders needs the store's buying access. If the card is missing a
 Those need Merchandising access. The account owner turns it on for you in <a href="/settings/users-roles/">Team access</a>.
 </div>
 
+<div class="callout callout-warn">
+<div class="callout-title">I can't see the Merchandising | Sales floor toggle</div>
+The toggle is for people who can create buying orders. Without that access you have the <strong>Sales floor</strong> desk alone.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">I can't see the Order Book tile</div>
+The Order Book needs the <strong>Sell</strong> or <strong>Receive</strong> switch. Without it, the Sales floor shows <strong>Custom orders</strong> in that slot. Ask the account owner to turn it on in <a href="/settings/users-roles/">Team access</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">I can't see Ready for pickup</div>
+It appears only when the tailor room has finished garments nobody has collected, and only if the store has the Tailoring add-on. A salesperson sees their own clients' garments.
+</div>
+
 ## Next steps
 
 - [Parse & Build](/workflows/build-order/): your first buying order
+- [Order Book](/workflows/order-book/): tell customers, take deposits, mark picked up
 - [Merchandising](/planning/trading/): how the store is selling
 - [Settings and store health](/settings/store-health/)

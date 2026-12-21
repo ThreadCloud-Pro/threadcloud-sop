@@ -9,7 +9,7 @@ description: ThreadCloud terms, screens, and labels translated into plain Englis
 Everything you'll see in ThreadCloud, translated into plain English. Bookmark this page.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a term here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -31,7 +31,7 @@ One product within an order: one model in one colour. Each style has sizes.
 One size of one style. In Shopify, each variant has its own SKU and barcode.
 
 ### SKU
-The unique code for one variant. ThreadCloud generates it, starting with the brand's 3-character code.
+The unique code for one variant. ThreadCloud builds it in one short fixed format: brand code, season, style, colour and size, 11 to 13 characters, with no hyphens. The short length keeps labels and barcodes scanning at the till, and there is no setting to change the layout. SKUs already in Shopify are not changed. The supplier's own style code is kept apart as the **Vendor Ref**.
 
 ### Vendor Ref
 The supplier's own style code, printed on the linesheet. Stored on the Shopify product as the supplier reference. **Never** confuse it with the SKU.
@@ -98,6 +98,12 @@ On [Home](/home/), each open order shows one line on where it stands and one but
 | **Substitute** | Something the supplier sent or offered instead of what you ordered. It never counts as the ordered piece arriving. |
 | **Earmark** | A size held on a reorder for a waiting customer. **Tell** opens a message to them. |
 | **From your suppliers** | The Sales floor list of what suppliers have said. **Seen** clears a row. |
+| **Re-issue PO** | The button on a PO you have already sent and then amended. It sends your revision to the supplier and replaces the link in their inbox. It waits for any change still saving. See [Reorders](/workflows/reorder/). |
+| **Order Book** | See [Order Book](/workflows/order-book/). Every piece ordered for a customer, from reorder earmarks and custom orders. On the desk it opens from Home's Sales floor and sits under Logistics. On the phone it is the **Order Book** row on the Sell tab ("Every customer order: tell, picked up"). **Told**, **Picked up** and deposits are recorded here, and the desk and the phone read the same record. |
+| **Special order** | An order for one customer, in the **Order Book** under the **Special order** chip (the page then reads **Special orders**, with **New special order**). See [Order Book](/workflows/order-book/). |
+| **Told** | You have told the customer their piece is in. **Mark as told** records it without sending anything, and **Send email** marks it too. Once told, the button reads **Tell again**. A text sent from the phone marks it at once. |
+| **Picked up** | The customer has collected it. The row leaves the customer's list in the Order Book. |
+| **Whole hold** | Everything held for one customer on one product, all its sizes. On the phone, **Told** and **Picked up** act on the whole hold, and are offered only once every size has arrived. |
 
 ## Receiving words
 
@@ -115,14 +121,16 @@ On [Home](/home/), each open order shows one line on where it stands and one but
 
 | Word | Meaning |
 |---|---|
-| **Ticket** | One alteration order. It opens when a sale with alterations is rung, and follows the garments until the client collects them. The receipt is its code. |
+| **Ticket** | One alteration order. It opens when a sale with alterations is rung, and follows the garments until the client collects them. The printed **tailoring ticket**, stapled to the hangtag, carries its QR code. |
 | **Ready by** | The date the garment is promised back. A new sale takes the alteration schedule date, or earlier for a close event; one ticket can be changed by hand. See [Tailoring](/workflows/tailoring/#the-alteration-schedule). |
-| **Alteration schedule** | The one store-wide date new alterations are promised for, matching the calendar at the till. Set on the Tailoring board or the phone's Tailor tab. See [Tailoring](/workflows/tailoring/#the-alteration-schedule). |
+| **Alteration schedule** | The one store-wide date new alterations are promised for, matching the calendar at the till. Set with the flip calendar on the Tailoring board, the phone's Tailor tab or the tailor room screen. See [Tailoring](/workflows/tailoring/#the-alteration-schedule). |
 | **Rush** | The client's event, not the alteration schedule, set the ready-by date. |
 | **Complimentary** | An alteration given free on a garment at regular price. It is recorded at its menu price with a 100% discount titled **Complimentary tailoring**. A garment on sale is charged. |
 | **Destination** | A tailor the work goes to, set up in [Settings → Tailoring](/settings/services/#tailoring-settings). **In house** is your own tailor room. **Outside** is a tailor or shoe repairer you send work to. The Tailor tab asks **Who's taking it?** and lists them. |
 | **Outside tailor** | A destination marked **Outside**. They need no account: you scan the order out and back in. |
 | **Redo** | The garment came back wrong. A ready order goes back to the tailor who had it. |
+| **Tailor room** | Where your alteration work is done. Its **Tailor room calendar** (in [Settings → Tailoring](/settings/services/#tailoring-settings)) has **Closed** switches for each weekday and **Days before an event**. See [Tailor room](/workflows/tailor-room/). |
+| **Station** (**Tailor room screen**) | A full-screen page for an iPad on a stand in the tailor room, opened with **Open tailor room screen** at the end of the **Tailor** tab (or at `/m/tailor/station`). The front camera is always on. Hold an order's ticket or receipt up to it and the order shows. A tailor taps their name on a new order, or **Done** on one in work, and a short **Undo** follows. It is there only when the Tailoring module is on. See [Tailor room](/workflows/tailor-room/). |
 
 ## Catalog words
 
@@ -132,6 +140,8 @@ On [Home](/home/), each open order shows one line on where it stands and one but
 | **Store codes** | What your own class codes, knit codes and delivery window codes mean, said once in Settings. |
 | **Catalog profile** | A count of what your Shopify catalog holds. |
 | **Essentials** | The storefront page of pieces the store carries in depth. See [Storefront](/settings/theme/#essentials-page). |
+| **Auto-send** | Approved products go to Shopify by themselves as hidden drafts, so they are there before the box arrives. Review comes first: nothing unapproved is sent. It sends in small batches about every ten minutes. |
+| **Held products** | Approved products that auto-send could not send. The order's Enrich page shows **Not sent to Shopify: [names]** with the reason, and an **Add sizes** button when the cause is no sizes. After repeated failures a product is not tried again until it is fixed. |
 
 ## Push states on Enrich
 
@@ -145,7 +155,7 @@ On [Home](/home/), each open order shows one line on where it stands and one but
 
 | Word | Meaning |
 |---|---|
-| **Sell-through** | Units sold as a share of units sold plus units left. Left means available on hand, so units committed to an open order are not counted twice. On a season it covers every product except STOCK and NOS. |
+| **Sell-through** | What sold as a share of what sold plus what is still here. On a season (the Overview, the Seasons page, the brand rows and the brand page) it is the season's own goods at cost, through the last store-local midnight, and it is one figure everywhere. On a product or in Winston's weekly reads it is counted in units. |
 | **On hand** | Units physically in the store, from the daily count |
 | **Available** | On hand that can still be sold, after units held for open Shopify orders |
 | **Committed** (Stock) | Units held against open Shopify orders |

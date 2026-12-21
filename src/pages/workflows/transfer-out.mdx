@@ -11,7 +11,7 @@ description: Send stock back to a supplier (RTV) with the Returns Counter. Pick 
 Open it from **Logistics** in the ThreadCloud menu: the **Transfer Out** tile. In the new design the page is called **Returns**, and its button reads **New return**.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-11-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -121,6 +121,30 @@ Taking units out by hand in Shopify loses the cost and the record. Always transf
 <div class="callout callout-warn">
 <div class="callout-title">Two people counting the same brand</div>
 A brand has one shared count. If someone else changed it on another device, the counter tells you and throws nothing away. Look at what's there before you start fresh.
+</div>
+
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to enter the RMA or RA number</div>
+Type it as the supplier's reference on the transfer's row in the ledger: <strong>Supplier reference: RMA / credit note</strong>, then <strong>Save reference</strong>. In the new design (<strong>Returns</strong>) open the row's more button, then <strong>RMA or credit note</strong> and <strong>Save reference</strong>. Until it's saved the document reads "Awaiting RMA or credit-note number".
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need the return as a PDF</div>
+Open the document and click <strong>Print RTV</strong> (<strong>Print</strong> in the new design), then choose Save as PDF as the printer. <strong>Export CSV</strong> gives the lines for your books.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Old tag: which size is on it?"</div>
+Older tags carry the style's code, not the size's. Tap the size that is on the garment. The line can't be transferred until you answer.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Transfer out moved fewer units than you counted</div>
+The counter stops at what the whole store holds, but the transfer follows Shopify's available figure at the transfer location. Neither number is wrong. Check the document for what actually moved.
 </div>
 
 ## Next steps

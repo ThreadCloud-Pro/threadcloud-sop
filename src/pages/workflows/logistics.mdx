@@ -9,22 +9,33 @@ description: The back-office desk for shipments in motion. Reprint a product lab
 **Logistics** ("shipments in motion") is the desk for everything that's already been bought: what's on its way, what's landed, and the paperwork that goes with it. Open it from the menu.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-10</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match what you see, the app changed and this page is stale. Tell the team.
 </div>
 
 ## What's on the page
 
-| Part | What it's for |
+In the new design the page is a list of doors under **Do** and **Find**, with a label card below them and the purchase order register at the bottom. Each person sees only the doors their role opens.
+
+| Door | What it's for |
 |---|---|
-| <strong>Reprint a product label</strong> | Print a hang tag for any product in the store. |
-| <strong>Reprint Tags</strong> | Find a received shipment by brand and reprint its tags or its receiving document. |
-| <strong>Receiving Log</strong> | What's due now, what's coming up, and every receiving document. |
-| <strong>Transfer Out</strong> | Send stock back to a supplier. See [Transfer Out](/workflows/transfer-out/). |
-| <strong>MTM Orders</strong> | The custom orders list. |
-| <strong>Purchase orders</strong> | Every PO, sent and unsent, with its supplier link. |
+| **Receiving** (under **Do**) | What's due, what's coming and every receiving document. See [Receiving](/workflows/receiving/). |
+| **Supplier answers** | Every supplier answer waiting on you. See [Supplier confirmations](/workflows/supplier-confirmations/). |
+| **Reorders** | Restock what's selling. See [Reorder](/workflows/reorder/). |
+| **Returns** | Send stock back to a supplier. See [Transfer Out](/workflows/transfer-out/). |
+| **Custom orders** | The custom orders list. See [Custom orders](/workflows/mtm/). |
+| **Customer orders** | The Order Book: every customer waiting on a reorder or a custom order. See [Order Book](/workflows/order-book/). |
+| **Tailoring** | The alterations board. It is hidden when your store has the Tailoring add-on switched off. See [Tailor room](/workflows/tailor-room/). |
+| **Reprint tags** (under **Find**) | Find a received shipment and reprint its tags or its receiving document. |
+| **Purchase orders** | Every PO, with its supplier link. |
+
+The label card (**Print a label**) prints a hang tag for any product in the store.
+
+The classic design lists the same things as tiles named **Reprint a product label**, **Reprint Tags**, **Receiving Log**, **Transfer Out**, **MTM Orders** and **Purchase orders**.
 
 ## Reprint a product label
+
+In the new design this is the **Print a label** card: type or scan in the box ("Scan a barcode or search"), open a product to see its sizes with their stock, set a count with the **One fewer** and **One more** buttons (1 to 100) and click **Print**. Each product also has **Print all in stock**. A scanner's Enter only searches; it never prints by itself. The steps below are the classic card.
 
 For a tag that fell off, got damaged, or was never printed. It works for any product in the store, including ones ThreadCloud didn't buy.
 
@@ -40,9 +51,9 @@ If the browser blocks the print window, click <strong>OPEN LABEL</strong>. More 
 
 ## Receiving log
 
-<strong>Receiving Log</strong> opens the **Receiving log** ("what's landed"). It has four tabs (**Due now**, **Coming up**, **Received** and **Open POs**), and each has its own search box. On a phone, each row stacks as a card.
+<strong>Receiving</strong> (**Receiving Log** in the classic design) opens the **Receiving** page ("what's landed"). It has four tabs (**Due now**, **Coming up**, **Received** and **Open POs**), and each has its own search box. On a phone, each row stacks as a card.
 
-On the Receiving log, <strong>Print received tags</strong> (top right) prints the tags of recent receipts that have not been printed yet, including boxes received on the phone. See <a href="/workflows/labels/#print-received-tags">Print Labels</a>.
+On the Receiving page, <strong>Print tags (N)</strong> (top right; **Print received tags** in the classic design) prints the tags of recent receipts that have not been printed yet, including boxes received on the phone. See <a href="/workflows/labels/#print-received-tags">Print Labels</a>.
 
 The log covers buying orders and reorders. A reorder with the supplier's own PO number (including an open order brought in from another system) is listed and found by that number, and opens the same Receive page it always had. A reorder you are still drafting, with no supplier number, stays off **Due now** and **Coming up**; open it from the **Reorders** list or Home's **Receive reorders**. See <a href="/workflows/receiving/#reorders-on-the-receiving-page-and-the-phone">Receiving</a> and <a href="/workflows/reorder/">Reorder</a>. Imported history never appears here.
 
@@ -56,6 +67,7 @@ When products are on the floor but were never received in ThreadCloud, a card at
 
 - <strong>Doc</strong> reprints the receiving document.
 - <strong>Tags</strong> reprints the shipment's hang tags.
+- In the new design a printer icon on each row opens **Reprint the receiving document** and **Reprint the tags**.
 - Click the row to open the receipt, where you can also correct or reverse it (see <a href="/workflows/receiving/">Receiving</a>).
 
 <strong>Reprint Tags</strong> opens the same log on the Received tab.
@@ -113,6 +125,30 @@ Imported history is never a PO and is not on the register, so nothing is hidden 
 ### Archive an unsent PO
 
 An owner or buyer sees an archive button at the end of a **To send** row (its tooltip reads **Archive: hide from To send**). Use it for a test PO or a dead draft: it leaves **To send** and Home's count of POs not sent. The PO is not deleted. Open **Archived** to find it, marked **Archived** with the date, and click the button on its row (**Unarchive**) to bring it back. A PO that is being amended can't be archived. Archiving does not remove receipts: stock, cost and merchandising figures keep counting what was received on it.
+
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">"The PO doesn't show up"</div>
+Check the right list first. <strong>Purchase orders</strong> at the bottom of this page has <strong>To send</strong>, <strong>Incoming</strong>, <strong>Received</strong> and <strong>Archived</strong> (an archived PO is only under <strong>Archived</strong>). The <strong>Receiving Log</strong> has <strong>Due now</strong>, <strong>Coming up</strong>, <strong>Received</strong> and <strong>Open POs</strong>, and its search takes a brand, order or the supplier's PO number. A reorder you are still drafting is not on <strong>Due now</strong> or <strong>Coming up</strong>, but search finds it. If it is in none of them, the PO was probably never created: get the paperwork from the supplier and create the order.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need the tags or the receiving document for a shipment</div>
+<strong>Reprint Tags</strong> opens the Receiving log on its <strong>Received</strong> tab. Find the shipment by brand, order or doc ref and click <strong>Tags</strong> or <strong>Doc</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A box was counted on the phone but has no tags</div>
+Phone receipts print at the desk. Click <strong>Print tags (N)</strong> on the Receiving page (<strong>Print received tags</strong> in the classic design), tick the receipts and print.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A test or dead PO keeps showing under To send</div>
+An owner or buyer can click the archive button at the end of the row (<strong>Archive: hide from To send</strong>). The PO is not deleted: open <strong>Archived</strong> and use <strong>Unarchive</strong> to bring it back.
+</div>
 
 ## Next steps
 

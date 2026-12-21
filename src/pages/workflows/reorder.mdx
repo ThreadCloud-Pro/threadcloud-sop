@@ -9,7 +9,7 @@ description: Restock what's selling. Find a reorder on the Reorders list, or sta
 Reorder is how you restock something you already carry. You find the product, set how many you want in each size, issue the purchase order, settle what the supplier says they can send, and receive it when it lands. It is a separate order from the original buy, so your numbers stay clean.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-09</div>
+<div class="callout-title">Last verified against the app: 2026-12-20</div>
 If a button name here doesn't match what you see on screen, the app changed and this page is stale. Tell the team.
 </div>
 
@@ -20,7 +20,8 @@ If a button name here doesn't match what you see on screen, the app changed and 
   <li><strong>Find the product</strong>: search for one you carry, or click <strong>Run</strong> on a saved list. ThreadCloud reads the cost from Shopify as you pick.</li>
   <li><strong>Set how many, by size</strong> on the <strong>Pick</strong> tab. Quantities save on their own.</li>
   <li><strong>Issue the PO</strong>: click <strong>Review PO</strong>, then <strong>Issue PO</strong> and pick how it goes out. Or click <strong>Receive without sending</strong> to skip the supplier step.</li>
-  <li><strong>Settle the supplier's answer</strong> on the <strong>Supplier answer</strong> tab.</li>
+  <li><strong>Settle the supplier's answer</strong>, which sits at the top of the <strong>Purchase order</strong> step.</li>
+  <li>Changed the reorder after the PO went out? Click <strong>Re-issue PO</strong> on <strong>Pick</strong>.</li>
   <li><strong>Receive</strong> the box on the <strong>Receive</strong> tab when it arrives.</li>
 </ol>
 
@@ -126,14 +127,15 @@ Where a product has a cost in ThreadCloud but none in Shopify, ThreadCloud tries
 
 ## The reorder's header and tabs
 
-Every reorder page shares one header. It shows the brand and the PO number, a status chip, and a short line such as "Sent Sep 24 · 2 of 8 received" (or "PO not sent"). In the new design the header reads the same as on every order page, with the sent date and the PO number under the brand and the four tabs as a step bar. Under it, four tabs walk the reorder from start to finish. A tick marks a finished step.
+Every reorder page shares one header. It shows the brand and the PO number, a status chip, and a short line such as "Sent Sep 24 · 2 of 8 received" (or "PO not sent"). In the new design the header reads the same as on every order page, with the sent date and the PO number under the brand and the steps as a step bar. Under it, three steps walk the reorder from start to finish. A tick marks a finished step.
 
-| Tab | What it's for | Beside the name |
+| Step | What it's for | Beside the name |
 |---|---|---|
 | <strong>Pick</strong> | Choose products and quantities | How many styles |
-| <strong>PO</strong> | Review and issue the purchase order | **Sent** or **Not sent** |
-| <strong>Supplier answer</strong> | What the supplier can send, and what to do about it | **Waiting**, or the status |
-| <strong>Receive</strong> | Count the box in | Units received of units expected, for example "2 of 8" |
+| <strong>Purchase order</strong> | Review and issue the PO, then read and settle the supplier's answer | **Not sent**, **Waiting**, **Short**, "2 dropped", **Answered** or **Handled** |
+| <strong>Receive</strong> | Count the box in | Units received of units expected, for example "2 of 8" (the step reads **Received** once every unit is in) |
+
+The supplier's answer used to be a fourth tab. It now sits at the top of the **Purchase order** step, above the document it answers, the same as on a buying order. An old link to the Supplier answer tab lands there.
 
 ## Pick: set quantities
 
@@ -185,7 +187,16 @@ The dark bar at the bottom shows the units and the total. Before the PO is issue
 - <strong>Review PO</strong>: the normal path. Opens the PO tab.
 - <strong>Receive without sending</strong>: issues the PO without contacting the supplier and takes you straight to Receive. Use this when you already placed the order by phone.
 
-Once the PO is issued, the bar offers <strong>Purchase order</strong> and <strong>Receive</strong> instead.
+Once the PO is issued, the bar on Pick shows only the totals. The **Purchase order** and **Receive** steps are the tabs in the header.
+
+### A change after the PO went out: Re-issue PO
+
+If you change a sent reorder (a quantity, a cost, a line discount, the order discount, the cancel date, or a product or size added after the send), the supplier's copy is out of date. **Pick** shows a line, "Changed since the PO went to [brand].", with a <strong>Re-issue PO</strong> button.
+
+- Click it. **Re-issue PO** waits for anything still saving, then issues a new copy of the PO from the reorder as it stands and opens the **Purchase order** step, where you send it (**Send to supplier**). The sent document itself is never edited.
+- If a change did not save, it stops and names it, for example "The cost on [product] did not save, so the PO was not re-issued. Change it again, then re-issue."
+- Re-issuing replaces the answer link the supplier holds. The old link tells them to ask you for the current one.
+- Once receiving has started, the line reads "Changed since the PO was sent. Receiving has started, so it can no longer be re-issued." and the button is gone. Use **Accept** to drop what isn't coming (see the supplier's answer, below).
 
 ## PO: issue the purchase order
 
@@ -209,13 +220,17 @@ If the PO cannot be issued, a box titled <strong>Purchase order not issued</stro
 
 If the PO shows "N ordered lines cannot be committed", those products are missing a fact the supplier needs. Click <strong>Edit reorder</strong> to fill it in.
 
-If you open an amendment on an issued reorder, the bar offers <strong>Re-issue PO</strong>. Re-issuing supersedes the link already in the supplier's inbox; the old link tells them to ask you for the current one.
+On a PO that is being re-issued, the bar reads <strong>Re-issue PO</strong> and offers the same three choices (**Re-issue PO &amp; email [brand]**, **Re-issue PO &amp; copy answer link**, **Re-issue PO only**). Re-issuing supersedes the link already in the supplier's inbox; the old link tells them to ask you for the current one.
 
-## Supplier answer: what they can send
+## The supplier's answer: what they can send
 
-When the supplier answers on their link, or you log their confirmation (see <a href="/workflows/supplier-confirmations/">Supplier confirmations</a>), the **Supplier answer** tab shows it line by line.
+When the supplier answers on their link, or you log their confirmation (see <a href="/workflows/supplier-confirmations/">Supplier confirmations</a>), the answer shows at the top of the **Purchase order** step, line by line. It has three states:
 
-The headline says where it stands, for example:
+- **Waiting**: one line, "Waiting on [brand] · Sent Oct 9", until they answer.
+- **Clean**: when the answer needs nothing, one line, "Confirmed with no changes · Answered Oct 9", with **Seen** (**Mark as handled** in the classic design) and a toggle to open the full answer.
+- **Full**: everything below, when something is short, dropped, noted or still to apply.
+
+The headline of a full answer says where it stands, for example:
 
 - "Waiting on [brand]." Nothing back yet.
 - "[brand] confirmed 6 of 8. 2 short." Fewer than you ordered, and it needs your decision.
@@ -224,15 +239,15 @@ The headline says where it stands, for example:
 
 Under it, a bar and a key count what is **confirmed**, **short**, **dropped** and **received**, and a ship date shows when the supplier gave one.
 
-Below the table, the supplier's confirmation, their note, the sizes they can send and any product details to apply sit on the same tab. See <a href="/workflows/supplier-confirmations/">Supplier confirmations</a> for how to work through them.
+Below the table, the supplier's confirmation, their note, the sizes they can send and any product details to apply sit on the same step. See <a href="/workflows/supplier-confirmations/">Supplier confirmations</a> for how to work through them.
 
 The table lists each style with **Ordered**, **Confirmed** ("Not yet" until they answer), **Received**, and what the supplier said about it ("No note" when nothing). A style shows "For [name]" when a customer is earmarked on it.
 
-**Supplier order number**: type the supplier's own number for this order and click <strong>Save</strong>. It shows on the Reorders list and search finds it. If the supplier quoted a different number on an answer, the line under the box says so.
+**Supplier order number**: type the supplier's own number for this order and click <strong>Save</strong>. (The **Supplier order no.** box on Pick's settings row is the same number.) It shows on the Reorders list and search finds it. If the supplier quoted a different number on an answer, the line under the box says so.
 
 ### Accept what they can send
 
-When the supplier has answered every line and some sizes are short, the dark bar at the bottom reads, for example, "6 of 8 confirmed. The 2 short come off this PO." Click <strong>Accept 6, drop 2</strong> (the numbers are yours), or <strong>Keep chasing</strong> to leave your quantities as they are.
+When the supplier has answered every line and some sizes are short, the bar at the bottom of the **Purchase order** step reads, for example, "6 of 8 confirmed. The 2 short come off this PO." Click <strong>Accept 6, drop 2</strong> (the numbers are yours), or <strong>Keep chasing</strong> to leave your quantities as they are.
 
 - The drop is recorded on the reorder. Nothing is resent to the supplier, and the PO they hold doesn't change.
 - Receiving then expects the accepted quantity, not the original one.
@@ -250,10 +265,10 @@ The row of links under the table holds the rest:
 
 <div class="callout callout-info">
 <div class="callout-title">How Tell and Email open</div>
-Tell, Email and Ask again open a new Gmail tab with the message started. ThreadCloud sends nothing itself. A customer with only a phone number opens your phone app instead. A linked Shopify customer opens their card with their current phone and email.
+Tell, Email and Ask again open a new Gmail tab with the message started. ThreadCloud sends nothing itself. A customer with only a phone number opens your phone app instead. A linked Shopify customer opens their card with their current phone and email and an **Email** button. The desk has no text button, because Shopify blocks text-message links in the admin; the TC Retail phone app keeps its **Text**.
 </div>
 
-The header's <strong>Purchase order</strong> button opens the PO. The **…** menu has <strong>Edit quantities</strong> (back to Pick). The full supplier answer, with the confirmation lines, costs and product details, is on the Supplier answer tab itself (see <a href="/workflows/supplier-confirmations/">Supplier confirmations</a>).
+To change quantities, go back to the **Pick** step. The full supplier answer, with the confirmation lines, costs and product details, is on the **Purchase order** step itself (see <a href="/workflows/supplier-confirmations/">Supplier confirmations</a>).
 
 ## Receive: check it in
 
@@ -271,7 +286,7 @@ Suppliers raise prices between buys, so check the invoice cost against each line
   <li><strong>Before the first box</strong>: on the <strong>Pick</strong> tab, type the invoice cost into the line's cost box, in the order's currency. It saves when you click out of the box.</li>
   <li><strong>Receive as normal.</strong> The first receipt freezes each line's cost and locks the rate, and writes the new cost to the product in Shopify. The panel line ends "costs updated in Shopify". If it warns "Shopify kept the old cost", use <strong>Re-push in Enrich to write cost again</strong>.</li>
   <li><strong>Already received at the old cost?</strong> Change the cost box anyway. Because the line is received, it asks for a reason and a document reference. Write the reason, for example "Supplier price increase", and put the invoice number in the reference. The change is kept as a correction with your name and the date. The locked rate does not move.</li>
-  <li><strong>Set the new price.</strong> A new cost does not change the price on the floor by itself, so click <strong>Price went up</strong> on the product (below). Do it before you print the box's tags, so they print the new price.</li>
+  <li><strong>Set the new price.</strong> A new cost does not change the price on the floor by itself, so click <strong>Price went up</strong> on the product (below), which takes the cost and the retail together. Do it before you print the box's tags, so they print the new price.</li>
 </ol>
 
 <div class="callout callout-tip">
@@ -279,22 +294,22 @@ Suppliers raise prices between buys, so check the invoice cost against each line
 Whoever receives the box handles a price increase start to finish: enter the invoice cost, set the new price with <strong>Price went up</strong>, and print the new tags. No sign-off is needed. The invoice cost is the cost. Anyone who can receive a reorder can do all three; viewers cannot.
 </div>
 
-### Price went up: new price and new tags
+### Price went up: new cost, new price and new tags
 
-<strong>Price went up</strong> sits on each product line of a reorder's Receive page, next to <strong>Reprint tags</strong>, and on a product that is already fully received. It sets one new price on every size of the product in Shopify, then prints new tags for the stock you already have. Viewers do not see it.
+<strong>Price went up</strong> sits on each product line of a reorder's Receive page, next to <strong>Reprint tags</strong>, and on a product that is already fully received. It records the new invoice cost, sets one new price on every size of the product in Shopify, then prints new tags for the stock you already have. Viewers do not see it.
 
 <ol class="steps">
-  <li><strong>Check the suggestion.</strong> The dialog names the cost move, for example "Cost up 5.8%, €519.00 (last bought on FW26) to €549.00. The suggestion keeps the same markup." The <strong>New price</strong> box is filled with the current price raised by the same percentage, rounded the way your store rounds prices. Change it to whatever you want to charge.</li>
-  <li><strong>Click Set price in Shopify.</strong> The price goes on every size of the product, in every colour. A line confirms it, for example "CA$1,175.00 is now the price in Shopify on every size."</li>
-  <li><strong>Print the tags.</strong> The dialog lists each size you have in stock across all your locations, with a tag count filled in from Shopify, including units held for orders. Change any count (0 to 100), then click <strong>Print tags</strong>. The tags print the new price. Click <strong>Done</strong> when finished.</li>
+  <li><strong>Check the cost and the retail.</strong> The dialog (a sheet in the new design) reads the product from Shopify. <strong>Cost</strong> shows what it was and a box for the new invoice cost, filled in from the order line, in the line's currency. When a discount applies, a note says "Before the order's N% discount" or "Before this line's N% discount": type the invoice's list cost. <strong>Retail</strong> shows what it was and a suggestion, with a line such as "Your 2.5x markup, rounded the store's way." The suggestion keeps the same markup and follows the cost until you type your own retail. Change either to whatever is right.</li>
+  <li><strong>Click Update cost and price.</strong> The invoice cost goes on the order line (as a recorded correction if the line was already received), and the retail goes on every size of the product, in every colour. A line confirms it, for example "CA$1,175.00 is now the price in Shopify on every size." The dialog writes no Shopify cost itself: when stock is received, Shopify's cost per size becomes the weighted average of what is on hand and the new units.</li>
+  <li><strong>Print the tags.</strong> The next step lists "Tags for the stock on hand", each size you have across all your locations with a tag count filled in from Shopify, including units held for orders. Change any count (0 to 100), then click <strong>Print tags</strong>. The tags print the new price. Click <strong>Done</strong> when finished.</li>
 </ol>
 
 <div class="callout callout-info">
 <div class="callout-title">Sizes on sale</div>
-A size marked down in Shopify keeps its sale price. The new price becomes its "compare at" price instead, so the markdown still shows. Sale sizes get no new tags, because their selling price did not change. If a sale price is already at or above the new price, that size is left alone and named in the dialog.
+A size marked down in Shopify keeps its sale price. The new price becomes its "compare at" price instead, so the markdown still shows ("On sale, kept at their sale price with [price] as compare-at: ..."). Sale sizes get no new tags, because their selling price did not change. If a sale price is already at or above the new price, that size is left alone and named in the dialog.
 </div>
 
-Where the old cost comes from, in this order: the last ThreadCloud order for this product in the same currency, then the cost saved on the product, then Shopify's cost (only before anything on this reorder is received, because receiving writes the new cost there). If none is found, the dialog reads "No earlier cost on file to compare, so there is no suggestion. Type the new price." The box holds the current price for you to change.
+Where the "was" cost comes from: Shopify's cost for a line in your store currency, otherwise the supplier's earlier price in the line's own currency, so an exchange-rate move never reads as a price increase. With none on file the box reads "no cost on file" and there is no suggestion: type the new retail yourself.
 
 If something goes wrong:
 
@@ -323,6 +338,60 @@ A reorder reads **Received** once every unit you expect has arrived against it. 
 - <strong>"Nothing to accept until the supplier has answered every line."</strong>: wait for the rest of the answer, or ask them again.
 - <strong>"Receiving has started. Accept and drop instead."</strong>: a revised PO can't go out once a box is in. Use <strong>Accept</strong> to drop what isn't coming.
 - <strong>Stuck status, or anything else</strong>: see <a href="/runbook/">If something breaks</a>.
+
+## Common roadblocks
+
+These come up again and again on real stores. Each one says what you see and what to do.
+
+<div class="callout callout-warn">
+<div class="callout-title">You need a special order on a product you already carry</div>
+Use a reorder, not a Custom order. <strong>Logistics</strong>, <strong>Reorders</strong>, <strong>New reorder</strong>, and search the product or SKU. On the size grid click <strong>+ customer</strong> under the size, pick or add the customer, and save. The units go on the reorder with their name. If the maker already has the order, click <strong>Receive without sending</strong>; use one reorder per maker. When the box arrives, the Receive page shows "For [name] · [size]" with a <strong>Tell</strong> link. Don't ring a special order up on a placeholder SKU: it can't link the sale to the customer or the supplier order.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to take a deposit and see who is waiting</div>
+Open the <strong>Order Book</strong> (Home's Sales floor, "Every customer order"; see [Order Book](/workflows/order-book/)). A row waiting on a deposit shows <strong>Take deposit</strong>; click it, or open the customer and click <strong>Deposit</strong>. The <strong>Deposit</strong> sheet lets you pick a gift card sold to them in Shopify (<strong>Gift card</strong>) or type an <strong>Amount</strong>, then <strong>Save deposit</strong>. A deposit is per piece.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The customer is not under "Arrived, tell them" yet, though some of their sizes came</div>
+A hold is one customer on one reorder line, across all their sizes. It moves to <strong>Arrived, tell them</strong> only when every unit held for them has been received. With two customers on one size, the units that came go to the first one listed. Receive the rest, and the customer moves up.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Marking a customer told, or picked up, in the Order Book</div>
+Open the customer's row (see [Order Book](/workflows/order-book/)). On the desk, pick **Email** or **Call** under **How to tell them**; there is no text button on the desk. <strong>Send email</strong> also marks them told; <strong>Mark as told</strong> marks it without sending, and <strong>Mark all as told</strong> does a whole group. <strong>Mark as not told</strong> undoes it. A told reorder clears itself when Shopify fulfils the sale, but only when every size held for that customer is in and handed over on that order: 48 fulfilled while their 50 is still to come leaves the row waiting. If nobody rang it up, click <strong>Picked up</strong> (<strong>All N picked up</strong> for several pieces); <strong>Not picked up</strong> puts it back. Picked up rows stay on the list for 30 days.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Re-issue PO stops, or says a change did not save</div>
+After an amendment, <strong>Re-issue PO</strong> waits for any change still saving (a quantity, a cost, a line discount, the order discount, the cancel date, a customer hold or the supplier order number). If one fails, it stops and tells you which, for example <strong>The cost on [product] did not save, so the PO was not re-issued. Change it again, then re-issue.</strong> Make that change again, then re-issue. Re-issuing supersedes the supplier's old link.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">The item code is missing or wrong on the PO</div>
+The PO's <strong>Supplier Ref</strong> column shows the supplier's style reference. Click <strong>Edit product details</strong> on the product, fix <strong>Vendor Ref</strong>, <strong>Article</strong>, <strong>Model code</strong>, <strong>Model name</strong> or <strong>Colour code</strong>, click <strong>Save product details</strong>, then <strong>Back to reorder</strong>. Do it before you issue the PO.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You want to change the reorder's PO number, or the company name at the top</div>
+ThreadCloud makes the PO number (brand code, year, running number) and a reorder has no box to change it. The supplier's own number goes in <strong>Supplier order no.</strong> on the settings row. The name and address at the top of the PO come from your Shopify store's name and billing address: change them in Shopify, then reload the PO.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to delete a reorder, or take one product off it</div>
+For one product, open its menu and click <strong>Remove from this reorder</strong>, then <strong>Remove</strong>. For the whole reorder, open the <strong>...</strong> menu in the header and click <strong>Delete reorder</strong>; it names how many products go and says saved earmarks are lost. If boxes were received, reverse the receipt first (see <a href="/workflows/receiving/#common-roadblocks">Receiving</a>).
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">You need to unreceive a reorder</div>
+A reorder receives on the same Receive page as a buying order. Open the receipt (<strong>Paperwork</strong>, or the <strong>Received</strong> tab of the Receiving log) and click <strong>Reverse</strong>, then <strong>Reverse shipment</strong>. To take back one product or size, use <strong>Correct</strong> instead. See <a href="/workflows/receiving/#common-roadblocks">Receiving</a>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A size isn't on the reorder (a 37 waist)</div>
+Click <strong>+ Size</strong> on the product, type it the way its other sizes are spelled, and click <strong>Add</strong>. Add it before the PO goes out, or re-issue the PO so the supplier sees it.
+</div>
 
 ## Next steps
 
