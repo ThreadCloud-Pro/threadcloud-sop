@@ -275,3 +275,14 @@ kbd {
   vertical-align: 0.1em;
   color: var(--text);
 }
+
+/* ── Picture guides (screenshots at phone width) ─────────────── */
+.guide-steps img,
+.guide-shot {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 10px 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
