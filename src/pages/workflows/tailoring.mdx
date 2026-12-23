@@ -134,7 +134,7 @@ Sales rung before the tailoring record existed may list the alterations together
 
 ## The tailor room
 
-The tailor room moves an order with a scan of the ticket (or the receipt): **Who's taking it?**, then the tailor's name, then a second scan (or **Done**) when the work is finished. It runs on the phone's **Tailor** screen, or on the full-screen **station** on an iPad. Both are on [Tailor room](/workflows/tailor-room/), with every message, **Undo** and **Redo**.
+The tailor room moves an order with a scan of the ticket (or the receipt): **Who's taking it?**, then the tailor's name, then a second scan (or **Done**) when the work is finished. It runs on the phone's **Tailor** screen, or on the full-screen **station** on an iPad. Both are on [Tailor room](/workflows/tailor-room/), with every message, **Undo**, **Change tailor** and **Not finished, put it back**.
 
 ## When the client collects
 
@@ -157,12 +157,12 @@ Pickup is not a tailor room step. Mark the order (or the altered garment's line)
 - Each list shows 50 rows at a time. Tap **Show n more** for the rest.
 - Each row: the client (or the order number when there is no client), then the order number and how many garments (and **with [tailor]** once a tailor has it), then **Ready by** and the date, or **Ready today** / **Ready 2 days** on a ready order. A late order shows a pill such as **1 day late**.
 - **Tap a row** to open the order:
-  - The client and where the order is (**Sold**, **With tailor**, **Out**, **Ready**, **Picked up**).
+  - The client and where the order is (**Sold**, **With tailor**, **Out**, **Ready**, **Picked up**, **Closed**).
   - The order number, which opens the sale in Shopify, and who sold it and when ("Sold Mon, Dec 28 by Sam").
   - **Ready by**, large, with **Change**. **Change** opens a date box with **Save** and **Cancel**. A date set by hand shows **Set by hand** and **Reset to calculated**. A date after the event buffer shows "After the event buffer: the event is Sat, Jan 2." and still saves. The event date shows as "Event, Sat Jan 2".
   - **Being tailored**: each garment and its alterations with the measures ("Shorten sleeves, 1 5/8 in"). A complimentary one says so in grey.
-  - **Where it is**: each step with its time and the tailor, and any ready-by change with who made it. Steps not reached yet are grey.
-  - **Mark picked up**: see below.
+  - **Where it is**: each step with its time and the tailor, and any ready-by change, change of tailor or closing with who made it. Steps not reached yet are grey.
+  - **Mark picked up** and **Close, no work needed**: see below.
 
 ### Mark picked up
 
@@ -172,15 +172,25 @@ A picked-up order reads **Picked up** and the date at the tailor room station. I
 
 Shopify fulfilment still closes only orders already at **Ready**. That is on purpose: garments are often fulfilled at the till during the sale.
 
-Moves to a tailor and back are made by scanning, never on the board. On the board you can change the ready by date and the schedule, and **Mark picked up**. The **Settings** tab holds the tailors and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
+### Cancelled, or no work needed
+
+An order **cancelled** in Shopify leaves the board by itself. A **refund** alone does not close it, because it does not say the work stops: open the order and tap **Close, no work needed**. Use the same button for any order that needs no tailoring after all.
+
+A closed order leaves every tab. Find it with the search box, where it reads **Closed**. Open it to see why, when and who, and tap **Reopen** if it was a mistake: it goes back to where it was. An order already picked up is never closed.
+
+If a garment is with a tailor when its order closes, someone still has to get it back.
+
+Adding or removing an alteration on the order after the sale does not change its ticket. Tell the tailor.
+
+Moves to a tailor and back are made on the phone's **Tailor** screen or the station, never on the board. On the board you can change the ready by date and the schedule, **Mark picked up**, and close or reopen an order. The **Settings** tab holds the tailors and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
 
 ## Who can use it
 
 | What | Needs |
 |---|---|
 | **TC Tailor** on the iPad | POS access |
-| The phone's **Tailor** screen and the station, including **Redo** and **Change** ready by | **Sell** |
-| The **Tailoring** board, an order, **Change** ready by, **Mark picked up**, the schedule | **Sell** or **Receive** |
+| The phone's **Tailor** screen and the station, including **Change tailor**, **Not finished, put it back** and **Change** ready by | **Sell** |
+| The **Tailoring** board, an order, **Change** ready by, **Mark picked up**, **Close, no work needed**, **Reopen**, the schedule | **Sell** or **Receive** |
 | Saving tailors and the calendar | **Store settings** |
 
 Tailoring is an add-on module. A store with it off sees no Tailoring menu, tab, tile menu or tickets, and TC Tailor says **Tailoring isn't set up for this store.** Turning it off never deletes a ticket. See [Team access](/settings/users-roles/#tailoring).
@@ -259,7 +269,17 @@ A second scan within 10 seconds undoes the first (<strong>Undone</strong>). Scan
 
 <div class="callout callout-warn">
 <div class="callout-title">Tapped the wrong tailor</div>
-On the phone, scan the receipt again within 10 seconds to undo, then scan once more and tap the right name. On the station, tap <strong>Undo</strong> within 10 seconds, then scan again. After that, finish the job as it stands, or ask the owner.
+On the station, scan the ticket and tap <strong>Change tailor</strong>, then the right name. On the phone, open the order with <strong>Find an order or change its date</strong> (a scan would mark it done), then do the same. If nobody has started it, tap <strong>Put back to Sold</strong>.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">Marked done before the work was finished</div>
+Scan it again and tap <strong>Not finished, put it back</strong>, on the phone or the station. It goes back to the same tailor.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A cancelled order is still on the board</div>
+A cancellation can be missed if it was made before this was switched on for the store, or within seconds of the sale. Open the order and tap <strong>Close, no work needed</strong>.
 </div>
 
 <div class="callout callout-warn">
@@ -309,7 +329,7 @@ Tailoring is an add-on and is off for this store, or your account doesn't have <
 
 ## Next steps
 
-- [Tailor room](/workflows/tailor-room/): scanning, the station, Undo and Redo
+- [Tailor room](/workflows/tailor-room/): scanning, the station, Undo and changing the tailor
 - [Tailoring settings](/settings/services/#tailoring-settings): tailors, closed days and the event buffer
 - [Alterations and services](/settings/services/): the alteration products at the till
 - [Phone app](/workflows/phone-app/)
