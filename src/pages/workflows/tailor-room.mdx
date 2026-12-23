@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Tailor room
-description: How the tailor room moves an alteration order with a scan, on the phone's Tailor tab or on the full-screen tailor room screen on an iPad. Who is taking it, Done, Undo and Redo.
+description: How the tailor room moves an alteration order with a scan, on the phone's Tailor tab or on the full-screen tailor room screen on an iPad. Who is taking it, Done, Undo, changing the tailor and putting a done order back.
 ---
 
 # Tailor room
@@ -9,7 +9,7 @@ description: How the tailor room moves an alteration order with a scan, on the p
 The tailor room moves an alteration order by scanning its tailoring ticket (or the receipt). One order is one ticket, so one scan moves every garment on it: an order is never split across tailors. There are two screens for it, and they work a little differently.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-23</div>
 Tailoring is an add-on module. If a store has it off, neither screen exists for that store. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team. How an alteration is sold, the schedule and the board are on [Tailoring](/workflows/tailoring/).
 </div>
 
@@ -41,16 +41,19 @@ Before anything is scanned it says **Scan a receipt to move its order**.
 | Just sold | Asks **Who's taking it?**; the name you tap sends it in, or out to an outside tailor | **In to [name]** or **Out to [name]** |
 | With an in-house tailor | Closes the job | **Done. [Salesperson] told.** (just **Done** when the sale has no salesperson) |
 | Out at an outside tailor | Marks it back and closes the job | **Done. [Salesperson] told.** |
-| Already done | Changes nothing | **Done since Dec 20**, with **Redo** |
+| Already done | Changes nothing | **Done since Dec 20**, with **Not finished, put it back** |
 | Already picked up | Changes nothing | **Already picked up** |
-| Cancelled | Changes nothing | **That order was cancelled** |
+| Cancelled, or closed by hand | Changes nothing | **That order was cancelled** or **Closed, no work needed** |
 | No order matches | Changes nothing | **Not found** |
 
 The card shows the order number large, the client, and the garments. A good move has a soft chime; a scan that needs a look has a low tone.
 
 - **Sending out late.** If an outside tailor's usual turnaround lands after the promised day, the move still happens and a line appears: "#1043 jacket, due Dec 21, [Outside tailor] needs 5 days". Only the outside tailors with a turnaround in [Tailoring settings](/settings/services/#tailoring-settings) can trigger it.
 - **Undo:** scan the same receipt again within 10 seconds. The screen says **Undone**, and under a move it reads **Scan again within 10 seconds to undo**. A repeat read in the first 1.5 seconds is the scanner reading twice and is ignored.
-- **Redo:** scan a done order and tap **Redo** for a garment that came back wrong. It goes back to the same tailor: **Back to [name]**.
+- **Not finished, put it back:** scan a done order and tap it, for an order marked done by mistake or a garment that came back wrong. It goes back to the same tailor: **Back to [name]**.
+- **Change tailor:** for the wrong name. Open the order with **Find an order or change its date** (a scan would mark it done), tap **Change tailor**, then the right name: **Now with [name]**.
+- **Put back to Sold:** under **Change tailor**, for an order nobody has started. **Back to Sold. No tailor has it.** The next scan asks **Who's taking it?** again.
+- Each of these can be undone within 10 seconds too, and each shows on the order with who did it and when.
 - **Done names the salesperson.** They find the garment under **Ready for your clients** on the phone's **Sell** tab. ThreadCloud does not message the client: the salesperson calls as usual.
 
 ## The station (iPad)
@@ -82,11 +85,12 @@ What the tailor taps depends on where the order is:
 | The order is | The screen offers |
 |---|---|
 | Just sold | **Who's taking it?** with a button for each tailor, in-house first, then outside ones marked **(outside)**. And **Not this one**. |
-| With a tailor or out | A line such as **With [Tailor] since Tue**, then **Done** and **Not done, close**. |
-| Done, picked up, or cancelled | A note for a few seconds: **Done since Dec 20**, **Picked up Dec 22**, or **That order was cancelled**. Nothing to tap. A picked-up order cannot be offered to a tailor or reopened by a rescan or **Undo** here. |
+| With a tailor or out | A line such as **With [Tailor] since Tue**, then **Done**, **Change tailor** and **Not done, close**. **Change tailor** opens the other names, **Put back to Sold** and **Go back**. |
+| Done | **Done since Dec 20** for 10 seconds, with **Not finished, put it back**. |
+| Picked up, cancelled or closed | A note for a few seconds: **Picked up Dec 22**, **That order was cancelled** or **Closed, no work needed**. Nothing to tap. A picked-up order cannot be offered to a tailor or reopened by a rescan or **Undo** here. |
 | Not an alteration receipt | **Not an alteration receipt**, for a moment. |
 
-After a tap the screen says what happened (**In to [Tailor]**, **Out to [Outside tailor]**, **Done. [Salesperson] told.**) with a large **Undo**. **Undo** is there for 10 seconds. Tap it late and it says **Too late to undo** and changes nothing. A second scan never undoes anything on the station: use **Undo**. Then the screen goes back to the camera on its own. A review left alone for 20 seconds goes back too. **Redo** is not on the station: use the phone's Tailor screen for that.
+After a tap the screen says what happened (**In to [Tailor]**, **Out to [Outside tailor]**, **Done. [Salesperson] told.**) with a large **Undo**. **Undo** is there for 10 seconds. Tap it late and it says **Too late to undo** and changes nothing. A second scan never undoes anything on the station: use **Undo**. Then the screen goes back to the camera on its own. A review left alone for 20 seconds goes back too.
 
 ## Common roadblocks
 
