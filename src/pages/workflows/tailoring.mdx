@@ -9,14 +9,14 @@ description: Track alterations from the sale to pickup. TC Tailor puts the alter
 Tailoring tracks an alteration from the sale to the day the client collects it. The salesperson adds the alterations with **TC Tailor** on the iPad. A **tailoring ticket** prints for the garment. The tailor room scans it in, then scans it done. When the client collects, the order is fulfilled in Shopify as usual.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-23</div>
 Tailoring is an add-on, like Photography. It is switched on or off for the whole store, and a store with it off has no Tailoring menu, tab, tile or tickets. Turning it off never deletes a ticket. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
 ## Quick path
 
 <ol class="steps">
-  <li><strong>At the till</strong>, ring the garment, tap <strong>TC Tailor</strong>, tap the alterations, then <strong>Review</strong> and <strong>Add to sale</strong>. Take payment.</li>
+  <li><strong>At the till</strong>, ring the garment (or add the client, for one they brought back), tap <strong>TC Tailor</strong>, tap the alterations, then <strong>Review</strong> and <strong>Add to sale</strong>. Take payment.</li>
   <li><strong>The tailoring ticket prints by itself</strong> on the screen after the sale. Staple it to the hangtag. The client gets the normal receipt.</li>
   <li><strong>In the tailor room</strong>, hold the ticket (or the receipt) to the camera, then tap the tailor's name. See <a href="/workflows/tailor-room/">Tailor room</a>.</li>
   <li><strong>When the work is done</strong>, scan the ticket again (or tap <strong>Done</strong> on the station). The screen says <strong>Done</strong>.</li>
@@ -29,34 +29,47 @@ The **alteration schedule** date at the top of the **Tailoring** board is the da
 
 **TC Tailor** is a tile on the POS home screen (grey line underneath: **Add alterations to this sale**). To add it: on the POS home screen tap **Add tile**, then **ThreadCloud**, then **TC Tailor**.
 
-1. **Ring the garment first.** TC Tailor works on what is already on the sale.
+1. **Ring the garment**, or for a garment the client brought in, [add the client and leave the sale empty](#a-garment-the-client-brings-in).
 2. **Tap TC Tailor.** The screen is **Alterations**, with the client's name under it, in three columns:
-   - **Left:** the garments on the sale, each as its own tile: a square photo with the brand, the garment's name and its size underneath, and **Complimentary** or **Charged**. A garment you have added alterations to turns green with a check and **1 altered**, **2 altered** and so on; the garment you are working on says **Selected**. Under them, **+ Own garment**.
-   - **Middle:** for the garment you tapped, choose **Trousers**, **Jacket** or **Shirt**, then the alterations, grouped by part: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**. Anything not placed in a part sits under **Other**. Tap an alteration to add it and its **Details** box opens right away, so you can type the measure. Tap it again to take it off.
-   - **Right:** each chosen alteration with its price (or **Complimentary**) and **Details** (the measure, for example "1 5/8 in", with quick taps for eighths). Under them, **Ready by**, **Change**, **Add an event date**, the **Charged** total.
-3. **Tap Review** (the button reads **Review 3 alterations**, or **Review 1 alteration**). It lists each alteration with its garment, its details and its price, the **Charged** total and **Ready by** with the date (tap it to go back and change it). Then **Add to sale**. TC Tailor adds one line per alteration, with the quantity when two garments get the same alteration, and a line discount titled **Complimentary tailoring** on the complimentary ones. The toast says **Alterations added to the sale**.
+   - **Left:** the garments on the sale, each as its own tile: a square photo with the brand, the garment's name and its size underneath, and **Complimentary** or **Charged**. A garment you have added alterations to turns green with a check and **1 altered**, **2 altered** and so on; the garment you are working on says **Selected**. Under them, **+ Bought before** and **+ Own garment**.
+   - **Middle:** for the garment you tapped, choose **Trousers**, **Jacket** or **Shirt**, then the alterations, grouped by part: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**. Anything not placed in a part sits under **Other**. Tap an alteration to add it: it gets a check mark and its details open on the right. Tap it again to take it off.
+   - **Right:** the **Charged** total and the blue **Review** button at the top, then each chosen alteration with its price (or **Complimentary**) and its details, then **Ready by**, **Change** and **Add an event date**.
+   - **Details:** type the whole number in **Inches**, tap the fraction (tap it again to take it off), and put anything else in **Custom note**. **Ticket says** shows exactly what will print, for example "1 5/8 in, cuff". To open the details again later, tap the grey line under the alteration.
+3. **Tap Review** (the button reads **Review 3 alterations**, or **Review 1 alteration**). It lists each alteration with its garment, its details and its price, the **Charged** total and **Ready by** with the date. **Change something** goes back. Then tap **Add to sale**. TC Tailor adds one line per alteration, with the quantity when two garments get the same alteration, and a line discount titled **Complimentary tailoring** on the complimentary ones. The toast says **Alterations added to the sale**.
 4. Take payment. The tailoring ticket prints by itself on the screen after the sale (see [The tailoring ticket](#the-tailoring-ticket)). Give the client the normal receipt.
 
-The two action buttons, **Review** and **Add to sale**, sit in the page bar at the top, so they are always on screen.
+Each screen has one blue button, the next step, at the top of the right side. Anything you have picked shows a check mark.
 
 The client's receipt shows each alteration as a plain line with **Ready by** and the date. The measures and which garment each alteration belongs to are on the tailoring ticket.
 
 When two identical garments are on one line with a quantity of 2, TC Tailor lists them as "(1 of 2)" and "(2 of 2)" so each can be hemmed and measured on its own.
 
-### The client's own garment
+### A garment the client brings in
 
-For a garment the client brought in (not bought today):
+**Add the client to the sale first.** The garment is kept under their name. Without a client, TC Tailor says **Add the client to the sale first**.
 
-1. **Add the client to the sale first.** Their own garment is kept under their name, so TC Tailor needs one. Without one it says **Add the customer to the sale first. Their own garment is kept under their name.**
-2. Tap **+ Own garment** (or, on an empty sale, **Customer's own garment**).
-3. Choose **Trousers**, **Jacket** or **Shirt**, type what it is in **Describe the garment** (for example "Navy Boss blazer"), and tap **Start**. **Back** returns without adding it.
-4. Choose the alterations as above. Every alteration on a client's own garment is charged.
+**They bought it here.** With nothing else on the sale, open **TC Tailor**: it lists everything the client bought here, newest first, each marked **Regular price, complimentary** or **Bought on sale, charged**. Tap the garment, then choose the alterations. **Show older** goes further back. If the sale already has garments on it, tap **+ Bought before** for the same list. Returned items are left out.
+
+**Someone else bought it here** (a gift, or on a partner's name). Tap **Bought here by someone else**, type the buyer's name or the order number on the receipt, and tap **Find it**. Tap the garment. The ticket stays under the client on this sale.
+
+**It isn't in either list, or it was bought elsewhere:**
+
+1. Tap **Customer's own garment** (or **+ Own garment**).
+2. Choose **Trousers**, **Jacket** or **Shirt**, and type what it is in **Describe the garment** (for example "Navy Boss blazer").
+3. Say where it was bought: **Bought elsewhere**, **Here, regular price** or **Here, on sale**.
+4. Tap **Choose alterations**.
 
 ### Complimentary or charged
 
-A garment bought here at its regular price gets complimentary tailoring. A garment on sale is charged.
+| The garment | Tailoring |
+|---|---|
+| Bought here at regular price, today or any time before | Complimentary, with no time limit |
+| Bought here on sale | Charged, at the **Here** price |
+| Bought elsewhere | Charged, at the **Elsewhere** price |
 
-- **On sale** means the product's compare-at price is above its price, as Shopify shows a sale.
+- **On sale today** means the product's compare-at price is above its price, as Shopify shows a sale.
+- **A past purchase** is priced by the day it was bought, not today's price tag. It counts as on sale when the item sold here for more before that day, or is marked down now from more than the client paid. With no sign of a sale, it is complimentary.
+- **If a past purchase's price looks wrong**, tap **Charge it** or **Make it complimentary** above the alterations.
 - A discount code typed at the till does not make a garment "on sale".
 - A complimentary alteration goes on the sale at its menu price with a line discount titled **Complimentary tailoring** (100% when every garment getting it is complimentary), never as a $0 line, so the value given is recorded.
 
@@ -175,13 +188,23 @@ Tailoring is an add-on module. A store with it off sees no Tailoring menu, tab, 
 ## When something sticks
 
 <div class="callout callout-warn">
-<div class="callout-title">Start is grey on Customer's own garment</div>
-The sale has no client. Add the client to the sale, reopen <strong>TC Tailor</strong>, then choose <strong>Trousers</strong>, <strong>Jacket</strong> or <strong>Shirt</strong> and describe the garment. <strong>Start</strong> needs all three.
+<div class="callout-title">Choose alterations is grey on Customer's own garment</div>
+Choose <strong>Trousers</strong>, <strong>Jacket</strong> or <strong>Shirt</strong> and describe the garment. It needs both.
 </div>
 
 <div class="callout callout-warn">
-<div class="callout-title">TC Tailor says "Nothing on the sale yet"</div>
-Ring the garment first, then open <strong>TC Tailor</strong>. For a garment the client brought in, tap <strong>Customer's own garment</strong>.
+<div class="callout-title">TC Tailor says "Add the client to the sale first"</div>
+Tap <strong>Back to the sale</strong>, add the client, then open <strong>TC Tailor</strong> again. If the client is buying the garment today, ring it first instead.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">"Purchases could not be loaded."</div>
+Tap <strong>Try again</strong>. If it keeps failing, use <strong>Customer's own garment</strong> and say it was bought here.
+</div>
+
+<div class="callout callout-warn">
+<div class="callout-title">A past purchase isn't in the client's list</div>
+It may be on someone else's name: tap <strong>Bought here by someone else</strong>. A returned item or a cancelled order never shows. Otherwise use <strong>Customer's own garment</strong> and say it was bought here.
 </div>
 
 <div class="callout callout-warn">
