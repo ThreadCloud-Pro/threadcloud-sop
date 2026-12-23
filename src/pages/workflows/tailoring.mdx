@@ -33,7 +33,7 @@ The **alteration schedule** date at the top of the **Tailoring** board is the da
 2. **Tap TC Tailor.** The screen is **Alterations**, with the client's name under it, in three columns:
    - **Left:** the garments on the sale, each as its own tile: a square photo with the brand, the garment's name and its size underneath, and **Complimentary** or **Charged**. A garment you have added alterations to turns green with a check and **1 altered**, **2 altered** and so on; the garment you are working on says **Selected**. Under them, **+ Bought before** and **+ Own garment**.
    - **Middle:** for the garment you tapped, choose **Trousers**, **Jacket** or **Shirt**, then the alterations, grouped by part: trousers by **Waist**, **Seat and stride**, **Legs** and **Hem**; jackets by **Collar and shoulders**, **Body**, **Sleeves** and **Length**; shirts by **Sleeves**, **Body** and **Length**. Anything not placed in a part sits under **Other**. Tap an alteration to add it: it gets a check mark and its details open on the right. Tap it again to take it off.
-   - **Right:** the **Charged** total and the blue **Review** button at the top, then each chosen alteration with its price (or **Complimentary**) and its details, then **Ready by**, **Change** and **Add an event date**.
+   - **Right:** the **Charged** total and the blue **Review** button at the top, then each chosen alteration with its price (or **Complimentary**) and its details, then **Ready by** and **Pickup date**.
    - **Details:** type the whole number in **Inches**, tap the fraction (tap it again to take it off), and put anything else in **Custom note**. **Ticket says** shows exactly what will print, for example "1 5/8 in, cuff". To open the details again later, tap the grey line under the alteration.
 3. **Tap Review** (the button reads **Review 3 alterations**, or **Review 1 alteration**). It lists each alteration with its garment, its details and its price, the **Charged** total and **Ready by** with the date. **Change something** goes back. Then tap **Add to sale**. TC Tailor adds one line per alteration, with the quantity when two garments get the same alteration, and a line discount titled **Complimentary tailoring** on the complimentary ones. The toast says **Alterations added to the sale**.
 4. Take payment. The tailoring ticket prints by itself on the screen after the sale (see [The tailoring ticket](#the-tailoring-ticket)). Give the client the normal receipt.
@@ -73,12 +73,24 @@ When two identical garments are on one line with a quantity of 2, TC Tailor list
 - A discount code typed at the till does not make a garment "on sale".
 - A complimentary alteration goes on the sale at its menu price with a line discount titled **Complimentary tailoring** (100% when every garment getting it is complimentary), never as a $0 line, so the value given is recorded.
 
-### Ready by and the event date
+### Ready by and the pickup date
 
-**Ready by** is filled in for you from the alteration schedule (below). You only touch it if this sale needs a different date:
+**Ready by** is filled in for you from the alteration schedule (below). If the client needs the garment on a particular day, ask when they will pick it up:
 
-- **Change** opens the iPad's date picker. The date you pick is the one promised for this sale.
-- **Add an event date** opens the date picker for the client's event (a wedding, say). The button then reads **Event** and the date. If the event is close, ready by moves earlier so the garment is ready a week before it (the buffer is set in [Settings → Tailoring](/settings/services/#tailoring-settings)). That makes it a **rush**, and **Ready by** reads "Thu, Jan 14, rush".
+1. Tap **Pickup date** and choose the day.
+2. **Ready by** becomes that day, earlier or later than the schedule. If the store is closed that day, it moves to the open day before.
+
+- A pickup date earlier than the schedule is a **rush**: **Ready by** reads "Thu, Jan 14, rush".
+- For a wedding or another event, choose the day the client collects, not the day of the event. Leave time for a last fitting.
+- No pickup date is needed for an ordinary sale. Leave it alone and the schedule stands.
+
+### An exchange
+
+Shopify does not let TC Tailor see a sale while a return or exchange is open, so it cannot add tailoring to it.
+
+1. Complete the exchange.
+2. Start a new sale with the same client.
+3. Open **TC Tailor** and tap the new garment in the list of what they bought. If it isn't there, use **Customer's own garment** and say it was bought here.
 
 ### Change the date after the sale
 
@@ -91,6 +103,15 @@ A salesperson can do this on the phone, in **TC Retail**:
 
 Looking an order up never moves it. Only open orders are found, and the date can be today or later. On the desk, open the order on the **Tailoring** board and use **Change** there. Either way the ticket keeps who changed it.
 
+### Add a note after the sale
+
+Add or change a note for the tailor at any time:
+
+- **On the phone:** open the order in **TC Retail** (**Tailor**, then **Find an order or change its date**) and tap **Add a note** or **Change note**.
+- **On the desk:** open the order on the **Tailoring** board and use the same button.
+
+An order has one note. The tailor sees it in the tailor room at once, and it prints on the ticket. A ticket already printed keeps what it had: print it again if the tailor works from paper.
+
 ## The alteration schedule
 
 The alteration schedule is one date for the whole store: the date the tailor room can promise new work for. It matches the brass **Alteration schedule** calendar at the till.
@@ -100,7 +121,7 @@ The alteration schedule is one date for the whole store: the date the tailor roo
 - The year shows only when the date is more than 180 days away.
 - A closed day rolls forward to the next open day. It never goes earlier than the next open day after today.
 - Under it: who set it and when (**Set by Sam, 2:46 pm**, or **Set by Sam, Dec 18** after the day), and how much is already promised (**14 garments due by Thu, Jan 14**).
-- **Every new sale** takes this date as its ready by. An event that comes sooner pulls it earlier. A date changed on one ticket stays as set.
+- **Every new sale** takes this date as its ready by. A **pickup date** chosen at the till replaces it for that sale. A date changed on one ticket stays as set.
 - Changing the schedule **never moves a ticket already sold**.
 - If nobody moves it and the date passes, new sales get the next open day and the board says **Set the alteration schedule**. It never promises today, a past day or a closed day. The first tap on a dial then sets the date the board was showing.
 
@@ -123,12 +144,25 @@ The tailoring ticket is stapled to the hangtag. It prints on the POS receipt pri
 
 - The client, with the LAST name large, then the first name.
 - A QR code.
+- **Whether it is paid**, in a bar under the name (see [Paid or not](#paid-or-not)).
 - **READY BY**, with the weekday, day and month in boxes.
+- The note for the tailor, when there is one.
 - The piece count.
 - Each garment in its own section: brand, name, size and colour, "2 x" when there are two of the same, and its SKU in small type. A client's own garment shows its description and no SKU.
 - Under each garment, each alteration with its measure. A measure nobody entered prints a line to write on.
 
 Sales rung before the tailoring record existed may list the alterations together under **Alterations**, because POS merged them. New sales don't.
+
+### Paid or not
+
+| On the ticket | What it means |
+|---|---|
+| **NOT PAID**, white on black, with **Collect** and the amount | Nothing has been paid |
+| **BALANCE DUE**, white on black, with **Collect** and the amount | A deposit was paid |
+| **✓ PAID**, in a plain outline | Nothing to collect |
+| No bar | Shopify could not say, for example after a refund. Check the order in Shopify |
+
+**The ticket shows what was owed when it printed.** For what is owed now, point the phone's own camera app at the QR and open the link, or open the order on the **Tailoring** board. Both ask Shopify each time. Don't use the camera inside the **Tailor** screen just to check: a scan there moves the order. The tailor room station does not show payment.
 
 **The QR is a link.** Any phone camera opens the order in TC Retail. Opening it only shows the order. Nothing moves until someone taps.
 
@@ -137,6 +171,8 @@ Sales rung before the tailoring record existed may list the alterations together
 The tailor room moves an order with a scan of the ticket (or the receipt): **Who's taking it?**, then the tailor's name, then a second scan (or **Done**) when the work is finished. It runs on the phone's **Tailor** screen, or on the full-screen **station** on an iPad. Both are on [Tailor room](/workflows/tailor-room/), with every message, **Undo**, **Change tailor** and **Not finished, put it back**.
 
 ## When the client collects
+
+**Check whether it is paid.** Open the order on the **Tailoring** board, or point the phone's own camera app at the ticket's QR: a black bar shows what to collect.
 
 Pickup is not a tailor room step. Mark the order (or the altered garment's line) fulfilled in Shopify, as you do today. Once the altered garments are fulfilled, the order moves to **Done**. If the client collected garments that were never scanned through, use **Mark picked up** on the order (see [The Tailoring board](#the-tailoring-board)). Tailoring never messages the client: the salesperson sees it ready and calls as usual.
 
@@ -159,14 +195,16 @@ Pickup is not a tailor room step. Mark the order (or the altered garment's line)
 - **Tap a row** to open the order:
   - The client and where the order is (**Sold**, **With tailor**, **Out**, **Ready**, **Picked up**, **Closed**).
   - The order number, which opens the sale in Shopify, and who sold it and when ("Sold Mon, Dec 28 by Sam").
-  - **Ready by**, large, with **Change**. **Change** opens a date box with **Save** and **Cancel**. A date set by hand shows **Set by hand** and **Reset to calculated**. A date after the event buffer shows "After the event buffer: the event is Sat, Jan 2." and still saves. The event date shows as "Event, Sat Jan 2".
+  - **Ready by**, large, with **Change**. **Change** opens a date box with **Save** and **Cancel**. A date set by hand shows **Set by hand** and **Reset to calculated**. When ready by is another day than the pickup date chosen at the sale, the order says so: "Pickup agreed at the sale: Wed, Dec 30". Orders sold before December 23, 2026 may show an event date instead.
+  - **What is owed now**: a black bar such as **Balance due, collect $745**, or **✓ Paid**.
+  - The note for the tailor, with **Add a note** or **Change note**.
   - **Being tailored**: each garment and its alterations with the measures ("Shorten sleeves, 1 5/8 in"). A complimentary one says so in grey.
   - **Where it is**: each step with its time and the tailor, and any ready-by change, change of tailor or closing with who made it. Steps not reached yet are grey.
   - **Mark picked up** and **Close, no work needed**: see below.
 
 ### Mark picked up
 
-**Mark picked up** closes the order at any stage. Use it for a client who collected garments that were never scanned through. The order moves to **Done**. If you tapped it by mistake, **Undo** is right there.
+**Mark picked up** closes the order at any stage. Use it for a client who collected garments that were never scanned through. If money is still owed, the first tap shows the amount and the button becomes **Mark picked up anyway**. The order moves to **Done**. If you tapped it by mistake, **Undo** is right there.
 
 A picked-up order reads **Picked up** and the date at the tailor room station. It cannot be offered to a tailor, and a rescan or **Undo** there will not reopen it.
 
@@ -204,7 +242,7 @@ Choose <strong>Trousers</strong>, <strong>Jacket</strong> or <strong>Shirt</stro
 
 <div class="callout callout-warn">
 <div class="callout-title">TC Tailor says "Add the client to the sale first"</div>
-Tap <strong>Back to the sale</strong>, add the client, then open <strong>TC Tailor</strong> again. If the client is buying the garment today, ring it first instead.
+Tap <strong>Back to the sale</strong>, add the client, then open <strong>TC Tailor</strong> again. If the client is buying the garment today, ring it first instead. If the client is already there, you are in an exchange: see <a href="#an-exchange">An exchange</a>.
 </div>
 
 <div class="callout callout-warn">
@@ -219,7 +257,7 @@ It may be on someone else's name: tap <strong>Bought here by someone else</stron
 
 <div class="callout callout-warn">
 <div class="callout-title">"This sale can't be changed right now."</div>
-POS reports the sale as not editable. Close TC Tailor, make sure the sale is still open on the till, and try again.
+POS reports the sale as not editable. Close TC Tailor, make sure the sale is still open on the till, and try again. In a return or exchange, see <a href="#an-exchange">An exchange</a>.
 </div>
 
 <div class="callout callout-warn">
@@ -249,7 +287,7 @@ Tap <strong>Try again</strong> before closing. Closing loses the unfinished part
 
 <div class="callout callout-warn">
 <div class="callout-title">The ready by date on the sale is wrong</div>
-Check the alteration schedule on the <strong>Tailoring</strong> board: it sets every new sale. If only this sale is different, use <strong>Change</strong> in TC Tailor, or change it after the sale (see <a href="#change-the-date-after-the-sale">Change the date after the sale</a>).
+Check the alteration schedule on the <strong>Tailoring</strong> board: it sets every new sale. If only this sale is different, use <strong>Pickup date</strong> in TC Tailor, or change it after the sale (see <a href="#change-the-date-after-the-sale">Change the date after the sale</a>).
 </div>
 
 <div class="callout callout-warn">
@@ -298,6 +336,11 @@ The TC Tailor sections are off in POS. A manager goes to Shopify admin, <strong>
 </div>
 
 <div class="callout callout-warn">
+<div class="callout-title">The ticket says NOT PAID but the client paid</div>
+The ticket is from before the payment. Point the phone's own camera app at the QR to see what is owed now, and print the ticket again. If the phone also says it is owed, check the order in Shopify.
+</div>
+
+<div class="callout callout-warn">
 <div class="callout-title">The ticket didn't print after the sale</div>
 Reprint it: open the order in POS and tap <strong>Print tailoring ticket</strong>, or open <strong>TC Tailor</strong> with nothing on the sale and tap <strong>Print a tailoring ticket</strong>. Check the receipt printer is on and connected.
 </div>
@@ -330,7 +373,7 @@ Tailoring is an add-on and is off for this store, or your account doesn't have <
 ## Next steps
 
 - [Tailor room](/workflows/tailor-room/): scanning, the station, Undo and changing the tailor
-- [Tailoring settings](/settings/services/#tailoring-settings): tailors, closed days and the event buffer
+- [Tailoring settings](/settings/services/#tailoring-settings): tailors and closed days
 - [Alterations and services](/settings/services/): the alteration products at the till
 - [Phone app](/workflows/phone-app/)
 - [Home](/home/): Ready for pickup
