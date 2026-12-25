@@ -9,7 +9,7 @@ description: How to set up alterations, repairs and other services as Shopify pr
 An alteration, a repair or a deposit is something you charge for at the till, not stock you buy. ThreadCloud does not create these. You make them once in Shopify, and ThreadCloud recognises them and keeps them out of buying, review and photography.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-20</div>
+<div class="callout-title">Last verified against the app: 2026-12-25</div>
 If a label here doesn't match the app, it changed and this page is stale. Tell the team.
 </div>
 
@@ -85,7 +85,7 @@ Change the variant prices in Shopify. ThreadCloud holds no price for a service, 
 
 ## Tailoring settings
 
-**Settings → Tailoring** (also listed under **Store & team**) is where ThreadCloud learns who does the alterations and when the tailor room is closed. It feeds the **Tailor** tab. The ready-by date comes from the alteration schedule on the **Tailoring** board, not from here. See [Tailoring](/workflows/tailoring/) for how a ticket works. It holds two things. The alteration products and their prices stay in Shopify, as above.
+**Settings → Tailoring** (also listed under **Store & team**) is where ThreadCloud learns who does the alterations, how you charge for them, where each one shows on the till, and when the tailor room is closed. It feeds the **Tailor** tab. The ready-by date comes from the alteration schedule on the **Tailoring** board, not from here. See [Tailoring](/workflows/tailoring/) for how a ticket works. The alteration products and their prices stay in Shopify, as above.
 
 It is also the **Settings** tab of the **Tailoring** page in the left menu.
 
@@ -102,9 +102,31 @@ The **Tailors** list has one row per tailor, with a second line such as **In hou
 
 A tailor is never deleted, because past scans point at it. **Mark inactive** takes the name off the Tailor tab and keeps the history. A list with none reads **No tailors yet**.
 
+### How you charge
+
+| Setting | Choices |
+|---|---|
+| **Bought here at regular price** | **Free**, **% off** or **Charged**. Starts as **Free**. |
+| **Bought here on sale** | **Free**, **% off** or **Charged**. Starts as **Charged**. |
+| **Alter garments bought elsewhere** | On: they are charged at your **Elsewhere** price. Off: the till does not offer them. Starts on. |
+
+**% off** shows a box for the percentage, a whole number from 1 to 99, taken off the **Here** price. Click **Save**. TC Tailor uses the new rules the next time it is opened. Sales already made do not change.
+
+### Alterations menu
+
+This row counts your alterations in Shopify and says how many need a place. One with no place still works: TC Tailor shows it under **Other**.
+
+<ol class="steps">
+  <li>Click the row. Each alteration shows with its prices, the ones with no place first. A missing <strong>Here</strong> or <strong>Elsewhere</strong> price is named.</li>
+  <li>Pick where each one belongs, for example <strong>Trousers: hem</strong>.</li>
+  <li>Click <strong>Save</strong>.</li>
+</ol>
+
+If it reads **No alterations yet**, make them in Shopify first (see [Create a service in Shopify](#create-a-service-in-shopify)). For TC Tailor the **Product type** must be **Alterations**; the tag alone is not enough.
+
 ### Tailor room calendar
 
 - **Closed Sunday** to **Closed Saturday**: a switch for each weekday. Sunday starts closed. Closed days are skipped when ThreadCloud counts open days.
 - **Closed date**: pick a day (a holiday, say) and click **Add date**. **Remove** takes one off. Dates show in the list, oldest first.
 
-Click **Save** to keep the calendar changes. Changes to a tailor save when you save the sheet. Anyone with **Store settings** or **Buy** can open this page. Saving needs **Store settings** (see [Team access](/settings/users-roles/#tailoring)).
+Click **Save** to keep the calendar changes. Each section has its own **Save**. Changes to a tailor save when you save the sheet. Anyone with **Store settings** or **Buy** can open this page. Saving needs **Store settings** (see [Team access](/settings/users-roles/#tailoring)).
