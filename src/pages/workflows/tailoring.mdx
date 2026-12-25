@@ -115,6 +115,18 @@ Add or change a note for the tailor at any time:
 
 An order has one note. The tailor sees it in the tailor room at once, and it prints on the ticket. A ticket already printed keeps what it had: print it again if the tailor works from paper.
 
+### Change an alteration after the sale
+
+For a wrong tap (a plain hem that should be a cuff) or a wrong measure, on an order that is already paid:
+
+1. Open the order. **On the desk**, tap **Change** beside the alteration. **On the phone**, find the order in **Tailor**, tap **Change** next to **Alterations**, then the one to change.
+2. Pick the right **Alteration** for that garment, or only correct the **Measurement**. The line under it says what the change costs, for example **Collect $10 more at the till, as a custom sale.** or **Refund $10 at the till.** If the store gives part off, the difference allows for it. If someone took money off by hand at the till, it shows no amount and says to check the receipt.
+3. Tap **Save change**.
+4. **Print the ticket again** and swap it on the hangtag. The new one shows the new work. The tailor room sees it at once.
+5. **Settle the difference at the till.** Ring extra as a **custom sale**, never as an alteration: that would open a second order. ThreadCloud doesn't change the paid order or check that the difference was settled.
+
+A complimentary alteration stays complimentary, so there is nothing to settle. The order keeps **Changed from Plain hem, $10 more**, with who changed it and when. **Change** is there until the work is done. After that, tap **Not finished, put it back** in the tailor room first.
+
 ## The alteration schedule
 
 The alteration schedule is one date for the whole store: the date the tailor room can promise new work for. It matches the brass **Alteration schedule** calendar at the till.
@@ -189,7 +201,7 @@ Pickup is not a tailor room step. Mark the order (or the altered garment's line)
 **Board** starts with the **Alteration schedule** (above). Under it the open alteration orders are in tabs: **Sold**, **With tailor**, **Out**, **Ready** and **Done**. The count sits above each list. An empty list says so, for example **Nothing waiting for a tailor**.
 
 - **Search.** One box above the tabs finds any order ever, including one picked up long ago. It searches by client name or order number only. While you search, the tabs step aside and each result shows its stage.
-- **Late.** The late box stays above the tabs. When anything is late it is headed **2 late** and lists each one, for example "#1043 Client is 1 day late", with a button that fits where it is: **Send to a tailor**, **Check with [Tailor]** or **Chase [Outside tailor]**.
+- **Late.** The late box stays above the tabs. When anything is late it is headed **2 late** and lists each one, for example "#1043 Client is 1 day late", with a button that fits where it is: **Send to a tailor**, **Check with [Tailor]** or **Chase [Outside tailor]**. The button opens the order.
 - **Ready** lists the order that has waited longest first. An amber pill on the order and an amber count on the **Ready** tab mean it has waited 7 days or more since it was ready.
 - **Out** is the list for outside tailors.
 - **Done** lists pickups from the last 90 days, newest first. For an older one, use the search box.
@@ -200,10 +212,11 @@ Pickup is not a tailor room step. Mark the order (or the altered garment's line)
   - The order number, which opens the sale in Shopify, and who sold it and when ("Sold Mon, Dec 28 by Sam").
   - **Ready by**, large, with **Change**. **Change** opens a date box with **Save** and **Cancel**. A date set by hand shows **Set by hand** and **Reset to calculated**. When ready by is another day than the pickup date chosen at the sale, the order says so: "Pickup agreed at the sale: Wed, Dec 30". Orders sold before December 23, 2026 may show an event date instead.
   - **What is owed now**: a black bar such as **Balance due, collect $745**, or **✓ Paid**.
+  - **The next step**, as big buttons: **Who's taking it?** with the tailors' names on a sold order, **Tailoring done** and **Change tailor** on one in work, **Mark picked up** on a ready one.
   - The note for the tailor, with **Add a note** or **Change note**.
-  - **Being tailored**: each garment and its alterations with the measures ("Shorten sleeves, 1 5/8 in"). A complimentary one says so in grey.
-  - **Where it is**: each step with its time and the tailor, and any ready-by change, change of tailor or closing with who made it. Steps not reached yet are grey.
-  - **Mark picked up** and **Close, no work needed**: see below.
+  - **Being tailored**: each garment and its alterations with the measures ("Shorten sleeves, 1 5/8 in"). A complimentary one says so in grey. **Change** beside each one corrects it until the work is done (see [Change an alteration after the sale](#change-an-alteration-after-the-sale)).
+  - **Where it is**: each step with its time and the tailor, and any change to the ready by date, the tailor or an alteration, or closing, with who made it. Steps not reached yet are grey.
+  - **Close, no work needed**, at the foot: see below.
 
 ### Mark picked up
 
@@ -223,7 +236,7 @@ If a garment is with a tailor when its order closes, someone still has to get it
 
 Adding or removing an alteration on the order after the sale does not change its ticket. Tell the tailor.
 
-Moves to a tailor and back are made on the phone's **Tailor** screen or the station, never on the board. On the board you can change the ready by date and the schedule, **Mark picked up**, and close or reopen an order. The **Settings** tab holds the tailors, how you charge, the alterations menu and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
+The desk can move an order too: open it and tap the tailor's name, **Tailoring done** or **Change tailor**. Putting a done order back is still made on the phone's **Tailor** screen or the station. The **Settings** tab holds the tailors, how you charge, the alterations menu and the tailor room calendar, the same as [Settings → Tailoring](/settings/services/#tailoring-settings).
 
 ## Who can use it
 
@@ -309,6 +322,11 @@ A second scan within 10 seconds undoes the first (<strong>Undone</strong>). Scan
 </div>
 
 <div class="callout callout-warn">
+<div class="callout-title">The wrong alteration was sold</div>
+Before payment, remove it in <strong>TC Tailor</strong> and add the right one. After payment, see <a href="#change-an-alteration-after-the-sale">Change an alteration after the sale</a>.
+</div>
+
+<div class="callout callout-warn">
 <div class="callout-title">Tapped the wrong tailor</div>
 On the station, scan the ticket and tap <strong>Change tailor</strong>, then the right name. On the phone, open the order with <strong>Find</strong> (a scan would mark it done), then do the same. If nobody has started it, tap <strong>Put back to Sold</strong>.
 </div>
@@ -355,7 +373,7 @@ The sale was rung before the tailoring record existed, so POS merged the alterat
 
 <div class="callout callout-warn">
 <div class="callout-title">A client collected garments nobody scanned</div>
-Open the order on the <strong>Tailoring</strong> board (tap its row, or find it with the search box) and tap <strong>Mark picked up</strong>. It moves to <strong>Done</strong>. If you tapped it by mistake, tap <strong>Undo</strong>.
+Open the order on the <strong>Tailoring</strong> board (tap its row, or find it with the search box), or with <strong>Find</strong> on the phone's <strong>Tailor</strong> screen, and tap <strong>Mark picked up</strong>. It moves to <strong>Done</strong>. If you tapped it by mistake, tap <strong>Undo</strong>.
 </div>
 
 <div class="callout callout-warn">
