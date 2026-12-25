@@ -15,7 +15,7 @@ Tailoring is an add-on module. If a store has it off, neither screen exists for 
 
 | | The Tailor screen (phone) | The station (iPad) |
 |---|---|---|
-| Address | **Tailor** on the phone | **Open tailor room screen**, at the end of the **Tailor** tab |
+| Address | **Tailor** on the phone | **Tailor room screen**, at the end of the **Tailor** tab |
 | A scan | Moves the order | Only looks at it. You tap to move it |
 | Who it is for | Anyone with **Sell**, on a phone or an iPad | The shared iPad on a stand in the tailor room |
 | Camera | The back camera, or a Bluetooth scanner that types | The front camera, always on |
@@ -26,13 +26,11 @@ Both need the **Sell** switch (see [Team access](/settings/users-roles/#tailorin
 
 In the new phone design, **Home** has a **Tailor** row that reads **N ready for clients** or **Nothing ready**. On the classic phone it is the **Tailor** tab. On Home, **Scan** also sends an alteration receipt here: a code that can only be a receipt (an order written with its #, like #1043, or an order id) goes to the Tailor screen and is scanned once.
 
-The screen shows the camera (**Hold over the receipt**), **Find an order or change its date**, the **Alteration schedule**, a flip calendar with a dial each side (see [Tailoring](/workflows/tailoring/#the-alteration-schedule)), and **Sound on** / **Sound off**, which is kept on this device. If the camera isn't available it says **The camera is not available. Find the order by name or number.** A Bluetooth scanner that types the code needs no tap.
+The screen shows a box for the client's name or order number with **Find**, the camera (**Scan the tag to move its order**), the **Alteration schedule**, a flip calendar with a dial each side (see [Tailoring](/workflows/tailoring/#the-alteration-schedule)), and **Sound on** / **Sound off**, which is kept on this device. If the camera isn't available it says **The camera is not available. Find the order by name or number.** A Bluetooth scanner that types the code needs no tap.
 
-Before anything is scanned it says **Scan a receipt to move its order**.
+**After a scan, one result fills the screen.** It shows the order number, the client and the garments, then big buttons: a tailor's name for a new job, **Tailoring done** for a job in work you opened without scanning, and **View order in Shopify**. **Back to camera** is at the top; after a move, **Scan next** is the big button at the bottom. While a result is showing, the camera does nothing until you go back. If a tap fails, the error shows on that screen. A signed-out phone signs in and lands on **Home**: open the link or scan again.
 
-**After a scan, one result fills the screen.** It shows the order number, the client and the garments, then big buttons: a tailor's name for a new job, **Tailoring done** for a job in work you opened without scanning, **View order in Shopify**, and **Back to camera** (or **Scan next** after a move). While a result is showing, the camera does nothing until you go back. If a tap fails, the error shows on that screen. A signed-out phone signs in and lands on **Home**: open the link or scan again.
-
-**Find an order or change its date.** Tap it, type the client's name or the order number and tap **Find**. A name lists the open orders that match, soonest due first; tap one to open it. This only opens the order: nothing moves until you tap a button on it. **Change** next to **Ready by** sets a new date (see [Tailoring](/workflows/tailoring/#change-the-date-after-the-sale)). While a list of orders is showing the camera waits; **Back to camera** closes it.
+**Find an order.** Type the client's name or the order number and tap **Find**. A name lists the open orders that match, soonest due first; tap one to open it. This only opens the order: nothing moves until you tap a button on it. **Change** next to **Ready by** sets a new date (see [Tailoring](/workflows/tailoring/#change-the-date-after-the-sale)). While a list of orders is showing the camera waits; **Back to camera** closes it.
 
 **Scan first, then the name.** The first scan of a job asks **Who's taking it?** with a button for each tailor: in-house tailors first, then outside tailors. Tap the name and the scan finishes. No name stays chosen, so each job goes to the tailor who tapped. With no tailors set up it says **Add your tailors in Settings, Tailoring.**
 
@@ -51,7 +49,7 @@ The card shows the order number large, the client, and the garments. A good move
 - **Sending out late.** If an outside tailor's usual turnaround lands after the promised day, the move still happens and a line appears: "#1043 jacket, due Dec 21, [Outside tailor] needs 5 days". Only the outside tailors with a turnaround in [Tailoring settings](/settings/services/#tailoring-settings) can trigger it.
 - **Undo:** scan the same receipt again within 10 seconds. The screen says **Undone**, and under a move it reads **Scan again within 10 seconds to undo**. A repeat read in the first 1.5 seconds is the scanner reading twice and is ignored.
 - **Not finished, put it back:** scan a done order and tap it, for an order marked done by mistake or a garment that came back wrong. It goes back to the same tailor: **Back to [name]**.
-- **Change tailor:** for the wrong name. Open the order with **Find an order or change its date** (a scan would mark it done), tap **Change tailor**, then the right name: **Now with [name]**.
+- **Change tailor:** for the wrong name. Open the order with **Find** (a scan would mark it done), tap **Change tailor**, then the right name: **Now with [name]**.
 - **Put back to Sold:** under **Change tailor**, for an order nobody has started. **Back to Sold. No tailor has it.** The next scan asks **Who's taking it?** again.
 - Each of these can be undone within 10 seconds too, and each shows on the order with who did it and when.
 - **Done names the salesperson.** They find the garment under **Ready for your clients** on the phone's **Sell** tab. ThreadCloud does not message the client: the salesperson calls as usual.
@@ -63,7 +61,7 @@ The tailor room screen (the station) is a full-screen page with no menus, for an
 **Setup, once:**
 
 1. On the tailor room iPad, open **TC Retail** and sign in.
-2. Go to **Tailor** and tap **Open tailor room screen**.
+2. Go to **Tailor** and tap **Tailor room screen**.
 3. Allow the camera.
 4. Tap **Share**, then **Add to Home Screen**.
 5. In the iPad's settings, set **Auto-Lock** to **Never**.
@@ -117,7 +115,7 @@ Another screen moved the order while you were looking at it. Scan once more to r
 
 <div class="callout callout-warn">
 <div class="callout-title">The camera won't open</div>
-On the phone's Tailor screen it says <strong>The camera is not available. Find the order by name or number.</strong>: tap <strong>Find an order or change its date</strong>, type it, tap <strong>Find</strong>, then use the buttons on the order. The station says <strong>The camera is not available</strong> and has no typing box, so use the Tailor screen on a phone.
+On the phone's Tailor screen it says <strong>The camera is not available. Find the order by name or number.</strong>: type it at the top, tap <strong>Find</strong>, then use the buttons on the order. The station says <strong>The camera is not available</strong> and has no typing box, so use the Tailor screen on a phone.
 </div>
 
 ## Next steps
