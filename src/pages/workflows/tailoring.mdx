@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Tailoring
-description: Track alterations from the sale to pickup. TC Tailor puts the alterations on the sale, the tailoring ticket is stapled to the hangtag, the tailor room scans it in and scans it done, and Shopify fulfilment closes it at pickup. Includes the alteration schedule, the printed ticket, the Tailoring board and what to do when something sticks.
+description: Track alterations from the sale to pickup. TC Tailor puts the alterations on the sale, the tailoring ticket is stapled to the hangtag, the tailor room scans it in and scans it done, and a scan at the till closes it at pickup. Includes the alteration schedule, the printed ticket, the Tailoring board and what to do when something sticks.
 ---
 
 # Tailoring
@@ -20,14 +20,14 @@ Tailoring is an add-on, like Photography. It is switched on or off for the whole
   <li><strong>The tailoring ticket prints by itself</strong> on the screen after the sale. Staple it to the hangtag. The client gets the normal receipt.</li>
   <li><strong>In the tailor room</strong>, hold the ticket (or the receipt) to the camera, then tap the tailor's name. See <a href="/workflows/tailor-room/">Tailor room</a>.</li>
   <li><strong>When the work is done</strong>, scan the ticket again (or tap <strong>Done</strong> on the station). The screen says <strong>Done</strong>.</li>
-  <li><strong>When the client collects</strong>, mark the order fulfilled in Shopify as usual.</li>
+  <li><strong>When the client collects</strong>, tap <strong>TC Tailor</strong>, <strong>Pickup</strong>, scan the ticket and tap <strong>Picked up</strong>. Still unfulfilled in Shopify? Mark it fulfilled as usual.</li>
 </ol>
 
 The **alteration schedule** date at the top of the **Tailoring** board is the date every new sale is promised. Keep it matching the calendar at the till.
 
 ## At the till: TC Tailor
 
-**TC Tailor** is a tile on the POS home screen (grey line underneath: **Add alterations to this sale**). To add it: on the POS home screen tap **Add tile**, then **ThreadCloud**, then **TC Tailor**.
+**TC Tailor** is a tile on the POS home screen (grey line underneath: **Add alterations or mark a pickup**). To add it: on the POS home screen tap **Add tile**, then **ThreadCloud**, then **TC Tailor**.
 
 1. **Ring the garment**, or for a garment the client brought in, [add the client and leave the sale empty](#a-garment-the-client-brings-in).
 2. **Tap TC Tailor.** The screen is **Alterations**, with the client's name under it, in three columns:
@@ -189,7 +189,17 @@ The tailor room moves an order with a scan of the ticket (or the receipt): **Who
 
 **Check whether it is paid.** Open the order on the **Tailoring** board, or point the phone's own camera app at the ticket's QR: a black bar shows what to collect.
 
-Pickup is not a tailor room step. Mark the order (or the altered garment's line) fulfilled in Shopify, as you do today. Once the altered garments are fulfilled, the order moves to **Done**. If the client collected garments that were never scanned through, use **Mark picked up** on the order (see [The Tailoring board](#the-tailoring-board)). Tailoring never messages the client: the salesperson sees it ready and calls as usual.
+Pickup is not a tailor room step. Do it at the till:
+
+1. In Shopify POS, tap **TC Tailor**, then **Pickup**. The camera opens.
+2. **Scan the QR code on the tailoring ticket.** The client, the garments with their work, and whether it's paid come up. Nothing changes yet.
+3. Check the garments, then tap **Picked up**. The order moves to **Done**. Tapped it by mistake? Tap **Undo**.
+
+You don't need the client on the sale, and there is nothing to ring up. **No ticket to scan?** Close the camera and pick the client from the finished orders, or type the client's name or the order number. If money is owed, or the tailoring isn't marked done, the screen says so first and the button reads **Picked up anyway**.
+
+**Picked up** changes nothing in Shopify. If the garment is still unfulfilled there, mark it fulfilled in Shopify as you do today: when the tailoring is done, that alone also moves the order to **Done**. An order with only alterations is usually fulfilled when it's paid, before the work is done, so **Pickup** is the way to close it.
+
+**Mark picked up** is also on the order at the desk and on the phone (see [Mark picked up](#mark-picked-up)). Tailoring never messages the client: the salesperson sees it ready and calls as usual.
 
 - **Phone:** the **Sell** tab shows **Ready for your clients**, that salesperson's own orders, oldest first.
 - **Desk:** Home's Sales floor shows **Ready for pickup**, such as **4 ready for pickup, oldest 3 days**. See [Home](/home/#ready-for-pickup).
@@ -343,7 +353,7 @@ A cancellation can be missed if it was made before this was switched on for the 
 
 <div class="callout callout-warn">
 <div class="callout-title">A finished garment still shows as ready after the client took it</div>
-The order wasn't fulfilled in Shopify. Mark the order, or the altered garment's line, fulfilled. Fulfilling at the till before the work is done does nothing: fulfil at pickup.
+Nobody marked it picked up. Tap <strong>Mark picked up</strong> on the order, or use <strong>Pickup</strong> in <strong>TC Tailor</strong>. An order fulfilled in Shopify before the work was done, such as one with only alterations, never closes by itself.
 </div>
 
 <div class="callout callout-warn">
