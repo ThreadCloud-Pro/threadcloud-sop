@@ -212,7 +212,7 @@ You don't need the client on the sale, and there is nothing to ring up. **No tic
 
 **Picked up** covers only the altered garments. Anything else still open on the order stays open.
 
-If the tailoring is done, fulfilling the order in Shopify also moves it to **Done** by itself. An order with only alterations is usually fulfilled when it's paid, before the work is done, so **Pickup** is the way to close it.
+It works the other way round too: mark the garments fulfilled in Shopify and the order moves to **Done** by itself. If nobody scanned the tailoring as done, that counts only from the day after the sale, because Shopify can fulfil a whole sale as it is paid, with the garment still at the tailor.
 
 **Mark picked up** is also on the order at the desk and on the phone (see [Mark picked up](#mark-picked-up)). Tailoring never messages the client: the salesperson sees it ready and calls as usual.
 
@@ -239,7 +239,7 @@ ThreadCloud can mark what the client takes home as fulfilled in Shopify when a t
 
 **Staff: leave Mark as fulfilled off in the cart menu.** Shopify can also mark one sale as fulfilled from there. It fulfils everything on that sale, including garments that still need tailoring.
 
-Check the first sale in Shopify. If an order stays open that shouldn't, mark it fulfilled in Shopify as usual.
+ThreadCloud looks again every hour for a paid sale it missed and finishes it. What it can't settle shows on the board under [Still open in Shopify](#still-open-in-shopify).
 
 ## The Tailoring board
 
@@ -271,7 +271,15 @@ Check the first sale in Shopify. If an order stays open that shouldn't, mark it 
 
 A picked-up order reads **Picked up** and the date at the tailor room station. It cannot be offered to a tailor, and a rescan or **Undo** there will not reopen it.
 
-Shopify fulfilment still closes only orders already at **Ready**. That is on purpose: garments are often fulfilled at the till during the sale.
+It also marks the garments fulfilled in Shopify, the same as **Picked up** at the till, once your store has [approved it](#fulfil-at-payment). **Undo** puts both back.
+
+### Still open in Shopify
+
+A short list at the top of the board, only there when it has something on it. These are paid till sales still open in Shopify that nothing else will close: the tailoring was closed without a pickup, an alteration never got a ticket, or Shopify did not confirm at payment.
+
+- **Client took it** marks what is left as fulfilled in Shopify.
+- **Leave open** takes the sale off the list and changes nothing in Shopify. Use it when the store is keeping the garment.
+- No **Client took it** button? Tap the order number and mark it fulfilled in Shopify yourself. It then leaves the list.
 
 ### Cancelled, or no work needed
 
@@ -390,7 +398,7 @@ A cancellation can be missed if it was made before this was switched on for the 
 
 <div class="callout callout-warn">
 <div class="callout-title">A finished garment still shows as ready after the client took it</div>
-Nobody marked it picked up. Tap <strong>Mark picked up</strong> on the order, or use <strong>Pickup</strong> in <strong>TC Tailor</strong>. An order fulfilled in Shopify before the work was done, such as one with only alterations, never closes by itself.
+Nobody marked it picked up. Tap <strong>Mark picked up</strong> on the order, or use <strong>Pickup</strong> in <strong>TC Tailor</strong>. An order fulfilled in Shopify on the day of the sale, before the work was done, does not close by itself.
 </div>
 
 <div class="callout callout-warn">
