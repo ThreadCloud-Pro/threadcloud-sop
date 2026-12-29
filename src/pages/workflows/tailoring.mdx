@@ -208,7 +208,7 @@ Pickup is not a tailor room step. Do it at the till:
 
 You don't need the client on the sale, and there is nothing to ring up. **No ticket to scan?** Close the camera and pick the client from the finished orders, or type the client's name or the order number. If money is owed, or the tailoring isn't marked done, the screen says so first and the button reads **Picked up anyway**.
 
-**If it says "Still to do: mark it fulfilled in Shopify"**, open the order in Shopify and mark the altered garments fulfilled, as you do today. ThreadCloud can't do that step for you until Shopify gives it permission. When it can, the screen says **Fulfilled in Shopify** and there is nothing left to do.
+**If it says "Still to do: mark it fulfilled in Shopify"**, open the order in Shopify and mark the altered garments fulfilled, as you do today. ThreadCloud does that step for you once your store [approves it](#fulfil-at-payment). Then the screen says **Fulfilled in Shopify** and there is nothing left to do.
 
 **Picked up** covers only the altered garments. Anything else still open on the order stays open.
 
@@ -218,6 +218,26 @@ If the tailoring is done, fulfilling the order in Shopify also moves it to **Don
 
 - **Phone:** the **Sell** tab shows **Ready for your clients**, that salesperson's own orders, oldest first.
 - **Desk:** Home's Sales floor shows **Ready for pickup**, such as **4 ready for pickup, oldest 3 days**. See [Home](/home/#ready-for-pickup).
+
+## Fulfil at payment
+
+ThreadCloud can mark what the client takes home as fulfilled in Shopify when a till sale is paid. It works on every till sale, with tailoring or without. It is off until your store turns it on.
+
+**What stays open:**
+
+- Garments being altered or pressed, with their alterations, until **Picked up**. Two of the same trousers with one hemmed: one is fulfilled, one stays open.
+- Custom orders and reorders that haven't arrived.
+- The whole order, when an alteration doesn't say which garment it is for.
+- Anything shipped, and any sale not paid in full.
+
+**To turn it on (manager):**
+
+1. On every till, open Shopify POS, then **Settings**, **Orders**, and switch off **Mark in-store order as fulfilled**. Left on, Shopify fulfils the whole sale, including garments still at the tailor.
+2. In ThreadCloud, open **Settings**, **Store & team**, **Store**, and find **Till sales**.
+3. Tap **Let ThreadCloud mark orders fulfilled** and approve it in the Shopify window. You do this once. **Picked up** in TC Tailor uses the same approval.
+4. Switch on **Fulfil at payment**.
+
+Check the first sale in Shopify. If an order stays open that shouldn't, mark it fulfilled in Shopify as usual.
 
 ## The Tailoring board
 
