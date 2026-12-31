@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Doc.astro
 title: Tailor room
-description: How the tailor room moves an alteration order with a scan, on the phone's Tailor tab or on the full-screen tailor room screen on an iPad. Who is taking it, Done, Undo, changing the tailor and putting a done order back.
+description: How the tailor room moves an alteration order with a scan, on the phone's Tailor tab or on the full-screen tailor room screen on a tablet. Who is taking it, Done, Undo, changing the tailor and putting a done order back.
 ---
 
 # Tailor room
@@ -9,16 +9,16 @@ description: How the tailor room moves an alteration order with a scan, on the p
 The tailor room moves an alteration order by scanning its tailoring ticket (or the receipt). One order is one ticket, so one scan moves every garment on it: an order is never split across tailors. There are two screens for it, and they work a little differently.
 
 <div class="callout callout-info">
-<div class="callout-title">Last verified against the app: 2026-12-23</div>
+<div class="callout-title">Last verified against the app: 2026-12-30</div>
 Tailoring is an add-on module. If a store has it off, neither screen exists for that store. If a screen or label here doesn't match the app, it changed and this page is stale. Tell the team. How an alteration is sold, the schedule and the board are on [Tailoring](/workflows/tailoring/).
 </div>
 
-| | The Tailor screen (phone) | The station (iPad) |
+| | The Tailor screen (phone) | The station (tablet) |
 |---|---|---|
 | Address | **Tailor** on the phone | **Tailor room screen**, at the end of the **Tailor** tab |
 | A scan | Moves the order | Only looks at it. You tap to move it |
-| Who it is for | Anyone with **Sell**, on a phone or an iPad | The shared iPad on a stand in the tailor room |
-| Camera | The back camera, or a Bluetooth scanner that types | The front camera, always on |
+| Who it is for | Anyone with **Sell**, on a phone or an iPad | The shared tablet on the wall or a stand in the tailor room |
+| Camera | The back camera, or a Bluetooth scanner that types | The front camera, always on. **Switch camera** uses the back one |
 
 Both need the **Sell** switch (see [Team access](/settings/users-roles/#tailoring)).
 
@@ -54,23 +54,23 @@ The card shows the order number large, the client, and the garments. A good move
 - Each of these can be undone within 10 seconds too, and each shows on the order with who did it and when.
 - **Done names the salesperson.** They find the garment under **Ready for your clients** on the phone's **Sell** tab. ThreadCloud does not message the client: the salesperson calls as usual.
 
-## The station (iPad)
+## The station (tablet)
 
-The tailor room screen (the station) is a full-screen page with no menus, for an iPad on a stand in the tailor room.
+The tailor room screen (the station) is a full-screen page with no menus, for an Android tablet or an iPad on the wall or a stand in the tailor room.
 
 **Setup, once:**
 
-1. On the tailor room iPad, open **TC Retail** and sign in.
+1. On the tailor room tablet, open **TC Retail** in the browser. It shows a code. On the desk, open **Settings → Phones**, turn on **Tailor room tablet**, type the code and click **Sign it in**. The tablet stays signed in until someone signs it out there, and it opens Tailor only. The owner, or a person who may change settings, does this. A tablet already signed in without the switch: tap its account at the top of **Tailor**, then **Sign out**, and start here.
 2. Go to **Tailor** and tap **Tailor room screen**.
 3. Allow the camera.
-4. Tap **Share**, then **Add to Home Screen**.
-5. In the iPad's settings, set **Auto-Lock** to **Never**.
+4. Put it on the home screen, so it opens full screen. Android: the Chrome menu, then **Add to Home screen**. iPad: **Share**, then **Add to Home Screen**.
+5. In the tablet's settings, set the screen to stay on: the longest **Screen timeout** on Android, **Auto-Lock** to **Never** on an iPad.
 
 The direct address also works: **/m/tailor/station** on the store's ThreadCloud app, signed in as a person with **Sell**.
 
-**Use:** hold the ticket or receipt to the front camera. The order shows in big print and nothing moves. Tap your name to start a new job, or **Done** on one in work. **Undo** is there for 10 seconds. The iPad stays awake while it is open, and each scan counts as activity, so the phone app's idle sign-out does not fire during the working day.
+**Use:** hold the ticket or receipt to the camera. The order shows in big print and nothing moves. Tap your name to start a new job, or **Done** on one in work. **Undo** is there for 10 seconds. The tablet stays awake while it is open.
 
-The front camera is always on: **Hold the receipt here**. The **Alteration schedule** and a **Sound on** / **Sound off** button sit with it. A ticket held up is only looked at; nothing moves until someone taps.
+The camera is always on: **Hold the receipt here**. **Switch camera** changes to the back camera, for a tablet on a wall arm: **Hold the receipt behind the tablet**. The tablet remembers the choice. Held sideways, the camera sits on the right. The **Alteration schedule** and a **Sound on** / **Sound off** button sit with it. A ticket held up is only looked at; nothing moves until someone taps.
 
 A ticket opens a review screen with large type:
 
@@ -89,7 +89,7 @@ What the tailor taps depends on where the order is:
 | Picked up, cancelled or closed | A note for a few seconds: **Picked up Dec 22**, **That order was cancelled** or **Closed, no work needed**. Nothing to tap. A picked-up order cannot be offered to a tailor or reopened by a rescan or **Undo** here. |
 | Not an alteration receipt | **Not an alteration receipt**, for a moment. |
 
-After a tap the screen says what happened (**In to [Tailor]**, **Out to [Outside tailor]**, **Done. [Salesperson] told.**) with a large **Undo**. **Undo** is there for 10 seconds. Tap it late and it says **Too late to undo** and changes nothing. A second scan never undoes anything on the station: use **Undo**. **Scan next** goes straight to the next garment, or the screen goes back to the camera on its own. **Exit** returns to the **Tailor** tab. A review left alone for 20 seconds goes back too.
+After a tap the whole screen changes colour with a large check mark, so it reads from across the room: green, **Signed in**, when a tailor takes the order, and blue, **Finished**, when it is done. Under it is what happened (**In to [Tailor]**, **Out to [Outside tailor]**, **Done. [Salesperson] told.**) and a large **Undo**. **Undo** is there for 10 seconds. Tap it late and it says **Too late to undo** and changes nothing. A second scan never undoes anything on the station: use **Undo**. **Scan next** goes straight to the next garment, or the screen goes back to the camera on its own. **Exit** returns to the **Tailor** tab. A review left alone for 20 seconds goes back too.
 
 ## Common roadblocks
 
@@ -115,7 +115,7 @@ Another screen moved the order while you were looking at it. Scan once more to r
 
 <div class="callout callout-warn">
 <div class="callout-title">The camera won't open</div>
-On the phone's Tailor screen it says <strong>The camera is not available. Find the order by name or number.</strong>: type it at the top, tap <strong>Find</strong>, then use the buttons on the order. The station says <strong>The camera is not available</strong> and has no typing box, so use the Tailor screen on a phone.
+On the phone's Tailor screen it says <strong>The camera is not available. Find the order by name or number.</strong>: type it at the top, tap <strong>Find</strong>, then use the buttons on the order. The station says <strong>The camera did not start.</strong> or <strong>The camera is blocked. Allow it for this app in the tablet's settings.</strong> Close any other app using the camera and tap <strong>Try again</strong>. The station has no typing box, so meanwhile use the Tailor screen on a phone.
 </div>
 
 ## Next steps
